@@ -10,4 +10,12 @@ It supports Java 1.7 and is based on [OpenJDK](http://openjdk.java.net/).
   * Note that the SVN repository at sourceforge is obsolete, since the development has moved to github.
   * Additional information about JML and past projects and tools can be found at the [JML site](http://www.jmlspecs.org)
 
+Additional information is found on these pages and links therein:
+  * [How to setup a development environment](Setup)
+  * [How to launch the development version of the OpenJML GUI]()
+  * [How to run the tests]()
+  * [How to run the GUI tests]()
+  * [How to create a new OpenJML release]()
+  * [How to update the OpenJML website]()
+
 
