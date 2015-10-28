@@ -2,6 +2,25 @@
 
 The following instructions set up a clean development environment for OpenJML. These instructions are for the Eclipse development environment; they will need to be adapted by the developer for other environments.
 
+## Install Java
+Because OpenJML uses OpenJDK, it turns out that you must develop the OpenJML for Java 7 with a Java 7 compiler and runtime environment. Similarly you must have Java 8 to work on OpenJML for Java 8 (which uses OpenJDK for Java 8).
+
+So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use. 
+
+## Install Eclipse
+If you use Eclipse to develop Java programs, install a current version of Eclipse. Eclipse Mars is recommended.
+You will need at least the following plugins:
+  * Eclipse Java Development Tools (JDT)
+  * Eclipse Plugin Development Environment (PDE)
+  * Git
+  * Eclipse RCP Testing Tool Project (for GUI tests) - from the Eclipse Marketplace
+These are suggested:
+  * EclEmma coverage plugin (from http://update.eclemma.org/)
+
+You also need to setup Eclipse to use the correct version of Java.
+  * In Window >> Preferences >> Java >> Installed JREs, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
+  * After you have created an Eclipse workspace (below), in Window >> Preferences >> Java >> Compiler, set the Workspace preferences for the JDK Compiler compliance level to your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
+
 ## **Create a working copy from github**
 The OpenJML source code resides in several repositories. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
 
@@ -28,6 +47,10 @@ This option allows you to have the working copy of the code separate from the Ec
   * Enter the path to the $OPENJML directory above as the root directory
   * Make sure that all the projects are selected
   * Click Finish
+
+## Set up Java in Eclipse
+  * In Window >> Preferences >> Java >> Installed JREs, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
+  * In Window >> Preferences >> Java >> Compiler, set the Workspace preferences for the JDK Compiler compliance level to your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
 
 ## **Create the openjml.properties file**
 The development environment requires some customization to your local environment. This customization is specified in the file $OPENJML/OpenJML/OpenJML/openjml.properties.
