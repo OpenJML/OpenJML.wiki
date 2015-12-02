@@ -1,0 +1,67 @@
+[TOC]
+
+![](/raw-attachment/wiki/WikiStart/jml-logo-small64.png)
+
+# JML Wiki
+
+The [Java Modeling Language](http://jmlspecs.org/) (JML) is a behavioral interface specification language that can be used to specify the behavior of Java modules (as in design by contract—DBC). It has many tools to do assertion checking, documentation generation, unit testing, static checking, verification, etc. 
+
+## Tools
+
+See the [JMLSpecs](http://www.jmlspecs.org) web site for [information on downloading various JML tools](http://jmlspecs.org/download.shtml). 
+
+### OpenJML
+
+[OpenJML](OpenJml) is the next generation of the core JML tools and supports Java 1.7. It is based on [OpenJDK](http://openjdk.java.net/). 
+
+  * The current release is available from [the OpenJML web site](http://jmlspecs.sourceforge.net). 
+  * The OpenJML Eclipse plug-in is available from the Eclipse update site: <http://jmlspecs.sourceforge.net/openjml-updatesite>
+  * Some files are also available from the [JML sourceforge project site](https://sourceforge.net/projects/jmlspecs/files/OpenJML/). 
+  * The source code is a module in the [sourceforge SVN repository for the JML project](https://sourceforge.net/p/jmlspecs/code/). Note that the repository at <http://jmlspecs.svn.sourceforge.net/viewvc/jmlspecs/> is obsolete since sourceforge has reorganized project directory structures. 
+
+### Other Projects and Experimental Efforts
+
+  * [JAJML] is an experimental implementation of JML based on JastAdd.  
+  * [JMLTests] is a subproject devoted to creating a common testing framework that incorporates the test corpus from [JML2] and can be used by the developers of a variety of JML-based tools.  
+  * [JmlEclipse] offers experimental support for JML via the Eclipse JDT compiler. [JmlEclipse] offers preliminary support for the [JML Intermediate Representation](JIR) ([JIR]), [Java Contracts (JC)](JavaContracts) and more. It has been largely inspired by the following (now superseded) projects: 
+    * [JML4] is a project that investigated a deep embedding of JML tools in the Eclipse JDT. 
+    * [JML6] is an incomplete, experimental implementation of JML features using Java annotations and Java Contract (JC). 
+  * [OpenJIR](OpenJir) is an experimental version of [OpenJml] supporting the embedding of JML specifications into class files in the form of [JIR]. 
+  * [SafeJML] is a new variant of JML designed to specify Safety Critical Java (SCJ) programs. 
+  * [temporalJML] is an extension of JML that supports specification and checking of temporal properties of programs. 
+  * [DevelopmentNotes] on future directions for JML and JML tool support.  
+
+### Legacy Tools
+
+The first publicly available JML tool suite, the [Common JML Tools](JML2) or "JML2", targeted Java 1.4 and earlier. 
+
+## Documentation
+
+  * The OpenJML tool set is documented on [its web site](http://jmlspecs.sourceforge.net) and in a [user guide](http://jmlspecs.sourceforge.net/OpenJMLUserGuide.pdf). 
+  * The older [JML2 Tool Suite](JML2) tools are documented using Texinfo and the man file format. A summary of this information is found on the [JML2 documentation webpage](http://jmlspecs.org/documentation.shtml). 
+  * _Information for developers who need to update the documentation can be found on the [[JmlDocumentation](JmlDocumentation)] page._
+
+## Examples
+
+  * The [JML2 Tool Suite](JML2) comes with a [large collection of example JML-annotated programs](http://jmlspecs.org/examples.shtml). 
+
+## Semantics and Discussion Summaries
+
+  * [Discussions about JML's Semantics](SemanticDiscussionIndex) are summarized on the Wiki, but largely carried out on the [jmlspecs-interest](http://sourceforge.net/mail/?group_id=65346) mailing list. 
+
+## Specifications
+
+  * [JML2] Javadoc API 
+  * [OpenJml] Javadoc API 
+  * A Beginner's Guide to Specification Writing 
+  * Specification Writing MobiusPve? workspace 
+
+## Teaching Materials
+
+JML is used in a variety of courses, from early undergraduate through post-graduate, and in industrial and research tutorials. Several people have also developed screencasts and other online resources on formal methods techniques using JML. We’ve begun collecting these materials and links to other resources on our [Teaching Materials](TeachingMaterials) page. 
+
+## Credit
+
+  * [Those responsible for JML](http://jmlspecs.org/acknowledgements.shtml). 
+
+* * *
