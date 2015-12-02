@@ -15,7 +15,7 @@ Additional information is found on these pages and links therein:
   * [How to launch the development version of the OpenJML GUI]()
   * [How to run the tests]()
   * [How to run the GUI tests]()
-  * [How to create a new OpenJML release]()
-  * [How to update the OpenJML website]()
+  * [How to create a new OpenJML release](CreatingANewRelease)
+  * [How to update the OpenJML website](UpdatingTheSite)
 
 
