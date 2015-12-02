@@ -23,7 +23,14 @@ To publish the release, do the following.
 
     # git checkout -b vx.x.x
 
-In the above command, you should ensure that 
+In the above command, you should replace `x.x.x` with the version number of the release. 
+
+4. Push your new branch to GitHub. 
+5. Visit the releases page, here: https://github.com/OpenJML/OpenJML/releases/new
+6. Title the release with the previously supplied version string in step 3. 
+7. Expand the "target" dropdown and select the branch you just created as the basis for the release. 
+8. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
+
 
 
 
