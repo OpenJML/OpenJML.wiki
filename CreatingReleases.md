@@ -22,7 +22,8 @@ To publish the release, do the following.
 3. Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`. 
 
     # git checkout -b vx.x.x
-In the above 
+
+In the above command, you should ensure that 
 
 
 
