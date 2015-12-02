@@ -2,8 +2,8 @@
 
 Creating a new OpenJML release involves three major steps:
 
-1. Preparing the local repository structure for a release
-2. Creating a release build
+1. Preparing the local repository structure for a release.
+2. Creating a release build.
 3. Publishing the release. 
 
 The following sections document this process. 
