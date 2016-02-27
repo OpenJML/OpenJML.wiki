@@ -29,7 +29,7 @@ This option creates all the relevant Eclipse projects directly within a Eclipse 
   * Download the Eclipse projectSet.psf file from [here]()
   * Start Eclipse (version Mars or later) with a new workspace of your choice.
   * Activate the File >> Import >> Team >> Team Project Set menu command
-  * Enter the URL: http://jmlspecs.sourceforge.net/OpenJML-projectSet.psf
+  * Enter the URL: https://github.com/OpenJML/OpenJML/releases/download/0.6.3/openjml-master.psf
   * Click 'Finish'
 
 ### _Using Git commands directly_
@@ -60,4 +60,3 @@ The development environment requires some customization to your local environmen
     * In openjml.properties, add the (absolute) path to the executable as the value of `openjml.prover.z3_4_3=`
 
 ## **Structure of the development environment**
-
