@@ -26,7 +26,6 @@ The OpenJML source code resides in several repositories. Within a working copy, 
 
 ### _Using Eclipse_
 This option creates all the relevant Eclipse projects directly within a Eclipse workspace
-  * Download the Eclipse projectSet.psf file from [here]()
   * Start Eclipse (version Mars or later) with a new workspace of your choice.
   * Activate the File >> Import >> Team >> Team Project Set menu command
   * Enter the URL: https://github.com/OpenJML/OpenJML/releases/download/0.6.3/openjml-master.psf
@@ -69,3 +68,8 @@ The following projects will be in your Eclipse workspace:
   * OpenJMLUI - TODO
   * Specs - TODO
   * vendor - TODO
+
+## Running OpemJMLTest
+This is a good check to make sure your environment is set up correctly. To run the tests, right-click on OpenJMLTest. Go to `Run As -> Run Configurations...`. Select the category for JUnit tests, and click on OpemJMLTest. Hit `Run`.
+
+It will be obvious if the setup is incorrect; keep an eye on the console output.
