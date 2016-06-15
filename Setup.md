@@ -5,7 +5,9 @@ The following instructions set up a clean development environment for OpenJML. T
 ## Install Java
 Because OpenJML uses OpenJDK, it turns out that you must develop the OpenJML for Java 7 with a Java 7 compiler and runtime environment. Similarly you must have Java 8 to work on OpenJML for Java 8 (which uses OpenJDK for Java 8).
 
-So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use. 
+So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use.
+
+On Windows machines, the Oracle JDK is sufficient (as there is no officially supported build of OpenJDK for Windows), but it still must be Java version 7. [FIXME: Is this true, or do Windows users have to use Cygwin or an unoffical OpenJDK build?]
 
 ## Install Eclipse
 If you use Eclipse to develop Java programs, install a current version of Eclipse. Eclipse Mars is recommended.
@@ -18,8 +20,8 @@ These are suggested:
   * EclEmma coverage plugin (from http://update.eclemma.org/)
 
 You also need to setup Eclipse to use the correct version of Java.
-  * In Window >> Preferences >> Java >> Installed JREs, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
-  * In Window >> Preferences >> Java >> Compiler, set the Workspace preferences for the JDK Compiler compliance level for your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
+  * In `Window >> Preferences >> Java >> Installed JREs`, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
+  * In `Window >> Preferences >> Java >> Compiler`, set the Workspace preferences for the JDK Compiler compliance level for your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
 
 ## Create a working copy from github
 The OpenJML source code resides in several repositories. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
@@ -27,9 +29,9 @@ The OpenJML source code resides in several repositories. Within a working copy, 
 ### Using Eclipse
 This option creates all the relevant Eclipse projects directly within a Eclipse workspace
   * Start Eclipse (version Mars or later) with a new workspace of your choice.
-  * Activate the File >> Import >> Team >> Team Project Set menu command
+  * Activate the `File >> Import >> Team >> Team Project Set` menu command
   * Enter the URL: https://github.com/OpenJML/OpenJML/releases/download/0.6.3/openjml-master.psf
-  * Click 'Finish'
+  * Click `Finish`
 
 ### Using Git commands directly
 This option allows you to have the working copy of the code separate from the Eclipse workspace itself.
@@ -41,8 +43,8 @@ This option allows you to have the working copy of the code separate from the Ec
 `       git clone https://github.com/OpenJML/Specs.git`  
 `       git clone https://github.com/OpenJML/OpenJML-UpdateSite.git`  
   * Start Eclipse (version Mars or later) in a new workspace
-  * Activate the File >> Import menu command
-  * Select General >> 'Existing Projects into Workspace', and click 'Next'
+  * Activate the `File >> Import...` menu command
+  * Select `General >> Existing Projects into Workspace`, and click `Next`
   * Enter the path to the $OPENJML directory above as the root directory
   * Make sure that all the projects are selected
   * Click Finish
