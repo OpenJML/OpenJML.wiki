@@ -12,10 +12,6 @@ It supports Java 1.7 and is based on [OpenJDK](http://openjdk.java.net/).
 
 Additional information is found on these pages and links therein:
   * [How to setup a development environment](Setup)
-  * [How to launch the development version of the OpenJML GUI]()
-  * [How to run the tests]()
-  * [How to run the GUI tests]()
-  * [How to create a new OpenJML release](CreatingReleases)
-  * [How to update the OpenJML website](UpdatingTheSite)
+  * [How to use the development environment](Developing)
 
 
