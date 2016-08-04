@@ -14,4 +14,4 @@ See [OpenJMLTesting](OpenJMLTesting)
 
 # How to create an OpenJML release
 
-See [How to create an OpenJML release](Releases)
+See [How to create an OpenJML release](CreatingReleases)
