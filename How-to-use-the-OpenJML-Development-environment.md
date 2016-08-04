@@ -6,7 +6,7 @@ The plugin is not yet operational for Eclipse Neon.
 
 # How to run the OpenJML Unit tests
 
-See (OpenJMLTesting)[OpenJMLTesting]
+See [OpenJMLTesting](OpenJMLTesting)
 
 # How to run the OpenJML GUI tests
 
