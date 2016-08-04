@@ -11,7 +11,7 @@ It supports Java 1.7 and is based on [OpenJDK](http://openjdk.java.net/).
   * Additional information about JML and past projects and tools can be found at the [JML site](http://www.jmlspecs.org)
 
 Additional information is found on these pages and links therein:
-  * [How to setup a development environment](Setup)
+  * [How to setup a development environment](OpenJML Development Environment Setup)
   * [How to use the development environment](How-to-use-the-OpenJML-development-environment)
 
 
