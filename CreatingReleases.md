@@ -25,7 +25,7 @@ Next you'll need to create a distribution. Do do this, use the following command
 
     # ant -f build-bash.xml release
 
-This will create two files in your current directory: `openjml-<version>.tar.gz` and `openjml-<version>.zip`. 
+This will create two files in your current directory: `openjml-<version>-<date>.tar.gz` and `openjml-<version>-<date>.zip`. 
 
 ## Publishing the Release
 
