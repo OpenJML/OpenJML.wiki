@@ -5,6 +5,7 @@ Creating a new OpenJML release involves three major steps:
 1. Preparing the local repository structure for a release.
 2. Creating a release build.
 3. Publishing the release. 
+4. Switch back to the master branch.
 
 The following sections document this process. 
 
@@ -14,6 +15,10 @@ To begin, do the following:
 
 1. Ensure the local repository is in the committed state and there are no pending changes or merges.
 2. Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`. 
+
+Change directories to the OpenJML directory (which will depend on the location of your working copy)
+
+    # cd .../OpenJML/OpenJML
 
 In the following command, you should replace `x.x.x` with the version number of the release. 
 
@@ -37,7 +42,9 @@ To publish your work, do the following:
 4. Expand the "target" dropdown and select the branch you just created as the basis for the release. 
 5. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
 
+## Switch back to the working branch
 
+    # git checkout master
 
 
 
