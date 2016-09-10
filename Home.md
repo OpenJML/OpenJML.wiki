@@ -9,7 +9,7 @@ Support for Java 1.8 is in process.
   * The OpenJML Eclipse plug-in is available from the Eclipse update site: <http://jmlspecs.sourceforge.net/openjml-updatesite>
   * The source code is a module in the [github repository for the JML project](https://github.com/OpenJML/OpenJML/).
   * Note that the SVN repository at sourceforge is obsolete, since the development has moved to github.
-  * Additional information about JML and past projects and tools can be found at the [JML site](http://www.jmlspecs.org)
+  * Additional information about JML and past projects and tools can be found at the [JML site](http://www.jmlspecs.org).
 
 Additional information is found on these pages and links therein:
   * [How to setup a development environment](OpenJML Development Environment Setup)
