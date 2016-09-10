@@ -7,10 +7,11 @@ Because OpenJML uses OpenJDK, it turns out that you must develop the OpenJML for
 
 So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use.
 
-On Windows machines, the Oracle JDK is sufficient (as therree is no officially supported build of OpenJDK for Windows), but it still must be Java version 7. [FIXME: Is this true, or do Windows users have to use Cygwin or an unoffical OpenJDK build?]
+On Windows machines, the Oracle JDK is sufficient (as there is no officially supported build of OpenJDK for Windows), but it still must be Java version 7. [FIXME: Is this true, or do Windows users have to use Cygwin or an unoffical OpenJDK build?]
 
 ## Install Eclipse
-If you use Eclipse to develop Java programs, install a current version of Eclipse. Eclipse Mars is recommended.
+If you use Eclipse to develop Java programs, install a current version of Eclipse. Eclipse Mars or Neon is recommended. Note that Neon requires Java 8 to run. Since the OpenJML Eclipse plugin is still only available for 
+Java 7, you will need to run Eclipse Mars if you want to develop or use the plugin.
 
 You will need at least the following plugins:
   * Eclipse Java Development Tools (JDT)
