@@ -2,6 +2,7 @@
 
 [OpenJML](OpenJml) is the next generation of the core JML tools.
 It supports Java 1.7 and is based on [OpenJDK](http://openjdk.java.net/). 
+Support for Java 1.8 is in process.
 
   * The current release is available from [the OpenJML web site](http://www.openjml.org). Information about installing and using OpenJML is present on that site.
   * This wiki contains information for developers: how to setup a git-based working copy of the relevant git repositories, the structure of the code and its tests
