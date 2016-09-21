@@ -21,13 +21,19 @@ Then, set the version number.
 1. Open feature.xml in the OpenJMLFeature project
 1. On the Overview page, enter the version number in the 'Version:' field
 1. Under 'Exporting' (lower right), click 'Synchronize'.
-1. On the resulting dialog, choose 'Force
+1. On the resulting dialog, choose 'Force feature version into plug-in and fragment manifests" and click 'Finish'.
 1. Save all files
-1. Commit the changes
+1. Run the External Run Cunfiguration named 'Build and Test Release' (to ensure there are current jar files for OpenJML and the tests are successful). If the tests fails, debug and start over with the release.
+1. Open site.xml in OpenJML-UpdateSite
+1. Select the category 'org.jmlspecs.openjml.OpenJMLPlugin' with a single-click
+1. Click 'Add Feature', select the current version of org.jmlspecs.openjml.OpenJMLFeature from the list (likely near the bottom). It should have the same version number as above. Click OK.
+1. Click 'Build'
+1. Save all files again
+1. Commit the changes. Note that changes need to be committed in multiple repositories: OpenJML itself, JMLAnnotations, Specs, OpenJML-UpdateSite.
 
 Then do the following: 
 
-* Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`. 
+Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`, using the commands to follow. 
 
 Change directories to the OpenJML directory (which will depend on the location of your working copy)
 
