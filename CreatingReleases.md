@@ -11,10 +11,23 @@ The following sections document this process.
 
 ## Preparing the local repository 
 
-To begin, do the following: 
+First
 
-1. Ensure the local repository is in the committed state and there are no pending changes or merges.
-2. Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`. 
+* Ensure the local repository is in the committed state and there are no pending changes or merges.
+
+Then, set the version number. 
+
+1. Choose the version, say x.x.x
+1. Open feature.xml in the OpenJMLFeature project
+1. On the Overview page, enter the version number in the 'Version:' field
+1. Under 'Exporting' (lower right), click 'Synchronize'.
+1. On the resulting dialog, choose 'Force
+1. Save all files
+1. Commit the changes
+
+Then do the following: 
+
+* Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`. 
 
 Change directories to the OpenJML directory (which will depend on the location of your working copy)
 
