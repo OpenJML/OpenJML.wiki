@@ -52,6 +52,8 @@ This option allows you to have the working copy of the code separate from the Ec
   * Make sure that all the projects are selected
   * Click Finish
 
+You may need to clean and rebuild all the projects after they have been constructed in Eclipse.
+
 ## Install Z3 
   * Obtain a copy of Z3 4.3, 4.3.2 and/or the more recent 4.4 from [here](https://z3.codeplex.com/releases).
   * Extract the resulting archive to somewhere on your computer. The path of the installation will be important when configuring OpenJML below.
