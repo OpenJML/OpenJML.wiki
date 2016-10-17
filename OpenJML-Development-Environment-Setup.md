@@ -29,15 +29,17 @@ You also need to setup Eclipse to use the correct version of Java.
 ## Create a working copy from github
 The OpenJML source code resides in several repositories. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
 
+You may need to clean and rebuild all the projects after they have been constructed in Eclipse.
+
 ### Using Eclipse
-This option creates all the relevant Eclipse projects directly within a Eclipse workspace
+This option creates a github clone, working copy and all the relevant Eclipse projects directly within a Eclipse workspace
   * Start Eclipse (version Mars or later) with a new workspace of your choice.
   * Activate the `File >> Import >> Team >> Team Project Set` menu command
   * Enter the URL: https://github.com/OpenJML/OpenJML/releases/download/0.6.3/openjml-master.psf
   * Click `Finish`
 
 ### Using Git commands directly
-This option allows you to have the working copy of the code separate from the Eclipse workspace itself.
+This option allows you to have the repository clone and working copy of the code separate from the Eclipse workspace itself.
   * Create and cd to a new directory (designated $OPENJML) that will hold the working copies
   * Execute the commands  
 `       git clone https://github.com/OpenJML/OpenJML.git`  
@@ -51,8 +53,6 @@ This option allows you to have the working copy of the code separate from the Ec
   * Enter the path to the $OPENJML directory above as the root directory
   * Make sure that all the projects are selected
   * Click Finish
-
-You may need to clean and rebuild all the projects after they have been constructed in Eclipse.
 
 ## Install Z3 
   * Obtain a copy of Z3 4.3, 4.3.2 and/or the more recent 4.4 from [here](https://z3.codeplex.com/releases).
