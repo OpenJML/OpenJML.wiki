@@ -74,7 +74,7 @@ The following projects will be in your Eclipse workspace:
   * Specs - TODO
   * vendor - TODO
 
-## Running OpemJMLTest
+## Running OpenJMLTest
 This is a good check to make sure your environment is set up correctly. To run the tests, right-click on OpenJMLTest. Go to `Run As -> Run Configurations...`. Select the category for JUnit tests, and click on OpenJMLTest. Hit `Run`.
 
 It will be obvious if the setup is incorrect; keep an eye on the console output.
