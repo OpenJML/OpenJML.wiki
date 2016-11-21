@@ -1,15 +1,8 @@
 # Creating a New OpenJML Release
 
-Creating a new OpenJML release involves three major steps:
+## Adjusting the version in the Eclipse plugins
 
-1. Preparing the local repository structure for a release.
-2. Creating a release build.
-3. Publishing the release. 
-4. Switch back to the master branch.
-
-The following sections document this process. 
-
-## Preparing the local repository 
+This step adjusts the version number of the various Eclipse plugins and creates the release plugins in the update site staging area.
 
 First
 
@@ -17,7 +10,7 @@ First
 
 Then, set the version number. 
 
-1. Choose the version, say x.x.x
+1. Choose the version, say x.y.z (it may be more than three digits)
 1. Open feature.xml in the OpenJMLFeature project
 1. On the Overview page, enter the version number in the 'Version:' field
 1. Under 'Exporting' (lower right), click 'Synchronize'.
@@ -31,39 +24,31 @@ Then, set the version number.
 1. Save all files again
 1. Commit the changes. Note that changes need to be committed in multiple repositories: OpenJML itself, JMLAnnotations, Specs, OpenJML-UpdateSite.
 
-Then do the following: 
+## Pushing the new version to Git and the update site
 
-Create a new branch based on your current branch. If this is not a bugfix release (that is, a minor revision to a previous release) the branch you are currently on should be `master`, using the commands to follow. 
+This action is automated in the following script, which must be run in the OpenJML/OpenJML directory in 
+your git working copy.
 
-Change directories to the OpenJML directory (which will depend on the location of your working copy)
+./release-branches.sh x.y.z
 
-    # cd .../OpenJML/OpenJML
+where x.y.z is the new version number.
+This script creates new branches and tags for the release and pushes the staged update site to the sourceforge directory that holds the update site (http://jmlspecs.sourceforge.net/openjml-updatesite)
 
-In the following command, you should replace `x.x.x` with the version number of the release. 
+It also creates the release files in the current (OpenJML/OpenJML) directory:
+ `openjml-<version>-<date>.tar.gz` and `openjml-<version>-<date>.zip`. 
 
-    # git checkout -b x.x.x
+## Publishing the Release to GitHub
 
-## Creating a Release Build
+To publish the release to GitHub, do the following: 
 
-Next you'll need to create a distribution. Do do this, use the following command: 
+1. Visit the releases page, here: https://github.com/OpenJML/OpenJML/releases/new
+1. Expand the "target" dropdown and select the branch named x.y.z as the basis for the release. 
+1. Fill in the text fields to read:  
+* Line 1) x.y.z @ target: x.y.z
+* Line 2) Vx.y.z
+* Line 3) Add appropriate description in the comment box
+1. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
 
-    # ant -f build-bash.xml release
-
-This will create two files in your current directory: `openjml-<version>-<date>.tar.gz` and `openjml-<version>-<date>.zip`. 
-
-## Publishing the Release
-
-To publish your work, do the following: 
-
-1. Push your new branch to GitHub. 
-2. Visit the releases page, here: https://github.com/OpenJML/OpenJML/releases/new
-3. Title the release with the previously supplied version string in step 2. 
-4. Expand the "target" dropdown and select the branch you just created as the basis for the release. 
-5. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
-
-## Switch back to the working branch
-
-    # git checkout master
 
 
 
