@@ -44,9 +44,9 @@ To publish the release to GitHub, do the following:
 1. Visit the releases page, here: https://github.com/OpenJML/OpenJML/releases/new
 1. Expand the "target" dropdown and select the branch named x.y.z as the basis for the release. 
 1. Fill in the text fields to read:  
-Line 1) x.y.z @ target: x.y.z
-Line 2) Vx.y.z
-Line 3) Add appropriate description in the comment box
+   * Line 1) x.y.z @ target: x.y.z
+   * Line 2) Vx.y.z
+   * Line 3) Add appropriate description in the comment box
 1. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
 
 
