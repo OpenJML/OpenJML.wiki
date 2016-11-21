@@ -45,7 +45,7 @@ This option allows you to have the repository clone and working copy of the code
 `       git clone https://github.com/OpenJML/OpenJMLDemo.git`  
 `       git clone https://github.com/OpenJML/Specs.git`  
 `       git clone https://github.com/OpenJML/OpenJML-UpdateSite.git`  
-  * Start Eclipse (version Mars or later) in a new workspace
+  * Start Eclipse (version Neon or later) in a new workspace
   * Activate the `File >> Import...` menu command
   * Select `General >> Existing Projects into Workspace`, and click `Next`
   * Enter the path to the $OPENJML directory above as the root directory
