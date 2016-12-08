@@ -3,13 +3,15 @@
 The following instructions set up a clean development environment for OpenJML. These instructions are for the Eclipse development environment; they will need to be adapted by the developer for other environments.
 
 ## Install Java
-Because OpenJML uses OpenJDK, it turns out that you must develop the OpenJML for Java 7 with a Java 7 compiler and runtime environment. Similarly you must have Java 8 to work on OpenJML for Java 8 (which uses OpenJDK for Java 8).
+Because OpenJML uses OpenJDK, it turns out that you must develop the OpenJML for Java 8 with a Java 8 compiler and runtime environment. (Similarly you must have Java 7 to work on OpenJML for Java 7, which uses OpenJDK for Java 7).
+All new development is being applied to Java8.
 
 So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use, in the list of installed JREs under the Java Preferences.
 Releases of Java can be obtained from OpenJDK (http://openjdk.java.net/projects/jdk8u/) or Oracle (http://www.oracle.com/technetwork/java/javase/downloads).
 
 ## Install Eclipse
-If you use Eclipse to develop Java programs, install a current version of Eclipse. Eclipse Mars or Neon is recommended. Note that Neon requires Java 8 to run. 
+If you use Eclipse to develop Java programs, install a current version of Eclipse. 
+OpenJML for Java 8 requires at Eclipse Neon 1a (4.6.1). 
 
 You will need at least the following plugins:
   * Eclipse Java Development Tools (JDT)
