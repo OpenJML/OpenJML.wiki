@@ -85,6 +85,6 @@ It will be obvious if the setup is incorrect; keep an eye on the console output.
 Be sure that 'ant' and 'java are available on your $PATH and that $JAVA_HOME is properly set.
 
 In the OpenJMLTest directory, run the command 
-<ant -f build_OpenJMLTest.xml -Declipse.home=/path/to/eclipse cleanall build OpenJMLTest || exit 1>
+`ant -f build_OpenJMLTest.xml -Declipse.home=/path/to/eclipse cleanall build OpenJMLTest || exit 1`
 in which '/path/to/eclipse' is replaced by the absolute path to the Eclipse installation directory (i.e., the directory that contains the eclipse executable).
 
