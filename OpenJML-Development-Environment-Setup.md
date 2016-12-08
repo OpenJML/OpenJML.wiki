@@ -24,7 +24,7 @@ These are suggested:
 
 You also need to setup Eclipse to use the correct version of Java.
   * In `Window >> Preferences >> Java >> Installed JREs`, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
-  * In `Window >> Preferences >> Java >> Compiler`, set the Workspace preferences for the JDK Compiler compliance level for your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
+  * In `Window >> Preferences >> Java >> Compiler`, se/home/dcok/apps/eclipse-java-neon2t the Workspace preferences for the JDK Compiler compliance level for your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
 
 ## Create a working copy from github
 The OpenJML source code resides in several repositories. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
@@ -55,13 +55,13 @@ This option allows you to have the repository clone and working copy of the code
   * Click Finish
 
 ## Install Z3 
-  * Obtain a copy of Z3 4.3, 4.3.2 and/or the more recent 4.4 from [here](https://z3.codeplex.com/releases).
+  * Obtain a copy of Z3 4.4 from [here](https://z3.codeplex.com/releases).
   * Extract the resulting archive to somewhere on your computer. The path of the installation will be important when configuring OpenJML below.
 
 ## Create the openjml.properties file
 The development environment requires some customization to your local environment. This customization is specified in the file $OPENJML/OpenJML/OpenJML/openjml.properties. This file is not present on initial import, so steps must be taken to create and configure this file.
   * Create this file by copying $OPENJML/OpenJML/OpenJML/openjml-template.properties to $OPENJML/OpenJML/OpenJML/openjml.properties and editing it.
-  * Once created, edit it. In openjml.properties, add the absolute path to the Z3 executable (`bin/z3.exe`) as the value of the property `openjml.prover.z3_4_3`.
+  * Once created, edit it. In openjml.properties, add the absolute path to the Z3 executable (`bin/z3.exe`) as the value of the property `openjml.prover.z3_4_4`.
 
 ## Structure of the development environment
 The following projects will be in your Eclipse workspace:
@@ -76,7 +76,15 @@ The following projects will be in your Eclipse workspace:
   * Specs - TODO
   * vendor - TODO
 
-## Running OpenJMLTest
+## Running OpenJMLTest within Eclipse
 This is a good check to make sure your environment is set up correctly. To run the tests, right-click on OpenJMLTest. Go to `Run As -> Run Configurations...`. Select the category for JUnit tests, and click on OpenJMLTest. Hit `Run`.
 
 It will be obvious if the setup is incorrect; keep an eye on the console output.
+
+## Running OpenJML tests as a command-line task
+Be sure that 'ant' and 'java are available on your $PATH and that $JAVA_HOME is properly set.
+
+In the OpenJMLTest directory, run the command 
+<ant -f build_OpenJMLTest.xml -Declipse.home=/path/to/eclipse cleanall build OpenJMLTest || exit 1>
+in which '/path/to/eclipse' is replaced by the absolute path to the Eclipse installation directory (i.e., the directory that contains the eclipse executable).
+
