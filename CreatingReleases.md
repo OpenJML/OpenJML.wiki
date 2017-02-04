@@ -26,6 +26,8 @@ Then, set the version number.
 
 ## Pushing the new version to Git and the update site
 
+### Using a command-line script
+
 This action is automated in the following script, which must be run in the OpenJML/OpenJML directory in 
 your git working copy.
 
@@ -36,6 +38,10 @@ This script creates new branches and tags for the release and pushes the staged 
 
 It also creates the release files in the current (OpenJML/OpenJML) directory:
  `openjml-<version>-<date>.tar.gz` and `openjml-<version>-<date>.zip`. 
+
+### Using Eclipse
+The above action is more conveniently completed in Eclipse by executing the External Run Configuration named 
+'Make release branches and push to sourceforge'. This action automatically determines the most recent release and executes the release script for that release.
 
 ## Publishing the Release to GitHub
 
