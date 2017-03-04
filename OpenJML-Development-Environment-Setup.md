@@ -91,7 +91,7 @@ This is a good check to make sure your environment is set up correctly. To run t
 It will be obvious if the setup is incorrect; keep an eye on the console output.
 
 ## Running OpenJML tests as a command-line task
-Be sure that 'ant' and 'java are available on your $PATH and that $JAVA_HOME is properly set.
+Be sure that 'ant' and 'java' are available on your $PATH and that $JAVA_HOME is properly set.
 
 In the OpenJMLTest directory, run the command 
 `ant -f build_OpenJMLTest.xml -Declipse.home=/path/to/eclipse cleanall build OpenJMLTest || exit 1`
