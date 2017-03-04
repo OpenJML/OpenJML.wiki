@@ -37,6 +37,8 @@ You also need to setup Eclipse to use the correct version of Java.
       * Import openjml-formal.xml
    * Team - Git - Commiting
       * Uncheck 'Use staging View'
+   * Run/Debug - Console
+      * Uncheck 'Limit console output'
 
 ## Create a working copy from github
 The OpenJML source code resides in several repositories. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
