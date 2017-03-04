@@ -13,6 +13,9 @@ Releases of Java can be obtained from OpenJDK (http://openjdk.java.net/projects/
 If you use Eclipse to develop Java programs, install a current version of Eclipse. 
 OpenJML for Java 8 requires at Eclipse Neon 1a (4.6.1). 
 
+To work with OpenJML, Eclipse typically needs more than the default amount of memory.
+  * In the eclipse.ini file in the Eclipse installation, change the -Xmx entry to something like -Xmx4096m
+
 You will need at least the following plugins:
   * Eclipse Java Development Tools (JDT)
   * Eclipse Plugin Development Environment (PDE)
