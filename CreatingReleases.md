@@ -1,5 +1,11 @@
 # Creating a New OpenJML Release
 
+Releases of OpenJML are hosted in two places
+  * The GitHub site contains zip and tar files of each release, downloadable as is customary for GitHub
+  * The Sourceforge project site at http://jmlspecs.sourceforge.net contains both downloadable files for
+    the command-line tool and the Eclipse update site for the Eclipse plugin. (Currently GitHub does not have
+    a means to host Eclipse plugin sites, so the sourceforge site has been retained for this purpose.)
+
 ## Adjusting the version in the Eclipse plugins
 
 This step adjusts the version number of the various Eclipse plugins and creates the release plugins in the update site staging area.
