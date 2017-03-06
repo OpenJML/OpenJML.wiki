@@ -74,7 +74,7 @@ This option allows you to have the repository clone and working copy of the code
 
 ## Create the openjml.properties file
 The development environment requires some customization to your local environment. This customization is specified in the file $OPENJML/OpenJML/OpenJML/openjml.properties. This file is not present on initial import, so steps must be taken to create and configure this file.
-  * Create this file by copying $OPENJML/OpenJML/OpenJML/openjml-template.properties to $OPENJML/OpenJML/OpenJMLTest/openjml.properties and editing it. Note that the openjml.properties file $OPENJML/OpenJML/OpenJML**Test** directory for the test to execute properly.
+  * Create this file by copying $OPENJML/OpenJML/OpenJML/openjml-template.properties to $OPENJML/OpenJML/OpenJMLTest/openjml.properties and editing it. Note that the openjml.properties file $OPENJML/OpenJML/OpenJML_**Test**_ directory for the test to execute properly.
   * Once created, edit it. In openjml.properties, add the absolute path to the Z3 executable (`bin/z3.exe`) as the value of the property `openjml.prover.z3_4_4`.
 
 ## Structure of the development environment
