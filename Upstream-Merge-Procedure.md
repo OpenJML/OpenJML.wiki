@@ -6,8 +6,10 @@ On GitHub, the matching release is here: https://github.com/OpenJML/jdk8u-dev-la
 
 To get things in order, you can execute the following commands:
 
+```shell
 git clone https://github.com/OpenJML/OpenJML.git
 cd OpenJML
 git checkout jdk8u
 git subtree split --prefix OpenJDK/trunk/langtools
 git subtree pull --prefix OpenJDK/trunk/langtools https://github.com/OpenJML/jdk8u-dev-langtools refs/tags/jdk8u72-b04
+```
