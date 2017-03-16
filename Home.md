@@ -13,7 +13,7 @@ It requires Java 1.8 to run.
   * Additional information about JML and past projects and tools can be found at the [JML site](http://www.jmlspecs.org).
 
 Additional information is found on these pages and links therein:
-  * [How to setup a development environment][OpenJML-Development-Environment-Setup]
+  * [How to setup a development environment][OpenJML Development Environment Setup]
   * [How to use the development environment](How-to-use-the-OpenJML-development-environment)
   * [How to create an OpenJML release](CreatingReleases)
 
