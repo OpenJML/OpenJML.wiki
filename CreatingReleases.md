@@ -22,7 +22,7 @@ Then, set the version number.
 1. Under 'Exporting' (lower right), click 'Synchronize'.
 1. On the resulting dialog, choose 'Force feature version into plug-in and fragment manifests" and click 'Finish'.
 1. Save all files
-1. Run the External Run Cunfiguration named 'Build and Test Release' (to ensure there are current jar files for OpenJML and the tests are successful). If the tests fails, debug and start over with the release.
+1. Run the External Run Cunfiguration named 'Build and Test OpenJML Release' (to ensure there are current jar files for OpenJML and the tests are successful). If the tests fails, debug and start over with the release.
 1. Open site.xml in OpenJML-UpdateSite
 1. Select the category 'org.jmlspecs.openjml.OpenJMLPlugin' with a single-click
 1. Click 'Add Feature', select the current version of org.jmlspecs.openjml.OpenJMLFeature from the list (likely near the bottom). It should have the same version number as above. Click OK.
