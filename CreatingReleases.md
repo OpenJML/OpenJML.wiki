@@ -12,7 +12,7 @@ This step adjusts the version number of the various Eclipse plugins and creates 
 
 First
 
-* Ensure the local repository is in the committed state and there are no pending changes or merges.
+* Ensure the local repository has the 'master' branch checked out, is in the committed state, and there are no pending changes or merges.
 
 Then, set the version number. 
 
