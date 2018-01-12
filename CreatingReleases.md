@@ -42,8 +42,8 @@ your git working copy.
 where x.y.z is the new version number.
 This script creates new branches and tags for the release and pushes the staged update site to the sourceforge directory that holds the update site (http://jmlspecs.sourceforge.net/openjml-updatesite)
 
-It also creates the release files in the current (OpenJML/OpenJML) directory:
- `openjml-<version>-<date>.tar.gz` and `openjml-<version>-<date>.zip`. 
+It also creates the release file in the current (OpenJML/OpenJML) directory:
+  `openjml-<version>-<date>.zip`. 
 
 ### Using Eclipse
 The above action is more conveniently completed in Eclipse by executing the External Run Configuration named 
