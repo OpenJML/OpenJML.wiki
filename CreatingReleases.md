@@ -21,14 +21,16 @@ Then, set the version number.
 1. On the Overview page, enter the version number in the 'Version:' field
 1. Under 'Exporting' (lower right), click 'Synchronize'.
 1. On the resulting dialog, choose 'Force feature version into plug-in and fragment manifests" and click 'Finish'.
+1. If changes have been made to the Solvers project (e.g., changing the set of solvers shipped), then repeat the steps 1-5 for the SMTSolvers feature project, using its own new version number.
 1. Save all files
 1. Run the External Run Configuration named 'Build and Test OpenJML Release' (to ensure there are current jar files for OpenJML and the tests are successful). If the tests fail, debug and start over with the release.
 1. Open site.xml in OpenJML-UpdateSite
 1. Select the category 'org.jmlspecs.openjml.OpenJMLPlugin' with a single-click
 1. Click 'Add Feature', select the current version of org.jmlspecs.openjml.OpenJMLFeature from the list (likely near the bottom). It should have the same version number as above. Click OK.
 1. Click 'Build'
+1. If the Solvers project has a new version, then repeat the lasts three steps, this time selecting the current version of org.jmlspecs.SMTSolvers as the feature to add
 1. Save all files again
-1. Commit the changes. Note that changes need to be committed in multiple repositories: OpenJML itself, JMLAnnotations, Specs, OpenJML-UpdateSite, Solvers.
+1. Commit the changes. Note that changes need to be committed in multiple repositories: OpenJML itself, JMLAnnotations, Specs, OpenJML-UpdateSite, Solvers, SMTSolvers.
 
 ## Pushing the new version to Git and the update site
 
@@ -45,7 +47,7 @@ This script creates new branches and tags for the release and pushes the staged 
 It also creates the release file in the current (OpenJML/OpenJML) directory:
   `openjml-<version>-<date>.zip`. 
 
-### Using Eclipse
+### Using Eclipse [NOT UP TO DATE]
 The above action is more conveniently completed in Eclipse by executing the External Run Configuration named 
 'Make release branches and push to sourceforge'. This action automatically determines the most recent release and executes the release script for that release.
 
@@ -60,7 +62,6 @@ To publish the release to GitHub, do the following:
    * Line 2) Vx.y.z
    * Line 3) Add appropriate description in the comment box
 1. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
-
 
 
 
