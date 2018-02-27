@@ -70,14 +70,15 @@ This option allows you to have the repository clone and working copy of the code
   * Make sure that all the projects are selected
   * Click Finish
 
-## Install Z3 
-  * Obtain a copy of Z3 4.4 from [here](https://z3.codeplex.com/releases).
-  * Extract the resulting archive to somewhere on your computer. The path of the installation will be important when configuring OpenJML below.
+Note that SMT Solvers are supplied in the 'Solvers' project.
 
-## Create the openjml.properties file
-The development environment requires some customization to your local environment. This customization is specified in the file $OPENJML/OpenJML/OpenJML/openjml.properties. This file is not present on initial import, so steps must be taken to create and configure this file.
-  * Create this file by copying $OPENJML/OpenJML/OpenJML/openjml-template.properties to $OPENJML/OpenJML/OpenJMLTest/openjml.properties and editing it. Note that the openjml.properties file must be in the $OPENJML/OpenJML/**OpenJMLTest** directory for the unit tests to execute properly.
-  * Once created, edit it. In openjml.properties, add the absolute path to the Z3 executable (`bin/z3.exe`) as the value of the property `openjml.prover.z3_4_4`.
+
+## Optional: Create the openjml.properties file
+You can customize your environment by creating a openjml.properties file. This file contains property definitions that
+are then the defaults instead of any built-in defaults. For example, this mechanism can be used to set default
+command-line options. The openjml.properties file can reside in the current working directory or in your home directory or in the OpenJML installation directory.
+  * Create the openjml.properties file by copying $OPENJML/OpenJML/OpenJML/openjml-template.properties to openjml.properties. 
+  * Once created, edit it, providing property definitions in the usual property name = property value format, typically without spaces.
 
 ## Structure of the development environment
 The following projects will be in your Eclipse workspace:
@@ -90,6 +91,8 @@ The following projects will be in your Eclipse workspace:
   * OpenJMLTest - TODO
   * OpenJMLUI - TODO
   * Specs - TODO
+  * Solvers - contains SMT solvers usable by OpenJML
+  * SMTSolvers - the Eclipse feature for the Solvers plug-in
   * vendor - TODO
 
 ## Running OpenJMLTest within Eclipse
