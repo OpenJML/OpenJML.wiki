@@ -61,6 +61,8 @@ This option allows you to have the repository clone and working copy of the code
 `       git clone https://github.com/OpenJML/OpenJMLDemo.git`  
 `       git clone https://github.com/OpenJML/Specs.git`  
 `       git clone https://github.com/OpenJML/OpenJML-UpdateSite.git`  
+`       git clone https://github.com/OpenJML/Solvers.git`  
+`       git clone https://github.com/OpenJML/SMTSolvers.git`  
   * Start Eclipse (version Neon or later) in a new workspace
   * Activate the `File >> Import...` menu command
   * Select `General >> Existing Projects into Workspace`, and click `Next`
