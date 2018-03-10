@@ -10,22 +10,26 @@ So install the appropriate versions of Java on your machine. It is acceptable to
 Releases of Java can be obtained from OpenJDK (http://openjdk.java.net/projects/jdk8u/) or Oracle (http://www.oracle.com/technetwork/java/javase/downloads).
 
 ## Install Eclipse
-If you use Eclipse to develop Java programs, install a current version of Eclipse. 
-OpenJML for Java 8 requires at Eclipse Neon 1a (4.6.1). 
+If you use Eclipse to develop Java programs, install a current version of Eclipse
+for your platform from http://www.eclipse.org/downloads/. 
+We are currently using Neon.3 and Oxygen.1 on MacOS
+Typically, install the 'Eclipse IDE for Eclipse Committers'
 
 To work with OpenJML, Eclipse typically needs more than the default amount of memory.
   * In the eclipse.ini file in the Eclipse installation, change the -Xmx entry to something like -Xmx4096m
 
-You will need at least the following plugins:
+You will need at least the following plugins (included in the 'Committers' package):
   * Eclipse Java Development Tools (JDT)
-  * Eclipse Plugin Development Environment (PDE)
   * Git
-  * Eclipse RCP Testing Tool Project (for GUI tests) - from the Eclipse Marketplace
+  * Eclipse Plugin Development Environment (PDE) [Not included in the 'Java Developers' package]
 
 These are suggested:
+  * Eclipse RCP Testing Tool Project (for GUI tests) - from the Eclipse Marketplace
   * EclEmma coverage plugin (from http://update.eclemma.org/)
 
 You also need to setup Eclipse to use the correct version of Java.
+  * Under Preferences >> Java >> Installed JREs, add a JRE pointing to the location of the Java installation on your system (on a Mac, this is typically the /Library/Java/JavaVirtualMachines/jdk????/Contents/Home folder).
+  * Check the new Installed JRE as the default
 
 ## Customize the workspace Preferences
    * In `Window >> Preferences >> Java >> Installed JREs`, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
@@ -107,4 +111,3 @@ In the OpenJMLTest directory, run the command
 `ant -f build_OpenJMLTest.xml -Declipse.home=/path/to/eclipse cleanall build OpenJMLTest || exit 1`
 in which '/path/to/eclipse' is replaced by the absolute path to the Eclipse installation directory (i.e., the directory that contains the eclipse executable). 
 The results of the tests are contained in HTML pages in OpenJMLTest/junit.
-
