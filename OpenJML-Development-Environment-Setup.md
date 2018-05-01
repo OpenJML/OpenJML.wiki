@@ -28,20 +28,23 @@ These are suggested:
   * EclEmma coverage plugin (from http://update.eclemma.org/)
 
 You also need to setup Eclipse to use the correct version of Java.
-  * Under Preferences >> Java >> Installed JREs, add a JRE pointing to the location of the Java installation on your system (on a Mac, this is typically the /Library/Java/JavaVirtualMachines/jdk????/Contents/Home folder).
+  * Under `Window >> Preferences >> Java >> Installed JREs`, add a JRE pointing to the location of the Java installation on your system (on a Mac, this is typically the `/Library/Java/JavaVirtualMachines/jdk????/Contents/Home` folder).
   * Check the new Installed JRE as the default
 
 ## Customize the workspace Preferences
-   * In `Window >> Preferences >> Java >> Installed JREs`, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
-   * In `Window >> Preferences >> Java >> Compiler`, se/home/dcok/apps/eclipse-java-neon2t the Workspace preferences for the JDK Compiler compliance level for your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
-   * General - Editors - Test Editors
+
+From `Window >> Preferences`
+
+   * In `Java >> Installed JREs`, add a JRE for the version of Java you want to use. It is acceptable to have multiple installed JREs for different versions, but the version you are going to use must be the default.
+   * In `Java >> Compiler`, set the Workspace preferences for the JDK Compiler compliance level for your chosen version of Java. Also choose the checkbox for 'Use default compliance settings'.
+   * `General >> Editors >> Text Editors`
       * Enable 'Insert spaces for tabs'
       * Set 'Tab Width' to 4
-   * Java - Code Style - Import
+   * `Java >> Code Style >> Import`
       * Import openjml-formal.xml
-   * Team - Git - Commiting
+   * `Team >> Git >> Committing`
       * Uncheck 'Use staging View'
-   * Run/Debug - Console
+   * `Run/Debug >> Console`
       * Uncheck 'Limit console output'
 
 ## Create a working copy from github
