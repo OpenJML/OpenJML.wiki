@@ -9,6 +9,44 @@ All new development is being applied to Java8.
 So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use, in the list of installed JREs under the Java Preferences.
 Releases of Java can be obtained from OpenJDK (http://openjdk.java.net/projects/jdk8u/) or Oracle (http://www.oracle.com/technetwork/java/javase/downloads).
 
+## Create an OpenJML working copy from github
+The OpenJML source code resides in several repositories on github. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
+
+You may need to clean and rebuild all the projects after they have been constructed in Eclipse.
+
+### Using Git commands directly
+This option allows you to have the repository clone and working copy of the code separate from the Eclipse workspace itself. This is the recommended approach has it permits easily using the same working copy with
+shell commands or another IDE.
+
+  * Create and cd to a new directory (designated $OPENJML) that will hold the working copies
+  * Execute the commands  
+`       git clone https://github.com/OpenJML/OpenJML.git`  
+`       git clone https://github.com/OpenJML/JMLAnnotations.git`  
+`       git clone https://github.com/OpenJML/OpenJMLDemo.git`  
+`       git clone https://github.com/OpenJML/Specs.git`  
+`       git clone https://github.com/OpenJML/Solvers.git`
+   * If you are going to be creating releases of OpenJML then you also need clones of these repositories:  
+`       git clone https://github.com/OpenJML/OpenJML-UpdateSite.git`  
+`       git clone https://github.com/OpenJML/SMTSolvers.git`  
+  * Start Eclipse (version Neon or later) in a new workspace
+  * Activate the `File >> Import...` menu command
+  * Select `General >> Existing Projects into Workspace`, and click `Next`
+  * Enter the path to the $OPENJML directory above as the root directory
+  * Make sure that all the projects are selected
+  * Click Finish
+
+Note that SMT Solvers are supplied in the 'Solvers' project.
+
+
+### Using Eclipse (follow the instructions below for installing Eclipse first)
+This option creates a github clone, working copy and all the relevant Eclipse projects directly within a Eclipse workspace
+  * Start Eclipse with a new workspace of your choice.
+  * Activate the `File >> Import >> Team >> Team Project Set` menu command
+  * Enter the URL: https://github.com/OpenJML/OpenJML/blob/master/openjml-master.psf
+  * Click `Finish` and wait for the download to complete
+  * Enable Project >> Build Automatically and then Select Project >> Clean (for all projects) to clean and re-build the workspace
+
+
 ## Install Eclipse
 If you use Eclipse to develop Java programs, install a current version of Eclipse
 for your platform from http://www.eclipse.org/downloads/. 
@@ -41,43 +79,11 @@ From `Window >> Preferences`
       * Enable 'Insert spaces for tabs'
       * Set 'Tab Width' to 4
    * `Java >> Code Style >> Import`
-      * Import openjml-formal.xml
+      * Import $OPENJML/OpenJML/OpenJML/openjml-format.xml
    * `Team >> Git >> Committing`
       * Uncheck 'Use staging View'
    * `Run/Debug >> Console`
       * Uncheck 'Limit console output'
-
-## Create a working copy from github
-The OpenJML source code resides in several repositories. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
-
-You may need to clean and rebuild all the projects after they have been constructed in Eclipse.
-
-### Using Eclipse
-This option creates a github clone, working copy and all the relevant Eclipse projects directly within a Eclipse workspace
-  * Start Eclipse (version Mars or later) with a new workspace of your choice.
-  * Activate the `File >> Import >> Team >> Team Project Set` menu command
-  * Enter the URL: https://github.com/OpenJML/OpenJML/releases/download/0.6.3/openjml-master.psf
-  * Click `Finish`
-
-### Using Git commands directly
-This option allows you to have the repository clone and working copy of the code separate from the Eclipse workspace itself.
-  * Create and cd to a new directory (designated $OPENJML) that will hold the working copies
-  * Execute the commands  
-`       git clone https://github.com/OpenJML/OpenJML.git`  
-`       git clone https://github.com/OpenJML/JMLAnnotations.git`  
-`       git clone https://github.com/OpenJML/OpenJMLDemo.git`  
-`       git clone https://github.com/OpenJML/Specs.git`  
-`       git clone https://github.com/OpenJML/OpenJML-UpdateSite.git`  
-`       git clone https://github.com/OpenJML/Solvers.git`  
-`       git clone https://github.com/OpenJML/SMTSolvers.git`  
-  * Start Eclipse (version Neon or later) in a new workspace
-  * Activate the `File >> Import...` menu command
-  * Select `General >> Existing Projects into Workspace`, and click `Next`
-  * Enter the path to the $OPENJML directory above as the root directory
-  * Make sure that all the projects are selected
-  * Click Finish
-
-Note that SMT Solvers are supplied in the 'Solvers' project.
 
 
 ## Optional: Create the openjml.properties file
@@ -89,18 +95,21 @@ command-line options. The openjml.properties file can reside in the current work
 
 ## Structure of the development environment
 The following projects will be in your Eclipse workspace:
-  * JMLAnnotations - TODO
-  * OpenJDK - TODO
-  * OpenJML - TODO
-  * OpenJMLDemo - TODO
-  * OpenJMLFeature - TODO
-  * OpenJMLGUITests - TODO
-  * OpenJMLTest - TODO
-  * OpenJMLUI - TODO
-  * Specs - TODO
-  * Solvers - contains SMT solvers usable by OpenJML
-  * SMTSolvers - the Eclipse feature for the Solvers plug-in
-  * vendor - TODO
+  * JMLAnnotations - Definitions of Java annotations used by JML
+  * OpenJDK - The snapshot of OpenJDK currently used
+  * OpenJML - The core software of OpenJML
+  * OpenJMLDemo - Some demo material
+  * OpenJMLFeature - The Eclipse Feature plugin for the OpenJML Eclipse plugin
+  * OpenJML-UpdateSite - The staging area for release builds of the OpenJML plugin
+  * OpenJMLGUITests - Not yet used
+  * OpenJMLTest - Test material for OpenJML
+  * OpenJMLUI - The core software of the OpenJML Eclipse plugin
+  * Specs - JML specifications of the Java system libraries
+  * Solvers - SMT solvers usable by OpenJML
+  * SMTSolvers - The Eclipse feature for the Solvers plug-in
+  * vendor - A vendor branch for OpenJDK
+
+To use the current development version of OpenJML, set the OpenJML and Specs projects to the 'development' instead of 'master' branch.
 
 ## Running OpenJMLTest within Eclipse
 This is a good check to make sure your environment is set up correctly. To run the tests, right-click on OpenJMLTest. Go to `Run >> Run Configurations...`. Select the category for JUnit tests, and click on OpenJMLTest. Hit `Run`.
