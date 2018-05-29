@@ -28,14 +28,16 @@ shell commands or another IDE.
    * If you are going to be creating releases of OpenJML then you also need clones of these repositories:  
 `       git clone https://github.com/OpenJML/OpenJML-UpdateSite.git`  
 `       git clone https://github.com/OpenJML/SMTSolvers.git`  
-  * Start Eclipse (version Neon or later) in a new workspace
+Note that SMT Solvers are supplied in the 'Solvers' project.
+
+Once Eclipse is installed, do the following:
+  * Start Eclipse in a new workspace
   * Activate the `File >> Import...` menu command
   * Select `General >> Existing Projects into Workspace`, and click `Next`
   * Enter the path to the $OPENJML directory above as the root directory
   * Make sure that all the projects are selected
   * Click Finish
-
-Note that SMT Solvers are supplied in the 'Solvers' project.
+  * Enable Project >> Build Automatically and then Select Project >> Clean (for all projects) to clean and re-build the workspace
 
 
 ### Using Eclipse (follow the instructions below for installing Eclipse first)
