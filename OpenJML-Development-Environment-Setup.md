@@ -116,7 +116,7 @@ To use the current development version of OpenJML, set the OpenJML and Specs pro
 ## Running OpenJMLTest within Eclipse
 This is a good check to make sure your environment is set up correctly. To run the tests, right-click on OpenJMLTest. Go to `Run >> Run Configurations...`. Select the category for JUnit tests, and click on OpenJMLTest. Hit `Run`.
 
-It will be obvious if the setup is incorrect; keep an eye on the console output.
+It will be obvious if the setup is incorrect; keep an eye on the console output. There are a few thousand tests; they take several hours to run. There are a number (typically < 50) tests that do not succeed; these are fixes in progress or features not yet implemented.
 
 ## Running OpenJML tests as a command-line task
 Be sure that 'ant' and 'java' are available on your $PATH and that $JAVA_HOME is properly set.
