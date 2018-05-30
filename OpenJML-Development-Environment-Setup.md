@@ -9,6 +9,10 @@ All new development is being applied to Java8.
 So install the appropriate versions of Java on your machine. It is acceptable to have multiple versions present, though then you have to tell Eclipse which to use, in the list of installed JREs under the Java Preferences.
 Releases of Java can be obtained from OpenJDK (http://openjdk.java.net/projects/jdk8u/) or Oracle (http://www.oracle.com/technetwork/java/javase/downloads).
 
+## Install Eclipse
+
+If you want to use Eclipse as your Java IDE, follow the instructions [[here][InstallingEclipse]].
+
 ## Create an OpenJML working copy from github
 The OpenJML source code resides in several repositories on github. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
 
@@ -44,7 +48,7 @@ Once Eclipse is installed, do the following:
 This option creates a github clone, working copy and all the relevant Eclipse projects directly within a Eclipse workspace
   * Start Eclipse with a new workspace of your choice.
   * Activate the `File >> Import >> Team >> Team Project Set` menu command
-  * Enter the URL: https://github.com/OpenJML/OpenJML/blob/master/openjml-master.psf
+  * Enter the URL: https://raw.githubusercontent.com/OpenJML/OpenJML/master/openjml-master.psf
   * Click `Finish` and wait for the download to complete
   * Enable Project >> Build Automatically and then Select Project >> Clean (for all projects) to clean and re-build the workspace
 
