@@ -20,12 +20,22 @@ Index to wiki pages.
 * [Default signals_only clause](DefaultSignalsOnlyClause)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
 * [Proposal to drop informal descriptions](InformalDescriptions)
+* [Java contracts](JavaContracts)
+* [JIR](JIR)
 
 ### Misc other stuff
 
+* [JML Winter School](JML-Winter-School)
 * [Dafny bib entry](DafnyBibEntry)
 
 ### Uncategorized
 
 * [Examples](ExamplesIndex)
 * [Exercises](ExercisesFromJMLWinterSchool)
+
+
+### Non-OpenJML pages
+
+* [JAJML](JAJML)
+* [JAJML How to](JAJMLHowTo)
+* [JDT, Jikes parser notes](JDT,-Jikes-parser-notes)
