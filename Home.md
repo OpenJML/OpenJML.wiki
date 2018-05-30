@@ -8,6 +8,8 @@ Index to wiki pages.
 
 ### Pages about using the development environment
 
+* [Installing Eclipse](InstallingEclipse)
+* [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML_Development-environment)
 * [Creating OpenJML releases](CreatingReleases)
 
 ### Pages holding general discussions and proposals about JML
@@ -16,6 +18,8 @@ Index to wiki pages.
 * [Model fields in constructor preconditions](ConstructorPreconditions)
 * [Syntax changes proposed at Dagstuhl](DagstuhlSyntaxChanges)
 * [Default signals_only clause](DefaultSignalsOnlyClause)
+* [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
+* [Proposal to drop informal descriptions](InformalDescriptions)
 
 ### Misc other stuff
 
@@ -24,3 +28,4 @@ Index to wiki pages.
 ### Uncategorized
 
 * [Examples](ExamplesIndex)
+* [Exercises](ExercisesFromJMLWinterSchool)
