@@ -12,7 +12,7 @@ Index to wiki pages.
 
 ### Pages holding general discussions and proposals about JML
 
-* [Development Strategy 2015](DevelopmentStrategy)
+* [Development Strategy 2015](DevelopmentNotes)
 * [Model fields in constructor preconditions](ConstructorPreconditions)
 * [Syntax changes proposed at Dagstuhl](DagstuhlSyntaxChanges)
 * [Default signals_only clause](DefaultSignalsOnlyClause)
@@ -23,4 +23,4 @@ Index to wiki pages.
 
 ### Uncategorized
 
-* [Developer concerns]{Developer-Questions-and-Concerns)
+* [Developer concerns]{Developer Questions and Concerns)
