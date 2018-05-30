@@ -11,7 +11,7 @@ Users can download the command-line tool from <http://jmlspecs.sourceforge.net> 
 
 The Eclipse plugin's update site is maintained at <http://jmlspecs.sourceforge.net/openjml-updatesite>. 
 
-[A github project website](https://openjml.org) contains user-guide information about setting up and using OpenJML and about the implementation status of various JML features in OpenJML. 
+[A github project website](https://www.openjml.org) contains user-guide information about setting up and using OpenJML and about the implementation status of various JML features in OpenJML. 
 
 Information for developers is maintained on the wiki containing this page ([here](https://github.com/openjml/openjml/wiki))
 
