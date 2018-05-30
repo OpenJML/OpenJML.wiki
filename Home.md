@@ -6,10 +6,14 @@ Persons wanting to download and use released versions of OpenJML should use [thi
 
 Index to wiki pages.
 
-### Pages about using the development environment.
+### Pages about using the development environment
 
+* [Creating OpenJML releases](CreatingReleases)
 
+### Pages holding general discussions and proposals about JML
 
-### Pages holding general discussions and proposals about JML.
+* [Model fields in constructor preconditions](ConstructorPreconditions)
 
-[Model fields in constructor preconditions](ConstructorPreconditions)
+### Misc other stuff
+
+* [Dafny bib entry](DafnyBibEntry)
