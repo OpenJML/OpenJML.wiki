@@ -9,12 +9,13 @@ Index to wiki pages.
 ### Pages about using the development environment
 
 * [Creating OpenJML releases](CreatingReleases)
-* [Syntax changes proposed at Dagsthul](DagstuhlSyntaxChanges)
-* [Default signals_only clause](DefaultSignalsOnlyClause)
 
 ### Pages holding general discussions and proposals about JML
 
+* [Development Strategy 2015](DevelopmentStrategy)
 * [Model fields in constructor preconditions](ConstructorPreconditions)
+* [Syntax changes proposed at Dagstuhl](DagstuhlSyntaxChanges)
+* [Default signals_only clause](DefaultSignalsOnlyClause)
 
 ### Misc other stuff
 
@@ -22,4 +23,4 @@ Index to wiki pages.
 
 ### Uncategorized
 
-* (Developer concerns){Developer-Questions-and-Concerns)
+* [Developer concerns]{Developer-Questions-and-Concerns)
