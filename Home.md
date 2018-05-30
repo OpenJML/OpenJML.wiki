@@ -10,4 +10,6 @@ Index to wiki pages.
 
 
 
-### Pages holding general discussions about JML.
+### Pages holding general discussions and proposals about JML.
+
+[Model fields in constructor preconditions](ConstructorPreconditions)
