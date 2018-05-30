@@ -8,7 +8,7 @@ Index to wiki pages.
 
 ### Pages about using the development environment
 
-* [Installing Eclipse](InstallingEclipse)
+* [Installing Eclipse](Installing-Eclipse)
 * [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML_Development-environment)
 * [Creating OpenJML releases](CreatingReleases)
 
