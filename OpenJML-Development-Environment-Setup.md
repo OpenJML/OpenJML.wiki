@@ -45,7 +45,7 @@ Then link to those clones within an Eclipse workspace by doing the following ste
 
 
 ### Using Eclipse to create clones within an Eclipse workspace
-This option creates a github clone, working copy and all the relevant Eclipse projects directly within a Eclipse workspace
+This option creates a github clone, working copy and all the relevant Eclipse projects directly within a Eclipse workspace. This technique may fail to produce a buildable environment if an instance of the OpenJML plugin is already installed in the Eclipse instance being used.
   * Start Eclipse with a new workspace of your choice.
   * Activate the `File >> Import >> Team >> Team Project Set` menu command
   * Enter the URL: https://raw.githubusercontent.com/OpenJML/OpenJML/master/openjml-master.psf
