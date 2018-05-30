@@ -11,7 +11,7 @@ Releases of Java can be obtained from OpenJDK (http://openjdk.java.net/projects/
 
 ## Install Eclipse
 
-If you want to use Eclipse as your Java IDE, follow the instructions [here](InstallingEclipse).
+If you want to use Eclipse as your Java IDE, follow the instructions [here](Installing-Eclipse).
 
 ## Create an OpenJML working copy from github
 The OpenJML source code resides in several repositories on github. Within a working copy, clones of these repositories are expected to reside in a specific relationship to each other. There are two simple means to create this structure.
