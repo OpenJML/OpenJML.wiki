@@ -1,16 +1,20 @@
 # OpenJML
 
-OpenJML is a new suite of JML tools, including RAC and ESC, that will work with the most recent versions of Java. OpenJML is built on Sun™'s OpenJDK, the open source implementation of javac. 
+OpenJML is a suite of tools that operate on Java programs annotated with specifications in the Java Modeling Langauge (JML); the tools include runtime assertion checking and static deductive verification. OpenJML is built on Oracle™'s OpenJDK, the open source implementation of javac, and is up to date with Java 8. 
 
-The main set of web pages for OpenJML is [here](http://jmlspecs.sourceforge.net). 
+The main set of web pages for OpenJML is [here](https://github.com/openjml). 
 
 ## Users
 
-Users can download the command-line tool from <http://jmlspecs.sourceforge.net>. 
-
-<http://jmlspecs.sourceforge.net> also contains user-guide information about setting up and using OpenJML and about the implementation status of various JML features in OpenJML. 
+Users can download the command-line tool from <http://jmlspecs.sourceforge.net> or from the 
+[github release page](https://github.com/OpenJML/OpenJML/releases). 
 
 The Eclipse plugin's update site is maintained at <http://jmlspecs.sourceforge.net/openjml-updatesite>. 
+
+[A github project website](https://openjml.org) contains user-guide information about setting up and using OpenJML and about the implementation status of various JML features in OpenJML. 
+
+Information for developers is maintained on the wiki containing this page ([here](https://github.com/openjml/openjml/wiki))
+
 
 ## Developers
 
