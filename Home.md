@@ -25,6 +25,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Multiple represents clauses](MultipleRepresentsClauses)
 * [Non-null modifiers in arrays](NonNullModifiers)
 * [Pure methods as helper methods](PureMethodsCanBeHelperMethods)
+* [Proposed Quantifier changes](QuantifierChanges)
 * [\created semantics](ObjectCreated)
 * [Dagstuhl discussion 2009](NotesDagstuhl)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
@@ -32,6 +33,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Proposal to drop informal descriptions](InformalDescriptions)
 * [Java contracts](JavaContracts)
 * [JIR](JIR)
+* Refactoring: [Intro](RefactorIntroduction)[Tools](RefactoringTools) (and pages mentioned on the Tools page)
 
 ### Misc other stuff
 
