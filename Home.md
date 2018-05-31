@@ -24,6 +24,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Proposal to simplify file suffixes](LanguageChangeProposal2009SimplifyingRefinesAndSuffixes)
 * [Multiple represents clauses](MultipleRepresentsClauses)
 * [Non-null modifiers in arrays](NonNullModifiers)
+* [Pure methods as helper methods](PureMethodsCanBeHelperMethods)
 * [\created semantics](ObjectCreated)
 * [Dagstuhl discussion 2009](NotesDagstuhl)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
@@ -47,6 +48,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 
 * [JML2](JML2)
 * [JML Documentation](JMLDocumentation)
+* [SVN Management](Commit-Eclipse-Package-To-Our-SVN)
 
 ### Non-OpenJML pages
 
@@ -57,4 +59,5 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 ### Other obsolete or abandoned projects
 
 * [Open JIR](OpenJIR)
+
 Some JML-related projects that have since been abandoned have discussion pages here. These pages are not organized or categorized. The projects include JML4, JML6, JMLEclipse, JmlTests.
