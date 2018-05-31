@@ -1,4 +1,4 @@
-JML2 is the name of the active codebase for the current (5.5+) release of the JML Common Tools. This page contains links and descriptive notes to help developers working with or reading from JML2. 
+JML2 is the name of the active codebase for the current (5.5+) release of the JML Common Tools. This page contains links and descriptive notes to help developers working with or reading from JML2. _These tools are being replaced by OpenJML._
 
 # Features
 
