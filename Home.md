@@ -19,6 +19,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Syntax changes proposed at Dagstuhl](DagstuhlSyntaxChanges)
 * [Default signals_only clause](DefaultSignalsOnlyClause)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
+* [ECOOP 2007 BoF discussion](JMLECOOP2007BoFNotes)
 * [Proposal to drop informal descriptions](InformalDescriptions)
 * [Java contracts](JavaContracts)
 * [JIR](JIR)
