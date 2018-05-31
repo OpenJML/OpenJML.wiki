@@ -41,7 +41,7 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 * [Proposal to drop informal descriptions](InformalDescriptions)
 * [Java contracts](JavaContracts)
 * [JIR](JIR)
-* Refactoring: [Intro](RefactorIntroduction)[Tools](RefactoringTools) (and pages mentioned on the Tools page)
+* Refactoring: [Intro](RefactorIntroduction) [Tools](RefactoringTools) (and pages mentioned on the Tools page)
 * [Temporal JML](temporalJML)
 
 ### Misc other stuff
