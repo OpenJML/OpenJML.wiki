@@ -8,6 +8,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 
 ### Pages about using the development environment
 
+* [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup)
 * [Installing Eclipse](Installing-Eclipse)
 * [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
 * [Creating OpenJML releases](CreatingReleases)
@@ -19,6 +20,12 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Syntax changes proposed at Dagstuhl](DagstuhlSyntaxChanges)
 * [Default signals_only clause](DefaultSignalsOnlyClause)
 * [Let Expressions](LetExpressions)
+* [Proposal to drop spec merging](LanguageChangeProposal2009NoSpecMerging)
+* [Proposal to simplify file suffixes](LanguageChangeProposal2009SimplifyingRefinesAndSuffixes)
+* [Multiple represents clauses](MultipleRepresentsClauses)
+* [Non-null modifiers in arrays](NonNullModifiers)
+* [\created semantics](ObjectCreated)
+* [Dagstuhl discussion 2009](NotesDagstuhl)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
 * [ECOOP 2007 BoF discussion](JMLECOOP2007BoFNotes)
 * [Proposal to drop informal descriptions](InformalDescriptions)
@@ -34,6 +41,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 
 * [Examples](ExamplesIndex)
 * [Exercises](ExercisesFromJMLWinterSchool)
+* [Vendor branch - obsolete?](OpenJdkVendor)
 
 ### Pages relating to the ISU OpenJML material and site
 
@@ -48,4 +56,5 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 
 ### Other obsolete or abandoned projects
 
+* [Open JIR](OpenJIR)
 Some JML-related projects that have since been abandoned have discussion pages here. These pages are not organized or categorized. The projects include JML4, JML6, JMLEclipse, JmlTests.
