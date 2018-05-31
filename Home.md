@@ -18,6 +18,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Model fields in constructor preconditions](ConstructorPreconditions)
 * [Syntax changes proposed at Dagstuhl](DagstuhlSyntaxChanges)
 * [Default signals_only clause](DefaultSignalsOnlyClause)
+* [Let Expressions](LetExpressions)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
 * [ECOOP 2007 BoF discussion](JMLECOOP2007BoFNotes)
 * [Proposal to drop informal descriptions](InformalDescriptions)
@@ -36,6 +37,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 
 ### Pages relating to the ISU OpenJML material and site
 
+* [JML2](JML2)
 * [JML Documentation](JMLDocumentation)
 
 ### Non-OpenJML pages
@@ -43,3 +45,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [JAJML](JAJML)
 * [JAJML How to](JAJMLHowTo)
 * [JDT, Jikes parser notes](JDT,-Jikes-parser-notes)
+
+### Other obsolete or abandoned projects
+
+Some JML-related projects that have since been abandoned have discussion pages here. These pages are not organized or categorized. The projects include JML4, JML6, JMLEclipse, JmlTests.
