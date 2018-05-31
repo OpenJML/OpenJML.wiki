@@ -12,8 +12,11 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Installing Eclipse](Installing-Eclipse)
 * [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
 * [Creating OpenJML releases](CreatingReleases)
+* [Upstream Merge Procedure](Upstream-Merge-Procedure)
 
 ### Pages holding general discussions and proposals about JML
+
+Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 
 * [Development Strategy 2015](DevelopmentNotes)
 * [Model fields in constructor preconditions](ConstructorPreconditions)
@@ -26,7 +29,12 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Non-null modifiers in arrays](NonNullModifiers)
 * [Pure methods as helper methods](PureMethodsCanBeHelperMethods)
 * [Proposed Quantifier changes](QuantifierChanges)
+* [Semantics of java.lang.Error](SemanticsAndErrors)
+* [Visibility and Immutability](VisibilityAndImmutability)
+* [Visibility and Store-Refs](VisibilityAndStoreRefs)
 * [\created semantics](ObjectCreated)
+* [Weak Behavioral Subtyping](WeakBehavioralSubtyping)
+* [SafeJML](SafeJML)
 * [Dagstuhl discussion 2009](NotesDagstuhl)
 * [Gary's Notes from JML Winter School 2008](GarysNotesFromJMLWinterSchool)
 * [ECOOP 2007 BoF discussion](JMLECOOP2007BoFNotes)
@@ -34,11 +42,17 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Java contracts](JavaContracts)
 * [JIR](JIR)
 * Refactoring: [Intro](RefactorIntroduction)[Tools](RefactoringTools) (and pages mentioned on the Tools page)
+* [Temporal JML](temporalJML)
 
 ### Misc other stuff
 
+* [Teaching Materials](TeachingMaterials)
 * [JML Winter School](JML-Winter-School)
+
+### Bib entries
+
 * [Dafny bib entry](DafnyBibEntry)
+* [Leino: A verifying compiler for a multi-threaded object-oriented language](SpecFlatBibEntry)
 
 ### Uncategorized
 
