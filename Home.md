@@ -63,6 +63,7 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 ### Pages relating to the ISU OpenJML material and site
 
 * [JML2](JML2)
+* [EclipseCvsRepository](EclipseCvsRepository)
 * [JML Documentation](JMLDocumentation)
 * [SVN Management](Commit-Eclipse-Package-To-Our-SVN)
 
