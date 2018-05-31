@@ -51,7 +51,7 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 
 ### Bib entries
 
-* [Dafny bib entry](DafnyBibEntry)
+* [Leino: Specification and Verification of Object-oriented Software}](DafnyBibEntry) (Dafny)
 * [Leino: A verifying compiler for a multi-threaded object-oriented language](SpecFlatBibEntry)
 
 ### Uncategorized
