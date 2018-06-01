@@ -2,7 +2,7 @@
 
 OpenJML is a suite of tools that operate on Java programs annotated with specifications in the Java Modeling Langauge (JML); the tools include runtime assertion checking and static deductive verification. OpenJML is built on Oracle™'s OpenJDK, the open source implementation of javac, and is up to date with Java 8. 
 
-The main set of web pages for OpenJML is [here](https://github.com/openjml). 
+The GitHub project for OpenJML is [here](https://github.com/openjml). 
 
 ## Users
 
@@ -24,6 +24,3 @@ Instructions for those editing the OpenJML source code:
   * [Running Tests](OpenJmlTesting). 
   * [the OpenJDK vendor branch](OpenJdkVendor)
 
-### Links
-
-  * [JSR-308](http://groups.csail.mit.edu/pag/jsr308/specification/java-annotation-design.html#array-syntax), esp. [array syntax](http://groups.csail.mit.edu/pag/jsr308/specification/java-annotation-design.html#array-syntax). 
