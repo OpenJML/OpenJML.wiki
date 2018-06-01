@@ -13,7 +13,7 @@ Download links and information about released versions of OpenJML are [here](htt
 * [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
-* [Maintainance of OpenJML information](OpenJMLMaintenance)
+* [Maintainance of OpenJML information](OpenJML-Maintenance)
 * [Upstream Merge Procedure](Upstream-Merge-Procedure)
 * [Vendor branch - obsolete?](OpenJdkVendor)
 
