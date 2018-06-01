@@ -6,6 +6,10 @@ The [JML Reference manual](https://www.overleaf.com/7530139dznhnjjqchpx#/2621991
 
 The OpenJML tutorial, user guide and reference manual is a LaTex document with sources in GitHub.
 
+## Issues
+
+* The bugs/feature requests database is maintained as part of the GitHub site, [here](https://github.com/OpenJML/OpenJML/issues). The issues list contains many old, obsolete issues from JML; OpenJML issues are either marked with the OpenJML label or are recent (2018+).
+
 ## Websites
 
 ### [openjml.org](https://openjml.org)
