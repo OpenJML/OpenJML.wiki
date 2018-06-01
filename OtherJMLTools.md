@@ -1,7 +1,4 @@
 
-
-![JML logo](https://raw.githubusercontent.com/OpenJML/OpenJML/master/OpenJMLUI/icons/jml-logo-16x16.png)
-
 ![JML logo](http://www.eecs.ucf.edu/~leavens/JML/images/jml-logo-med.png)
 
 # Other JML tools
