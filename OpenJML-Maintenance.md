@@ -1,6 +1,6 @@
 The public information relevant to OpenJML consists of the following:
 
-# Websites
+## Websites
 
 ### [openjml.org](https://openjml.org)
 
@@ -26,4 +26,7 @@ The public information relevant to OpenJML consists of the following:
 * This is the original site of JML material (jmlspecs) and used to contain OpenJML material as well. But the OpenJML content has been moved to Github and the sourceforge site is deprecated for OpenJML. The JMLspecs material may also move, but has not yet.
 * OpenJML still does post releases here.
 
-### 
+### The sourceforge project website at [http://jmlspecs.sourceforge.net](http://jmlspecs.sourceforge.net)
+
+* This is a now obsolete site to hold OpenJML information (now at [openjml.org](http://openjml.org)).
+* It is the site that holds the Eclipse update site for the OpenJML plugin. It also is an alternate download site for the command-line release.
