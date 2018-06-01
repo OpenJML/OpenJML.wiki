@@ -1,5 +1,11 @@
 The public information relevant to OpenJML consists of the following:
 
+## Documents
+
+The [JML Reference manual](https://www.overleaf.com/7530139dznhnjjqchpx#/26219911/) is a joint authoring effort on Overleaf (LaTeX).
+
+The OpenJML tutorial, user guide and reference manual is a LaTex document with sources in GitHub.
+
 ## Websites
 
 ### [openjml.org](https://openjml.org)
