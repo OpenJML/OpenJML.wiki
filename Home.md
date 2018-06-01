@@ -13,6 +13,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
+* [Maintainance of OpenJML information](OpenJMLMaintenance)
 * [Upstream Merge Procedure](Upstream-Merge-Procedure)
 * [Vendor branch - obsolete?](OpenJdkVendor)
 
