@@ -66,14 +66,8 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 * [JML Documentation](JMLDocumentation)
 * [SVN Management](Commit-Eclipse-Package-To-Our-SVN)
 
-### Non-OpenJML pages
+### Other JML projects
 
-* [JAJML](JAJML)
-* [JAJML How to](JAJMLHowTo)
-* [JDT, Jikes parser notes](JDT,-Jikes-parser-notes)
+Other JML related projects, mostly obsolete or abandoned, are described [here](OtherJMLTools).
 
-### Other obsolete or abandoned projects
-
-* [Open JIR](OpenJIR)
-
-Some JML-related projects that have since been abandoned have discussion pages here. These pages are not organized or categorized. The projects include JML4, JML6, JMLEclipse, JmlTests.
+There are a number of related, but stale, wiki pages regarding these projects.
