@@ -14,6 +14,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
 * [Upstream Merge Procedure](Upstream-Merge-Procedure)
+* [Vendor branch - obsolete?](OpenJdkVendor)
 
 ### Pages holding general discussions and proposals about JML
 
@@ -45,21 +46,17 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 * Refactoring: [Intro](RefactorIntroduction) [Tools](RefactoringTools) (and pages mentioned on the Tools page)
 * [Temporal JML](temporalJML)
 
-### Misc other stuff
+### Teaching-related material
 
 * [Teaching Materials](TeachingMaterials)
 * [JML Winter School](JML-Winter-School)
+* [Examples](ExamplesIndex)
+* [Exercises](ExercisesFromJMLWinterSchool)
 
 ### Bib entries
 
 * [Leino: Specification and Verification of Object-oriented Software}](DafnyBibEntry) (Dafny)
 * [Leino: A verifying compiler for a multi-threaded object-oriented language](SpecFlatBibEntry)
-
-### Uncategorized
-
-* [Examples](ExamplesIndex)
-* [Exercises](ExercisesFromJMLWinterSchool)
-* [Vendor branch - obsolete?](OpenJdkVendor)
 
 ### Pages relating to the ISU OpenJML material and site
 
