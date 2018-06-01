@@ -1,4 +1,6 @@
-![](/raw-attachment/wiki/WikiStart/jml-logo-small64.png)
+
+
+![JML logo](https://raw.githubusercontent.com/OpenJML/OpenJML/master/OpenJMLUI/icons/jml-logo-16x16.png)
 
 # Other JML tools
 
