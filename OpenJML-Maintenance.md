@@ -10,7 +10,7 @@ The public information relevant to OpenJML consists of the following:
 ### [GitHub.com/openjml](https://github.com/openjml)
 
 * This is the GitHub project site
-* It includes a wiki at [github.com/openjml/openjml/wiki](https://github.comopenjml/openjml/wiki]
+* It includes a wiki at [github.com/openjml/openjml/wiki](https://github.com/openjml/openjml/wiki]
  * The wiki contains information relevant to _developers_ of OpenJML
  * The wiki is edited through normal wiki editing.
 
