@@ -8,7 +8,7 @@ Use [this site](http://openjml.org) to download and use released versions of Ope
 
 ### Pages about using the development environment
 
-* [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup) and (OpenJmlSetup)
+* [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup) and [OpenJMLSetup](OpenJmlSetup)
 * [Installing Eclipse](Installing-Eclipse)
 * [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
 * [Testing OpenJML](OpenJmlTesting)
