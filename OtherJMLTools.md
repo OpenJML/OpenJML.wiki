@@ -16,7 +16,7 @@ See the [JMLSpecs](http://www.jmlspecs.org) web site for [information on downloa
   * The current release is available from [the OpenJML web site](http://jmlspecs.sourceforge.net). 
   * The OpenJML Eclipse plug-in is available from the Eclipse update site: <http://jmlspecs.sourceforge.net/openjml-updatesite>
   * Some files are also available from the [JML sourceforge project site](https://sourceforge.net/projects/jmlspecs/files/OpenJML/). 
-  * The source code is a module in the [sourceforge SVN repository for the JML project](https://sourceforge.net/p/jmlspecs/code/). Note that the repository at <http://jmlspecs.svn.sourceforge.net/viewvc/jmlspecs/> is obsolete since sourceforge has reorganized project directory structures. 
+  * The source code is a module in the [github repository for the OpenJML project](https://github.com/OpenJML). Note that the repository on sourceforge contains JML material but is obsolete for OpenJML (which is now on GitHub). 
 
 ### Other Projects and Experimental Efforts
 
