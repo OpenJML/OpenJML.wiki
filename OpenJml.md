@@ -8,7 +8,7 @@ OpenJML is built on Oracle™'s OpenJDK, the open source implementation of javac
 It requires Java 1.8 to run.
 Porting to Java 9 will happen in the near future.
 
-The tool is licensed under GLPv2 (the license used by OpenJDK).
+The tool is licensed under GPLv2 (the license used by OpenJDK).
 
 The source code is a module in the [github repository for the JML project](https://github.com/OpenJML/OpenJML/).
   * Note that the SVN repository at sourceforge is obsolete, since the development has moved to github.
