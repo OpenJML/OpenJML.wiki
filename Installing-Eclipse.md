@@ -33,8 +33,8 @@ From Preferences (on some platforms Preferences are under the `Window` top-level
 * General >> Editors >> Text Editors
   * Enable 'Insert spaces for tabs'
   * Set 'Tab Width' to 4
-* Java >> Code Style >> Import
-  * Import $OPENJML/OpenJML/OpenJML/openjml-format.xml
+* Java >> Code Style >> Formatter
+  * Import $OPENJML/OpenJML/openjml-format.xml
 * Team >> Git >> Committing
   * Uncheck 'Use staging View'
 * Run/Debug >> Console
