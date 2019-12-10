@@ -61,8 +61,7 @@ To publish the release to GitHub, do the following:
    * Line 1) x.y.z @ target: x.y.z
    * Line 2) Vx.y.z
    * Line 3) Add appropriate description in the comment box
-1. In the form area below, attach the previously created distribution bundles. After they are uploaded, save the release. 
-
+1. In the form area below, attach the previously created distribution bundle. The file to be uploaded is in .../OpenJML/OpenJML/releaseBuilds and is named openjml-<version>-<date>.zip . After the file is uploaded, publish the release. 
 
 
 
