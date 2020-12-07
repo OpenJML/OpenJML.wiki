@@ -39,7 +39,7 @@ Then, set the version number.
 This action is automated in the following script, which must be run in the OpenJML/OpenJML directory in 
 your git working copy.
 
-./release-branches.sh x.y.z
+./scripts/release-branches.sh x.y.z
 
 where x.y.z is the new version number.
 This script creates new branches and tags for the release and pushes the staged update site to the sourceforge directory that holds the update site (http://jmlspecs.sourceforge.net/openjml-updatesite)
