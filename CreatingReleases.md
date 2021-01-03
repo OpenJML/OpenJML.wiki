@@ -7,10 +7,10 @@ Releases of OpenJML are hosted in two places
     a means to host Eclipse plugin sites, so the sourceforge site has been retained for this purpose.)
 
 ## Scripts that automate the creation of a new release
-The following most automated procedure is the simplest means to create a new release.
-If a manual process is desired, or if the Solvers have been changes, then follow the manual steps described in succeeding sections
+The following mostly automated procedure is the simplest means to create a new release.
+If a manual process is desired, or if the Solvers have been changed, then follow the manual steps described in succeeding sections
 
-* Be sure that the current branch is main, that all tests pass, and all changes are committed
+* Be sure that the current branch is master, that all tests pass, and all changes are committed
 * Select the new version number as $VER
 * Run the script OpenJML/OpenJML/scripts/package_release.sh $VER
 * In the Eclipse GUI, open site.xml in OpenJML-UpdateSite
