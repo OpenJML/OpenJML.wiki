@@ -6,6 +6,22 @@ Releases of OpenJML are hosted in two places
     the command-line tool and the Eclipse update site for the Eclipse plugin. (Currently GitHub does not have
     a means to host Eclipse plugin sites, so the sourceforge site has been retained for this purpose.)
 
+## Scripts that automate the creation of a new release
+The following most automated procedure is the simplest means to create a new release.
+If a manual process is desired, or if the Solvers have been changes, then follow the manual steps described in succeeding sections
+
+* Be sure that the current branch is main, that all tests pass, and all changes are committed
+* Select the new version number as $VER
+* Run the script OpenJML/OpenJML/scripts/package_release.sh $VER
+* In the Eclipse GUI, open site.xml in OpenJML-UpdateSite
+   1. Select the category 'org.jmlspecs.openjml.OpenJMLPlugin' with a single-click
+   1. Click 'Add Feature', select the current version of org.jmlspecs.openjml.OpenJMLFeature from the list (likely near the bottom). It should have the same version number as above. Click OK.
+   1. Click 'Build' 
+* Run the script OpenJML/OpenJML/scripts/release-branches.sh
+* Go to the releases page, https://github.com/OpenJML/OpenJML/releases, and edit the release notes
+
+
+
 ## Adjusting the version in the Eclipse plugins
 
 This step adjusts the version number of the various Eclipse plugins and creates the release plugins in the update site staging area.
