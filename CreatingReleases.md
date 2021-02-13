@@ -12,7 +12,7 @@ If a manual process is desired, or if the Solvers have been changed, then follow
 
 * Be sure that the current branch is master, that all tests pass, and all changes are committed
 * Select the new version number as $VER
-* Run the script OpenJML/OpenJML/scripts/package_release.sh $VER
+* Run the script OpenJML/OpenJML/scripts/package-release.sh $VER
 * In the Eclipse GUI, open site.xml in OpenJML-UpdateSite
    1. Select the category 'org.jmlspecs.openjml.OpenJMLPlugin' with a single-click
    1. Click 'Add Feature', select the current version of org.jmlspecs.openjml.OpenJMLFeature from the list (likely near the bottom). It should have the same version number as above. Click OK.
