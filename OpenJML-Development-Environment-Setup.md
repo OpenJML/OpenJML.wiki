@@ -1,4 +1,4 @@
-# Setting up an OpenJML development environment
+# OpenJML setup
 
 The following instructions set up a clean development environment for OpenJML. These instructions are for the Eclipse development environment; they will need to be adapted by the developer for other environments.
 
