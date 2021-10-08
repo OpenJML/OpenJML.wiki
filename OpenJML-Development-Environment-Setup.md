@@ -2,6 +2,9 @@
 
 The following instructions set up a clean development environment for the current module-based version OpenJML. 
 
+## Install Java
+
+You do not need Java installed in order to *run* OpenJML, but you do need Java (JDK) 16 installed to *build* OpenJML.
 ## Clone the repositories
 
 Create a new, empty directory and `cd` into it. Then execute
