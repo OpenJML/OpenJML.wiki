@@ -25,6 +25,7 @@ After the initial configuring, one only need rebuild using `NOJML= make -C OpenJ
 ```
 make -C OpenJML/OpenJMLTest openjml-test
 ```
+Some tests still fail, but the test framework should work and most tests should pass.
 
 # Setting up the old Java 8 Eclipse-based development environment (now mostly obsolete)
 
