@@ -1,6 +1,31 @@
 # Setting up an OpenJML development environment
 
-The following instructions set up a clean development environment for OpenJML. These instructions are for the Eclipse development environment; they will need to be adapted by the developer for other environments.
+The following instructions set up a clean development environment for the current module-based version OpenJML. 
+
+## Clone the repositories
+
+Create a new, empty directory and `cd` into it. Then execute
+```
+git clone -b master-module https://github.com/OpenJML/OpenJML.git
+git clone -b master-module https://github.com/OpenJML/Specs.git
+git clone -b master https://github.com/OpenJML/Solvers.git
+git clone -b master https://github.com/OpenJML/JMLAnnotations.git
+```
+
+## Do an initial build
+```
+( cd OpenJML/OpenJDKModule; bash configure; NOJML= make )
+```
+After the initial configuring, one only need rebuild using `NOJML= make`
+
+## Run the tests
+```
+make -C OpenJML/OpenJMLTest openjml-test
+```
+
+# Setting up the old Java 8 Eclipse-based development environment (now mostly obsolete)
+
+These instructions are for the Eclipse development environment; they will need to be adapted by the developer for other environments.
 
 ## Install Java
 Because OpenJML uses OpenJDK, it turns out that you must develop the OpenJML for Java 8 with a Java 8 compiler and runtime environment. (Similarly you must have Java 7 to work on OpenJML for Java 7, which uses OpenJDK for Java 7).
