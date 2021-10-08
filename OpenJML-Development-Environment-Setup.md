@@ -16,7 +16,7 @@ git clone -b master https://github.com/OpenJML/JMLAnnotations.git
 ```
 ( cd OpenJML/OpenJDKModule; bash configure; NOJML= make )
 ```
-After the initial configuring, one only need rebuild using `NOJML= make`
+After the initial configuring, one only need rebuild using `NOJML= make -C OpenJML/OpenJDKModule`
 
 ## Run the tests
 ```
