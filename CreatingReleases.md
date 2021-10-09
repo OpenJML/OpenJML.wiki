@@ -4,7 +4,7 @@ Note that a new release is posted to GitHub when the `master-module` branch is p
 on the `development-module` branch. Then the development-module branch should be merged into the master-module branch.
 
    * Switch to the `master-module` branch
-   * Be sure that all changes are merged and committed, that there are no outstanding editing files, and that tests are successful.
+   * Be sure that all changes are merged and committed, that there are no outstanding edited files, and that tests are successful.
    * Edit and commit the `OpenJML/version.txt` file, with a new version number
    * Run a clean build: `make -C OpenJDKModule reconfigure openjml`
    * To be sure, run tests: `make -C OpenJMLTest openjml-test`
@@ -12,6 +12,7 @@ on the `development-module` branch. Then the development-module branch should be
    * After a few minutes, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
+   * Edit and commit the `version.txt` file, using a `-dev` appended to the release number, to guard against overwriting the published release.
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
 
