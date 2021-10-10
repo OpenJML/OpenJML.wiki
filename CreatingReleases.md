@@ -1,20 +1,25 @@
 # Creating a New OpenJML Release
 
 Note that a new release is posted to GitHub when the `master-module` branch is pushed. All development should be integrated 
-on the `development-module` branch. Then the development-module branch should be merged into the master-module branch.
+on the `development-module` branch. Then the development-module branch should be merged into the master-module branch. And when you are confident in the release, then push the changes in the master-module branch to the repository.
 
    * Switch to the `master-module` branch
-   * Be sure that all changes are merged and committed, that there are no outstanding edited files, and that tests are successful.
+   * Be sure that all changes are merged and committed, that there are no outstanding edited files, that any changes in the repository have been pulled, and that tests are successful.
    * Edit and commit the `OpenJML/version.txt` file, with a new version number
-   * Run a clean build: `make -C OpenJDKModule reconfigure openjml`
-   * To be sure, run tests: `make -C OpenJMLTest openjml-test`
+   * To double-check the release:
+      * Run a clean build: `make -C OpenJDKModule reconfigure openjml`
+      * Run tests: `make -C OpenJMLTest openjml-test`
    * `git push` the master-module branch
-   * After a few minutes, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`
+   * After about 30 minutes, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`
+      * You can check progress and the presence of any errors by looking at the workflow actions: `https://github.com/OpenJML/OpenJML/actions`
+   * Verify that there are releases for all supported OSes -- at least macOS-latest and ubuntu-latest
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
-   * Edit and commit the `version.txt` file, using a `-dev` appended to the release number, to guard against overwriting the published release.
+   * Edit the `version.txt` file to include a `-dev` appended to the release number, to guard against overwriting the published release; commit (but do not push the change)
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
+
+The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, and then creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes.
 
 
 # Creating releases of the (obsolete) Eclipse and Java 8 based OpenJML
