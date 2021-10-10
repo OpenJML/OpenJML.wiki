@@ -12,7 +12,7 @@ Download links and information about released versions of OpenJML are [here](htt
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
 
-Obsolete or less used pages
+### Obsolete or less used pages
 
 * [Maintainance of OpenJML information](OpenJML-Maintenance)
 * [Upstream Merge Procedure](Upstream-Merge-Procedure)
