@@ -1,8 +1,19 @@
 [TOC]
 
+These notes are intended for JML developers willing to test and/or contribute to the OpenJML project. 
+
 # OpenJML Setup
 
-These notes are intended for JML developers willing to test and/or contribute to the OpenJML project. 
+The current, Java 16+ based OpenJML is organized in modules and uses OpenJDK's complex build process. Consequently builds have to be
+performed using the `make` targets. Though IDEs such as Eclipse and IntelliJ can be used for editing, there are not yet procedures for performing builds with them. Debugging using the IDE is also not yet possible.
+
+The OpenJDK build does a bootstrap build using an older version of OpenJDK (that version is not needed to run OpenJML, as the the release encapsulates a JRE).
+
+Thus a developer needs the following:
+   * Install Java 16
+   * Follow the instructions
+
+# OpenJML Setup for the (obsolete) Eclipse and Java 8 based OpenJML
 
 You need to do the following tasks (described in more detail below) in order to create a development environment for OpenJML: 
 
