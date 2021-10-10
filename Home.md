@@ -8,14 +8,17 @@ Download links and information about released versions of OpenJML are [here](htt
 
 ### Pages about using the development environment
 
-* [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup) and [OpenJMLSetup](OpenJmlSetup)
-* [Installing Eclipse](Installing-Eclipse)
-* [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
+* [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup)
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
+
+Obsolete or less used pages
+
 * [Maintainance of OpenJML information](OpenJML-Maintenance)
 * [Upstream Merge Procedure](Upstream-Merge-Procedure)
 * [Vendor branch - obsolete?](OpenJdkVendor)
+* [Installing Eclipse](Installing-Eclipse)
+* [How to use the OpenJML Development Environment - NEEDS WORK](How-to-use-the-OpenJML-Development-environment)
 
 ### Pages holding general discussions and proposals about JML
 
@@ -53,11 +56,6 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 * [JML Winter School](JML-Winter-School)
 * [Examples](ExamplesIndex)
 * [Exercises](ExercisesFromJMLWinterSchool)
-
-### Bib entries
-
-* [Leino: Specification and Verification of Object-oriented Software}](DafnyBibEntry) (Dafny)
-* [Leino: A verifying compiler for a multi-threaded object-oriented language](SpecFlatBibEntry)
 
 ### Pages relating to the ISU OpenJML material and site
 
