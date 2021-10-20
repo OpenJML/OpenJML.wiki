@@ -1,7 +1,7 @@
 # Creating a New OpenJML Release
 
-Note that a new release is posted to GitHub when the `master-module` branch is pushed. All development should be integrated 
-on the `development-module` branch. Then the development-module branch should be merged into the master-module branch. And when you are confident in the release, then push the changes in the master-module branch to the repository.
+Note that a new release is posted to GitHub when the `master-module` branch of the OpenJML repository is pushed. All development should be integrated 
+on the `development-module` branch. Then the development-module branch should be merged into the master-module branch. And when you are confident in the release, then `git push` the changes in the master-module branch to the repository, which will launch creating a release.
 
    * Switch to the `master-module` branch
    * Be sure that all changes are merged and committed, that there are no outstanding edited files, that any changes in the repository have been pulled, and that tests are successful.
@@ -10,9 +10,9 @@ on the `development-module` branch. Then the development-module branch should be
       * Run a clean build: `make -C OpenJDKModule reconfigure openjml`
       * Run tests: `make -C OpenJMLTest openjml-test`
    * `git push` the master-module branch
-   * After about 30 minutes, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`
+   * Soon, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`; after about 30 minutes, it will be populated with zip files for the platforms being built
       * You can check progress and the presence of any errors by looking at the workflow actions: `https://github.com/OpenJML/OpenJML/actions`
-   * Verify that there are releases for all supported OSes -- at least macOS-latest and ubuntu-latest
+   * Verify that there are releases for all supported OSes -- at least macOS-lates, ubuntu-latest, ubuntu-18.04
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
    * Edit the `version.txt` file to include a `-dev` appended to the release number, to guard against overwriting the published release; commit (but do not push the change)
