@@ -2,9 +2,17 @@ The public information relevant to OpenJML consists of the following:
 
 ## Documents
 
-The [JML Reference manual](https://www.overleaf.com/7530139dznhnjjqchpx#/26219911/) is a joint authoring effort on Overleaf (LaTeX).
+* The [JML Reference Manual -- 2nd edition](https://www.overleaf.com/7530139dznhnjjqchpx#/26219911/) is a joint authoring effort on Overleaf (LaTeX).
+Update the pdf of the manual by exporting a pdf from Overleaf and copying to a clone of openjml.github.io, in the documentation folder,
+and then committing and pushing the change to the remote repository.
 
-The OpenJML tutorial, user guide and reference manual is a LaTex document with sources in GitHub.
+* [The OpenJML User Guide](www.openjml.org/documentation/OpenJMLUserGuide.pdf)
+
+* The user information pages at [www.openjml.org]. These are GitHub pages, with source material in the OpenJML/openjml.github.io repository. To edit these pages, clone the repository, edit, commit and push the changes to the remote.
+
+* The GitHub wiki (at https://github.com/OpenJML/OpenJML/wiki), which this page is part of.
+
+* The README.md for each of the repositories within the GitHub.com/OpenJML project.
 
 ## Issues
 
@@ -28,7 +36,7 @@ The OpenJML tutorial, user guide and reference manual is a LaTex document with s
 
 * This is a GitHub pages site, available to be used as a website for GitHub projects
 * This URL is not advertised, as openjml.org redirects to it
-* The web pages at this site are maintained by cloning ???, editing the cloned pages and 'git push'ing the result.
+* The web pages at this site are maintained by cloning openjml.github.io, editing the cloned pages and 'git push'ing the result.
 * They contain information relevant to _users_ of OpenJML
 
 ### sourceforge project site at [https://sourceforge.net/projects/jmlspecs/](https://sourceforge.net/projects/jmlspecs/)
