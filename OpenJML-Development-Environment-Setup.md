@@ -20,6 +20,7 @@ git clone -b master https://github.com/OpenJML/openjml.github.io.git
 * `OpenJML/OpenJDKModule` contains the source code for the module-based version of OpenJML/OpenJDK
 * `OpenJML/OpenJMLTests` contains all of the tests for OpenJML
 * `Specs/specs` contains specification files for the Java libraries
+* `JMLAnnotations` contains the definitions of the Java annotations defined by OpenJML (e.g. `@Pure`)
 * `Solvers` contains the SMT solvers used by OpenJML
 * `openjml.github.io` contains the source files for the GitHub pages-hosted user documentation (at [www.openjml.org])
 
