@@ -16,6 +16,16 @@ git clone -b master https://github.com/OpenJML/JMLAnnotations.git
 git clone -b master https://github.com/OpenJML/openjml.github.io.git
 ```
 
+## Explanation of the repositories
+* `OpenJML/OpenJDKModule` contains the source code for the module-based version of OpenJML/OpenJDK
+* `OpenJML/OpenJMLTests` contains all of the tests for OpenJML
+* `Specs/specs` contains specification files for the Java libraries
+* `Solvers` contains the SMT solvers used by OpenJML
+* `openjml.github.io` contains the source files for the GitHub pages-hosted user documentation (at [www.openjml.org])
+
+The clones must all be in the same folder so that the cloned file trees are siblings, so that various build scripts can find they
+companion files.
+
 ## Do an initial build
 ```
 make -C OpenJML/OpenJDKModule release
