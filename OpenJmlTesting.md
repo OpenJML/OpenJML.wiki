@@ -2,10 +2,16 @@
 
 This page describes how to run the tests for OpenJML. 
 
-There are two sets of tests. Before a commit, the first should be run; if the commit is anything significant, both should be run. 
+The tests are contained in the development environment folder `OpenJML/OpenJMLTest`. If *$S* is an absolute or relative path to that folder, the tests can be run as `make -C $S openjml-test`. For convenience, `make -C $S openjml` does an update build of the openjml source.
 
-  * One set comprises JUnit tests that are run from the Eclipse development environment. 
-  * The second are release tests that execute outside of Eclipse to test a newly generated release. 
+The tests take about TTT minutes to run.
+
+TODO - more about running the tests
+
+
+
+
+# Obsolete material
 
 ### JUnit tests
 
