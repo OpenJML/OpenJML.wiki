@@ -1,20 +1,24 @@
 This is the home page of the OpenJML wiki.
+It contains information for developers of OpenJML and some discussions of features of JML.
 
-The primary portal to OpenJML information for developers is [here](https://github.com/OpenJML/OpenJML/wiki/OpenJml).
+The primary portal to OpenJML information for **developers** is [here](https://github.com/OpenJML/OpenJML/wiki/OpenJml).
 
-Download links and information about released versions of OpenJML are [here](http://openjml.org).
+General **user** information about OpenJML is [here](http://openjml.org).
 
 # Contents of wiki pages
+
+Pages not on this TOC are likely out of date.
 
 ### Pages about using the development environment
 
 * [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup)
+* [Building OpenJML](Building-OpenJML)
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
+* [Documentation maintenance](OpenJML-Maintenance)
 
 ### Obsolete or less used pages
 
-* [Maintainance of OpenJML information](OpenJML-Maintenance)
 * [Upstream Merge Procedure](Upstream-Merge-Procedure)
 * [Vendor branch - obsolete?](OpenJdkVendor)
 * [Installing Eclipse](Installing-Eclipse)
