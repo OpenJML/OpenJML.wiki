@@ -5,4 +5,4 @@ To build
 * cd to the `OpenJML/OpenJDKModule` folder
 * run `make release` for a first time build
 * run `make openjml` for subsequent builds
-* if *$S* is the absolute or relative path to the OpenJDKModule folder, you can instead execute `make -C *$S* release` or `make -C *$S* openjml`
+* if *$S* is the absolute or relative path to the OpenJDKModule folder, you can instead execute `make -C $S release` or `make -C $S openjml`
