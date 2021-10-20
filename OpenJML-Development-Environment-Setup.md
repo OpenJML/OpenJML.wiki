@@ -13,13 +13,14 @@ git clone -b master-module https://github.com/OpenJML/OpenJML.git
 git clone -b master-module https://github.com/OpenJML/Specs.git
 git clone -b master https://github.com/OpenJML/Solvers.git
 git clone -b master https://github.com/OpenJML/JMLAnnotations.git
+git clone -b master https://github.com/OpenJML/openjml.github.io.git
 ```
 
 ## Do an initial build
 ```
-( cd OpenJML/OpenJDKModule; bash configure; NOJML= make )
+make -C OpenJML/OpenJDKModule release
 ```
-After the initial configuring, one only need rebuild using `NOJML= make -C OpenJML/OpenJDKModule`
+After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`
 
 ## Run the tests
 ```
