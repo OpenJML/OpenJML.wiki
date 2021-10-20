@@ -6,7 +6,7 @@ The tests are contained in the development environment folder `OpenJML/OpenJMLTe
 
 The tests take about TTT minutes to run.
 
-TODO - more about running the tests
+TODO - more about the kinds and organization of the tests
 
 
 
