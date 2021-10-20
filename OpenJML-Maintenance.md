@@ -46,5 +46,5 @@ and then committing and pushing the change to the remote repository.
 
 ### The sourceforge project website at [http://jmlspecs.sourceforge.net](http://jmlspecs.sourceforge.net)
 
-* This is a now obsolete site to hold OpenJML information (now at [openjml.org](http://www.openjml.org)).
+* This is a now obsolete site to hold OpenJML information (now at [www.openjml.org](http://www.openjml.org)).
 * It is the site that holds the Eclipse update site for the OpenJML plugin. It also is an alternate download site for the command-line release.
