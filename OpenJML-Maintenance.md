@@ -6,7 +6,7 @@ The public information relevant to OpenJML consists of the following:
 Update the pdf of the manual by exporting a pdf from Overleaf and copying to a clone of openjml.github.io, in the documentation folder,
 and then committing and pushing the change to the remote repository.
 
-* [The OpenJML User Guide](www.openjml.org/documentation/OpenJMLUserGuide.pdf)
+* [The OpenJML User Guide](https://www.openjml.org/documentation/OpenJMLUserGuide.pdf)
 
 * The user information pages at [www.openjml.org]. These are GitHub pages, with source material in the OpenJML/openjml.github.io repository. To edit these pages, clone the repository, edit, commit and push the changes to the remote.
 
@@ -20,7 +20,7 @@ and then committing and pushing the change to the remote repository.
 
 ## Websites
 
-### [openjml.org](https://openjml.org)
+### [openjml.org](https://www.openjml.org)
 
 * The openjml.org domain name is purchased through namecheap.com
 * It redirects to openjml.github.io
