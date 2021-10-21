@@ -35,6 +35,8 @@ make openjml
 ```
 After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`
 
+See [here](BuildingOpenJML) for more on building
+
 ## Run the tests
 ```
 make -C OpenJML/OpenJMLTest openjml-test
