@@ -33,9 +33,9 @@ cd OpenJML/OpenJDKModule
 bash ./configure
 make openjml
 ```
-After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`
+After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`.
 
-See [here](BuildingOpenJML) for more on building
+See [here](Building-OpenJML) for more on building.
 
 ## Run the tests
 ```
