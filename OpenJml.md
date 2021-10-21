@@ -11,7 +11,7 @@ The source code is a module in the [github repository for the JML project](https
 
 ## Users
 
-Users can download the command-line tool from <http://jmlspecs.sourceforge.net> or from the 
+Users can download the command-line tool from the 
 [github release page](https://github.com/OpenJML/OpenJML/releases). 
 
 [A github project website](https://www.openjml.org) contains user-guide information about setting up and using OpenJML and about the implementation status of various JML features in OpenJML. 
