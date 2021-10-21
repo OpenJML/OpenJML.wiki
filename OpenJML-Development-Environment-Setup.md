@@ -29,7 +29,9 @@ companion files.
 
 ## Do an initial build
 ```
-make -C OpenJML/OpenJDKModule release
+cd OpenJML/OpenJDKModule
+bash ./configure
+make openjml
 ```
 After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`
 
