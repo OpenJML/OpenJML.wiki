@@ -35,6 +35,8 @@ make openjml
 ```
 After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`.
 
+An initial build takes about 5 minutes (on my multi-core Mac).
+
 See [here](Building-OpenJML) for more on building.
 
 ## Run the tests
