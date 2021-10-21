@@ -3,7 +3,7 @@
 The source code for OpenJML is in the `OpenJML/OpenJDKModule` folder in the development installation.
 To build
 * cd to the `OpenJML/OpenJDKModule` folder
-* for a first time build, run `./configure`
+* for a first time build, run `bash ./configure`
 * After that
    * run `make openjml` to build OpenJML
    * run `make clean` to clean the build environment
