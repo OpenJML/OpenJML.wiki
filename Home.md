@@ -1,7 +1,7 @@
 This is the home page of the OpenJML wiki.
 It contains information for developers of OpenJML and some discussions of features of JML.
 
-The primary portal to OpenJML information for **developers** is [here](https://github.com/OpenJML/OpenJML/wiki/OpenJml).
+The primary portal to OpenJML information for **developers** is the page you are on.
 
 General **user** information about OpenJML is [here](http://openjml.org).
 
