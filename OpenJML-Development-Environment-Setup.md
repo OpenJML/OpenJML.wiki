@@ -15,6 +15,10 @@ git clone -b master https://github.com/OpenJML/Solvers.git
 git clone -b master https://github.com/OpenJML/JMLAnnotations.git
 git clone -b master https://github.com/OpenJML/openjml.github.io.git
 ```
+If you will need to edit the SMT-LIB interface, then you also need
+```
+git clone -b master https://github.com/smtlib/jSMTLIB.git
+```
 
 ## Explanation of the repositories
 * `OpenJML/OpenJDKModule` contains the source code for the module-based version of OpenJML/OpenJDK
@@ -23,6 +27,7 @@ git clone -b master https://github.com/OpenJML/openjml.github.io.git
 * `JMLAnnotations` contains the definitions of the Java annotations defined by OpenJML (e.g. `@Pure`)
 * `Solvers` contains the SMT solvers used by OpenJML
 * `openjml.github.io` contains the source files for the GitHub pages-hosted user documentation (at [www.openjml.org])
+* `jSMTLIB` contains the source files for the SMT interface used by OpenJML
 
 The clones must all be in the same folder so that the cloned file trees are siblings, so that various build scripts can find they
 companion files.
