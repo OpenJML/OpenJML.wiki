@@ -19,7 +19,7 @@ on the `development-module` branch. Then the development-module branch should be
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
 
-The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, and then creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes.
+The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, and then creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes. Note that the script is automated by a GitHub action, which is in `.github/workflows/build.yml` at the top of the OpenJML repository.
 
 
 # Creating releases of the (obsolete) Eclipse and Java 8 based OpenJML
