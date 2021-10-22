@@ -57,7 +57,7 @@ See [here](Building-OpenJML)
 
 ## Run the tests
 
-See [here](Testing-OpenJML)
+See [here](OpenJMLTesting)
 
 # Setting up the old Java 8 Eclipse-based development environment (now mostly obsolete)
 
