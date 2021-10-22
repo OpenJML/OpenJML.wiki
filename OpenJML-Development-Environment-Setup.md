@@ -52,22 +52,12 @@ The clones must all be in the same folder so that the cloned file trees are sibl
 companion files.
 
 ## Do an initial build
-```
-cd OpenJML/OpenJDKModule
-bash ./configure
-make openjml
-```
-After the initial configuring, one only need rebuild using `make -C OpenJML/OpenJDKModule openjml`.
 
-An initial build takes about 5 minutes (on my multi-core Mac).
-
-See [here](Building-OpenJML) for more on building.
+See [here](Building-OpenJML)
 
 ## Run the tests
-```
-make -C OpenJML/OpenJMLTest openjml-test
-```
-Some tests still fail, but the test framework should work and most tests should pass.
+
+See [here](Testing-OpenJML)
 
 # Setting up the old Java 8 Eclipse-based development environment (now mostly obsolete)
 
