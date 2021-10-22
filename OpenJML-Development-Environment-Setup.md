@@ -4,17 +4,17 @@ The following instructions set up a clean development environment for the curren
 
 ## System Setup
 
-# On Mac
+### On Mac
 
 * Install `realpath`. For example, `brew install coreutils`
 
-# On Ubuntu
+### On Ubuntu
 
 Install various packages, depending on your version:
 
 * `sudo apt-get install libxext-dev libxtst-dev libxrandr-dev libcups2-dev libasound2-dev autoconf libxt-dev libfontconfig1pdev`
 
-# On Windows
+### On Windows
 
 * Install Cygwin
 
