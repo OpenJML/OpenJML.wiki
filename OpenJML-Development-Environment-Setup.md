@@ -1,10 +1,28 @@
 # Setting up an OpenJML development environment
 
-The following instructions set up a clean development environment for the current module-based version OpenJML. 
+The following instructions set up a clean development environment for the current module-based version of OpenJML. 
+
+## System Setup
+
+# On Mac
+
+* Install `realpath`. For example, `brew install coreutils`
+
+# On Ubuntu
+
+Install various packages, depending on your version:
+
+* `sudo apt-get install libxext-dev libxtst-dev libxrandr-dev libcups2-dev libasound2-dev autoconf libxt-dev libfontconfig1pdev`
+
+# On Windows
+
+* Install Cygwin
 
 ## Install Java
 
 You do not need Java installed in order to *run* OpenJML, but you do need Java (JDK) 16 installed to *build* OpenJML.
+See [jdk.java.net](https://jdk.java.net)
+
 ## Clone the repositories
 
 Create a new, empty directory and `cd` into it. Then execute
