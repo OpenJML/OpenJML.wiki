@@ -1,12 +1,7 @@
 # Building OpenJML
 
 The source code for OpenJML is in the `OpenJML/OpenJDKModule` folder in the development installation.
-Set up your build environment as described [here](OpenJML-Development-Environment-Setup).
-
-Tools needed:
-* You need an installation of Java to build OpenJDK. In fact to build OpenJDK for version 17 (as currently), you need a recent but **_previous_** version of Java, such as Java 15 or 16. Even if you do not use it regularly, it needs to be on the system PATH for building.
-* You need `autoconf`
-* On a Mac it is best to have `realpath` (e.g., `brew install coreutils`)
+Set up your build environment (OS requirements. tools, and source code) as described [here](OpenJML-Development-Environment-Setup).
 
 With Java installed,
 * cd to the `OpenJML/OpenJDKModule` folder
