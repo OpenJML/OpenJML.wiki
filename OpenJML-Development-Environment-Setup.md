@@ -20,8 +20,8 @@ Install various packages, depending on your version:
 
 ## Install Java
 
-You do not need Java installed in order to *run* OpenJML, but you do need Java (JDK) 16 installed to *build* OpenJML.
-And depending on the time in the release cycle, you may need a version of Java one prior to the current.
+You do not need Java installed in order to *run* OpenJML, but you do need Java installed to *build* OpenJML.
+And depending on the time in the release cycle, you may need a version of Java one prior to the current (at present install Java 16)
 See [jdk.java.net](https://jdk.java.net)
 
 ## Clone the repositories
