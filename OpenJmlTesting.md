@@ -11,7 +11,8 @@ The useful makefile targets for running tests are these:
 
 **Organization of tests**
 
-* **File-based esc tests**.
+## **File-based esc tests**.
+
 The file-based tests are 
 tests of esc behavior and are mostly contained in
 `OpenJMLTest/test`. This folder holds a large number of subfolders, e.g. gitbug257. 
@@ -28,16 +29,17 @@ Not all of the folders in `OpenJML/test` are esc tests. Those omitted are
 You can add a new esc test simply by adding a new folder with the sources in `OpenJMLTest`, and setting the `config` file, `EXIT` variable, and `expected` file as needed. Some tests have non-deterministic output, so there may be more than one `expected` file.
 Additional ones are named `expected1`, `expected2`, etc.
 
-* **File-based rac tests** (These tests have not yet been restored)
+## **File-based rac tests** (These tests have not yet been restored)
+
 These are also file-based tests, like the esc tests, with test folders in the `OpenJMLTest/test` folder.
 Rac tests have `expected-compile` and `expected-run` oracle files.
 The rac tests in `OpenJMLTest/test` are those test folders (a) whose name begins with `rac` or (b) contain a file `rac` in the test folder.
 
-* Tests of tutorial files
+## Tests of tutorial files
 
 TOOD
 
-* Tests of releases
+## Tests of releases
 
 TODO
 
