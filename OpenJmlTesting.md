@@ -6,9 +6,40 @@ The tests are contained in the development environment folder `OpenJML/OpenJMLTe
 
 The tests take about TTT minutes to run.
 
-TODO - more about the kinds and organization of the tests
+The useful makefile targets for running tests are these:
+* `make -C $S openjml-test` -- runs all the tests, using up to 8 threads
 
+**Organization of tests**
 
+* **File-based esc tests**.
+The file-based tests are 
+tests of esc behavior and are mostly contained in
+`OpenJMLTest/test`. This folder holds a large number of subfolders, e.g. gitbug257. 
+Each subfolder contains the sources for the test and possibly a `config` file.
+The test consists of running `openjml -esc` on those files, with the command-line arguments as given in `OpenJMLTest/scripttests/config`
+and in the `config` file in the test folder. The output from the test is expected to match the content of one of the `expected`
+files in the test folder; the exit code is expected to be 0 or to be given by the `EXIT` variable in the `config` file.
+
+Not all of the folders in `OpenJML/test` are esc tests. Those omitted are
+** any test listed in `OpenJMLTest/scripttests/skips`
+** any test those test folder contains either a `skip` file or a `rac` file\
+** any test folder whose name begins with `rac`
+
+You can add a new esc test simply by adding a new folder with the sources in `OpenJMLTest`, and setting the `config` file, `EXIT` variable, and `expected` file as needed. Some tests have non-deterministic output, so there may be more than one `expected` file.
+Additional ones are named `expected1`, `expected2`, etc.
+
+* **File-based rac tests** (These tests have not yet been restored)
+These are also file-based tests, like the esc tests, with test folders in the `OpenJMLTest/test` folder.
+Rac tests have `expected-compile` and `expected-run` oracle files.
+The rac tests in `OpenJMLTest/test` are those test folders (a) whose name begins with `rac` or (b) contain a file `rac` in the test folder.
+
+* Tests of tutorial files
+
+TOOD
+
+* Tests of releases
+
+TODO
 
 
 # Obsolete material
