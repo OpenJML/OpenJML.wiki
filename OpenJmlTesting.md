@@ -9,7 +9,7 @@ The tests take about TTT minutes to run.
 The useful makefile targets for running tests are these:
 * `make -C $S openjml-test` -- runs all the tests, using up to 8 threads
 
-**Organization of tests**
+The following subsections describe the various kinds of tests. The easiest way to add a new test is to add a file-based esc or rac test.
 
 ## **File-based esc tests**.
 
@@ -29,15 +29,31 @@ Not all of the folders in `OpenJML/test` are esc tests. Those omitted are
 You can add a new esc test simply by adding a new folder with the sources in `OpenJMLTest`, and setting the `config` file, `EXIT` variable, and `expected` file as needed. Some tests have non-deterministic output, so there may be more than one `expected` file.
 Additional ones are named `expected1`, `expected2`, etc.
 
+To run one or more individual tests, run `<path to OpenJMLTest>/scripttests/escfiles` listing the names of the test folders as arguments
+
 ## **File-based rac tests** (These tests have not yet been restored)
 
 These are also file-based tests, like the esc tests, with test folders in the `OpenJMLTest/test` folder.
 Rac tests have `expected-compile` and `expected-run` oracle files.
 The rac tests in `OpenJMLTest/test` are those test folders (a) whose name begins with `rac` or (b) contain a file `rac` in the test folder.
 
+## Unit tests
+
+There are a set of classic JUnit tests. (These used to be run under Eclipse, but are now standalone.) These are contained in the classes
+under `OpenJMLTest/src`; the unit tests themselves are in the java files in `OpenJMLTest/src/org/jmlspecs/openjmltest/testcases`. 
+
+The tests are run by the OpenJMLTest/unittests/runtests` script. All the tests in one .java file, e.g. `escaccessible`, can be run with the command `runtests escaccessible` (multiple class names are allowed on the command-line). An individual test, say `estConstructor` in `escaccessible` can be run as `runtests escaccessible.testConstructor` (just one at a time).
+
+All of the unit tests can be run with (in `OpenJMLTest`) `make unittests-seq` to run them sequentially (about XX minutes on my Mac) or
+`make unittests-par` to run them with multiple processes (about XX minutes for me).
+
+## Tests of specifications
+
+TODO 
+
 ## Tests of tutorial files
 
-TOOD
+TODO
 
 ## Tests of releases
 
