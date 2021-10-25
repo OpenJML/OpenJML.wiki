@@ -11,7 +11,7 @@ The useful makefile targets for running tests are these:
 
 The following subsections describe the various kinds of tests. The easiest way to add a new test is to add a file-based esc or rac test.
 
-## **File-based esc tests**.
+## **File-based esc tests**
 
 The file-based tests are 
 tests of esc behavior and are mostly contained in
