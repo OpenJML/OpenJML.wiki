@@ -33,7 +33,7 @@ git checkout openjdk-src
 
 ## Copy the new source into the new branch
 The goal of this step is to make a copy of the source and build files from the OpenJDK repo in the OpenJDKModule subfolder of the OpenJML repo, *on this branch*, so that it can later be merged into the actual development-module branch for OpenJML.
-You have to be careful about this recursive copy, as you do not want to disturb the .git folder of your current repo
+You have to be careful about this recursive copy, as you do not want to disturb the .git folder of your current repo.
 ```
 cp -pR $JDK/jdk/* $OJ/OpenJML/OpenJDKModule/
 ```
