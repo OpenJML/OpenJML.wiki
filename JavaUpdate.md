@@ -38,7 +38,7 @@ You have to be careful about this recursive copy, as you do not want to disturb 
 cp -pR $JDK/jdk/* $OJ/OpenJML/OpenJDKModule/
 ```
 This copy still leaves files within the current repo that need to be deleted. You can do this by hand or you can use the script
-`$OJ/copy-jdk`. But caution: this deletes files, which is why doing this whole operation in a clean, bespoke clone.
+`$OJ/copy-jdk`. But caution: this deletes files, which is why doing this whole operation in a clean, bespoke clone is a good precaution.
 
 If all looks well on manual inspection, then commit the result:
 ```
@@ -59,21 +59,29 @@ commit the result. As usual for conflicts: edit the conflicted file, stage it (`
 # Build and Test the result
 
 Now build and test the result of this merge, in the usual manner for OpenJML development. This may trigger debugging.
-When all problems are fixed and committed on *$T*, then the changes can be merged back into the development stream.
+When all problems are fixed and committed on *$B*, then the changes can be merged back into the development stream.
 
-If you have made other changes to the development-module branch in the meantime, you should merge those back into the $T branch,
-and continue building, testing, and debugging:
+If you have made other changes to the development-module branch in the meantime, you should merge those back into the *$B* branch,
+and continue building, testing, and debugging. If you are working in a separate repo from your other OpenJML development, you will
+want to push the state of the development-module branch to origin in that repo and then p[ull those changes into this special merge
+repo.
 ```
-git checkout $T
+In the main repo:
+git push development-module
+
+In this temporary repo:
+git checkout development-module
+git pull
+git checkout $B
 git merge development-module
 ```
-Once *$T* is up to date with `development-module` (or if it already is), then all the OpenJDK changes can be merged back into `development-module`:
+Once *$B* is up to date with `development-module` (or if it already is), then all the OpenJDK changes can be merged back into `development-module`:
 ```
 git checkout development-module
-git merge $T
+git merge $B
 ```
 
 ## Continue working
 
-You can no continue working on OpenJML, with any new features of $T now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler.
+You can now continue working on OpenJML, with any new features of $T now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo that was used for this merge.
 
