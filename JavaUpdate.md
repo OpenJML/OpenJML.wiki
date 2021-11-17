@@ -84,5 +84,5 @@ git merge $B
 
 ## Continue working
 
-You can now continue working on OpenJML, with any new features of $T now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo that was used for this merge, *but only after you have pushed the `openjdk-src` branch to the origin remote on GitHub*.
+You can now continue working on OpenJML, with any new features of *$T* now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo that was used for this merge, **but only after you have pushed the `openjdk-src` branch to the origin remote on GitHub**.
 
