@@ -20,6 +20,7 @@ Pages not on this TOC are likely out of date.
 * [Testing OpenJML](OpenJmlTesting)
 * [Creating OpenJML releases](CreatingReleases)
 * [Documentation maintenance](OpenJML-Maintenance)
+* [Migrating to a new OpenJDK release](JavaUpdate)
 
 ### Obsolete or less used pages
 
