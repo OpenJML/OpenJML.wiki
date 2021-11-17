@@ -1,0 +1,79 @@
+# Updating to a new release of OpenJDK
+
+Java, and OpenJDK as its official reference implementation, continually evolve.
+OpenJML is built as a revision of OpenJDK, so as OpenJDK evolves, those changes must be merged into OpenJML.
+This page describes the process to do so.
+
+As of this writing, OpenJML is consistent with OpenJDK 17 GA
+
+## Find the OpenJDK source
+
+The OpenJDK source is in a Github repository. You should upgrade to a specific tag in that release, say *$T* (e.g. jdk-17-ga).
+Create a new, clean folder into which to clone the OpenJDK source, say *$JDK*.
+
+```
+mkdir -p $JDK
+cd $JDK
+git clone -b $T https://github.com/openjdk/jdk.git
+```
+
+## Make a new branch in your repo
+
+Now go to your OpenJML repo at say, $OJ/OpenJML (which contains OpenJDKModule, OpenJMLTest etc.)
+and make a new branch for doing this merge. Here $OJ is the folder into which you cloned the OpenJML and other repos
+during the [development environment setup process](OpenJML Development Environment Setup).
+
+In fact, to be extra careful, I typically make a *brand-new* OpenJML repo following the [instructions](OpenJML Development Environment Setup), separate from other development work. If something goes badly wrong, I can simply delete the working repo without affecting
+any other ongoing work. Also, it can take some time to resolve all the conflicts that come with merging an OpenJDK update; by using
+a separate repository, the effort can be intermingled with ongoing development.
+```
+cd $OJ/OpenJML
+git checkout openjdk-src
+```
+
+## Copy the new source into the new branch
+The goal of this step is to make a copy of the source and build files from the OpenJDK repo in the OpenJDKModule subfolder of the OpenJML repo, *on this branch*, so that it can later be merged into the actual development-module branch for OpenJML.
+You have to be careful about this recursive copy, as you do not want to disturb the .git folder of your current repo
+```
+cp -pR $JDK/jdk/* $OJ/OpenJML/OpenJDKModule/
+```
+This copy still leaves files within the current repo that need to be deleted. You can do this by hand or you can use the script
+`$OJ/copy-jdk`. But caution: this deletes files, which is why doing this whole operation in a clean, bespoke clone.
+
+If all looks well on manual inspection, then commit the result:
+```
+git add -A
+git commit -m "Committing changes from tag $T"
+```
+
+# Merging into the current development
+This step merges the changes in OpenJDK with all of the changes that make OpenJML out of OpenJDK. Pick a new branch name to use for this merge. say *$B*.
+```
+git checkout development-module
+git checkout -b $B
+git merge openjdk-src
+```
+This merge step generally produces lots of conflicts. It is a lot of manual effort to inspect the changes, resolve the conflict and 
+commit the result. As usual for conflicts: edit the conflicted file, stage it (`git add $file`), and, when all conflicts are resolved, commit the result (`git commit -m "Resolving conflicts for merge of OpenJDK $T"`)
+
+# Build and Test the result
+
+Now build and test the result of this merge, in the usual manner for OpenJML development. This may trigger debugging.
+When all problems are fixed and committed on *$T*, then the changes can be merged back into the development stream.
+
+If you have made other changes to the development-module branch in the meantime, you should merge those back into the $T branch,
+and continue building, testing, and debugging:
+```
+git checkout $T
+git merge development-module
+```
+Once *$T* is up to date with `development-module` (or if it already is), then all the OpenJDK changes can be merged back into `development-module`:
+```
+git checkout development-module
+git merge $T
+```
+
+## Continue working
+
+You can no continue working on OpenJML, with any new features of $T now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler.
+
