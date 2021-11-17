@@ -40,10 +40,11 @@ cp -pR $JDK/jdk/* $OJ/OpenJML/OpenJDKModule/
 This copy still leaves files within the current repo that need to be deleted. You can do this by hand or you can use the script
 `$OJ/copy-jdk`. But caution: this deletes files, which is why doing this whole operation in a clean, bespoke clone is a good precaution.
 
-If all looks well on manual inspection, then commit the result:
+If all looks well on manual inspection, then commit the result and push it to origin for safe-keeping and future use:
 ```
 git add -A
 git commit -m "Committing changes from tag $T"
+git push
 ```
 
 # Merging into the current development
@@ -83,5 +84,5 @@ git merge $B
 
 ## Continue working
 
-You can now continue working on OpenJML, with any new features of $T now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo that was used for this merge.
+You can now continue working on OpenJML, with any new features of $T now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo that was used for this merge, *but only after you have pushed the `openjdk-src` branch to the origin remote on GitHub*.
 
