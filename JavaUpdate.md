@@ -9,7 +9,7 @@ As of this writing, OpenJML is consistent with OpenJDK 17 GA
 ## Find the OpenJDK source
 
 The OpenJDK source is in a Github repository. You should upgrade to a specific tag in that release, say *$T* (e.g. jdk-17-ga).
-Create a new, clean folder into which to clone the OpenJDK source, say *$JDK*.
+Create a new, clean folder into which to clone the OpenJDK source, say *$JDK*. This folder must *not* be in any current GitHub repository.
 
 ```
 mkdir -p $JDK
