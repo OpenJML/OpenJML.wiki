@@ -52,9 +52,10 @@ This step merges the changes in OpenJDK with all of the changes that make OpenJM
 ```
 git checkout development-module
 git checkout -b $B
-git merge openjdk-src
+git merge openjdk-src > merge log
 ```
-This merge step generally produces lots of conflicts. It is a lot of manual effort to inspect the changes, resolve the conflict and 
+This merge step generally produces lots of conflicts; accordingly the output of the merge command is captured in a log file.
+It is a lot of manual effort to inspect the changes, resolve the conflict and 
 commit the result. As usual for conflicts: edit the conflicted file, stage it (`git add $file`), and, when all conflicts are resolved, commit the result (`git commit -m "Resolving conflicts for merge of OpenJDK $T"`)
 
 # Build and Test the result
