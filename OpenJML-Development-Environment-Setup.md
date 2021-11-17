@@ -32,6 +32,9 @@ git clone -b master-module https://github.com/OpenJML/OpenJML.git
 git clone -b master-module https://github.com/OpenJML/Specs.git
 git clone -b master https://github.com/OpenJML/Solvers.git
 git clone -b master https://github.com/OpenJML/JMLAnnotations.git
+```
+If you are going to edit the tutorial or build releases (which copies tutorial material into the release), then also clone
+```
 git clone -b master https://github.com/OpenJML/openjml.github.io.git
 ```
 If you will need to edit the SMT-LIB interface (generally unlikely), then you also need
