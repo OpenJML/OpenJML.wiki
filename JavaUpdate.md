@@ -28,7 +28,7 @@ any other ongoing work. Also, it can take some time to resolve all the conflicts
 a separate repository, the effort can be intermingled with ongoing development.
 ```
 cd $OJ/OpenJML
-git checkout openjdk-src
+git checkout -b openjdk-src
 ```
 
 ## Copy the new source into the new branch
