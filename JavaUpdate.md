@@ -65,7 +65,7 @@ When all problems are fixed and committed on *$B*, then the changes can be merge
 
 If you have made other changes to the development-module branch in the meantime, you should merge those back into the *$B* branch,
 and continue building, testing, and debugging. If you are working in a separate repo from your other OpenJML development, you will
-want to push the state of the development-module branch to origin in that repo and then p[ull those changes into this special merge
+want to push the state of the development-module branch to origin in that repo and then pull those changes into this special merge
 repo.
 ```
 In the main repo:
@@ -85,5 +85,5 @@ git merge $B
 
 ## Clean up and continue working
 
-You can now continue working on OpenJML, with any new features of *$T* now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo that was used for this merge, **but only after you have pushed the `openjdk-src` branch to the origin remote on GitHub**. You can also delete the clone of OpenJDK you made at *$JDK*.
+You can now continue working on OpenJML, with any new features of *$T* now available in OpenJML. You may need to upgrade the version of Java you are using for the bootstrap compiler. You can also now delete the temporary repo (at *$OJ*) that was used for this merge, **but only after you have pushed the `openjdk-src` branch to the origin remote on GitHub**. You can also delete the clone at *$JDK*.
 
