@@ -23,7 +23,7 @@ Now go to your OpenJML repo at say, *$OJ*/OpenJML (which contains OpenJDKModule,
 and make a new branch for doing this merge. Here *$OJ* is the folder into which you cloned the OpenJML and other repos
 during the [development environment setup process](OpenJML-Development-Environment-Setup).
 
-In fact, to be extra careful, I typically make a *brand-new* OpenJML repo following the [instructions](OpenJML Development Environment Setup), separate from other development work. If something goes badly wrong, I can simply delete the working repo without affecting
+In fact, to be extra careful, I typically make a *brand-new* OpenJML repo following the [instructions](OpenJML-Development-Environment-Setup), separate from other development work. If something goes badly wrong, I can simply delete the working repo without affecting
 any other ongoing work. Also, it can take some time to resolve all the conflicts that come with merging an OpenJDK update; by using
 a separate repository, the effort can be intermingled with ongoing development.
 ```
