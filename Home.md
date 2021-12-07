@@ -1,5 +1,7 @@
 This is the home page of the OpenJML wiki.
-It contains information for developers of OpenJML and some discussions of features of JML.
+It contains information for developers of OpenJML.
+
+Ongoing discussions about the Java Modeling Language are found in the issues list of the [JML Reference Manual project](https://github.com/JavaModelingLanguage/RefMan).
 
 The primary portal to OpenJML information for **developers** is the page you are on.
 
