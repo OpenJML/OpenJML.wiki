@@ -21,6 +21,9 @@ If an error was made in the release preparation, delete the draft or public rele
 
 The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, and then creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes. Note that the script is automated by a GitHub action, which is in `.github/workflows/build.yml` at the top of the OpenJML repository.
 
+It is unfortunate that occasionally the GitHub action environment can non-deterministically fail during a build. The response is to choose to 
+re-run all the jobs. So, do not publish a release until you know that it has succeeded for all the platforms being built and that all of
+the build artifacts (the .zip files) are uploaded.
 
 # Creating releases of the (obsolete) Eclipse and Java 8 based OpenJML
 
