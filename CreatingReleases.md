@@ -6,8 +6,8 @@ on the `development-module` branch. Then the development-module branch should be
    * Switch to the `master-module` branch
    * Be sure that all changes are merged and committed, that there are no outstanding edited files, that any changes in the repository have been pulled, and that tests are successful.
    * Edit and commit the `OpenJML/version.txt` file, with a new version number
-   * To double-check the release:
-      * Run a clean build: `make -C OpenJDKModule reconfigure openjml`
+   * To double-check the release (replace `OpenJMKModule` here with the path to the OpenJDKModule folder in your working copy):
+      * Run a clean build: `make -C OpenJDKModule reconfigure clean openjml`
       * Run tests: `make -C OpenJMLTest openjml-test`
    * `git push` the master-module branch
    * Soon, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`; after about 30 minutes, it will be populated with zip files for the platforms being built
