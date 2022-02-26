@@ -1,4 +1,6 @@
-# Building OpenJML
+---
+title: Building OpenJML
+---
 
 The source code for OpenJML is in the `OpenJML/OpenJDKModule` folder in the development installation.
 Set up your build environment (OS requirements. tools, and source code) as described [here](OpenJML-Development-Environment-Setup).
