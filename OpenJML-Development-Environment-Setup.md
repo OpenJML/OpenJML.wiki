@@ -16,7 +16,7 @@ Install various packages, depending on your version:
 
 ### On Windows
 
-* Install Cygwin
+* Install WSL
 
 ## Install Java
 
