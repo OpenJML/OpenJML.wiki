@@ -8,7 +8,7 @@ on the `development-module` branch. Then the development-module branch should be
    * Be sure that everything is committed and merged to the master-module branch _and pushed_ for the `Specs` repo as well.
    * Edit and commit the `OpenJML/version.txt` file, with a new version number
    * To double-check the release (replace `OpenJMKModule` and `OpenJMLTest` here with the paths to those folders in your working copy):
-      * Run a clean build: `make -C OpenJDKModule reconfigure clean openjml`
+      * Run a clean build: `make -C OpenJDKModule reconfigure clean release`
       * Run quick tests: `make -C OpenJDKModule release-test`
       * Run tests: `make -C OpenJMLTest openjml-test`
    * `git push` the master-module branch
