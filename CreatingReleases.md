@@ -9,8 +9,8 @@ on the `development-module` branch. Then the development-module branch should be
    * Edit and commit the `OpenJML/version.txt` file, with a new version number
    * To double-check the release (replace `OpenJMKModule` and `OpenJMLTest` here with the paths to those folders in your working copy):
       * Run a clean build: `make -C OpenJDKModule reconfigure clean release`
-      * Run quick tests: `make -C OpenJDKModule release-test`
-      * Run tests: `make -C OpenJMLTest openjml-test`
+      * Run quick tests: `make -C OpenJDKModule release-test`. If these fail, the automated build will fail as well, so they do need to9 be fixed.
+      * Run tests: `make -C OpenJMLTest openjml-test`. These include the release-test above, tests of the tutorial pages and the regular unit tests. It is not essential to the automated build that these all pass.
    * `git push` the master-module branch
    * Soon, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`; after about 30 minutes, it will be populated with zip files for the platforms being built
       * You can check progress and the presence of any errors by looking at the workflow actions: `https://github.com/OpenJML/OpenJML/actions`
