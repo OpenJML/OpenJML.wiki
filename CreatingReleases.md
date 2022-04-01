@@ -14,7 +14,7 @@ on the `development-module` branch. Then the development-module branch should be
    * `git push` the master-module branch
    * Soon, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`; after about 30 minutes, it will be populated with zip files for the platforms being built
       * You can check progress and the presence of any errors by looking at the workflow actions: `https://github.com/OpenJML/OpenJML/actions`
-   * Verify that there are releases for all supported OSes -- at least macOS-lates, ubuntu-latest, ubuntu-18.04
+   * Verify that there are releases for all supported OSes -- at least macOS-latest, ubuntu-latest, ubuntu-18.04
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
    * Edit the `version.txt` file to include a `-dev` appended to the release number, to guard against overwriting the published release; commit (but do not push the change)
