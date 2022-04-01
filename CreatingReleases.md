@@ -1,6 +1,4 @@
----
-title: Creating a New OpenJML Release
----
+# Creating a New OpenJML Release
 
 Note that a new release is posted to GitHub when the `master-module` branch of the OpenJML repository is pushed. All development should be integrated 
 on the `development-module` branch. Then the development-module branch should be merged into the master-module branch. And when you are confident in the release, then `git push` the changes in the master-module branch to the repository, which will launch creating a release.
