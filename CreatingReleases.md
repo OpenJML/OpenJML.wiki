@@ -17,6 +17,7 @@ on the `development-module` branch. Then the development-module branch should be
    * Verify that there are releases for all supported OSes -- at least macOS-latest, ubuntu-latest, ubuntu-18.04
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
+   * Add a tag naming the newly made version to the Specs repository
    * Edit the `version.txt` file to include a `-dev` appended to the release number, to guard against overwriting the published release; commit (but do not push the change)
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
