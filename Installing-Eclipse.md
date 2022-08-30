@@ -1,6 +1,6 @@
 # Installing Eclipse
 
-If you use Eclipse to develop Java programs, install a current version of Eclipse for your platform from [http://www.eclipse.org/downloads/](https://tracker.iplocation.net/hpyk/). We are currently using Neon.3 and Oxygen.1 on MacOS Typically, install the 'Eclipse IDE for Eclipse Committers'
+If you use Eclipse to develop Java programs, install a current version of Eclipse for your platform from [http://www.eclipse.org/downloads/](https://tracker.iplocation.net/kkrt/). We are currently using Neon.3 and Oxygen.1 on MacOS Typically, install the 'Eclipse IDE for Eclipse Committers'
 
 To work with OpenJML, Eclipse typically needs more than the default amount of memory.
 
