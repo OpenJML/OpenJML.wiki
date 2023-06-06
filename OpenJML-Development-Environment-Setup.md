@@ -51,7 +51,7 @@ git clone -b master https://github.com/smtlib/jSMTLIB.git
 * `openjml.github.io` contains the source files for the GitHub pages-hosted user documentation (at [www.openjml.org])
 * `jSMTLIB` contains the source files for the SMT interface used by OpenJML. If you are not modifying the interface, you do not need a clone of this repository.
 
-The clones must all be in the same folder so that the cloned file trees are siblings, so that various build scripts can find they
+The clones must all be in the same folder so that the cloned file trees are siblings, so that various build scripts can find their
 companion files.
 
 ## Do an initial build
