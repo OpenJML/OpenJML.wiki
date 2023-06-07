@@ -83,7 +83,7 @@ The OpenJML source code resides in several repositories on github. Within a work
 You may need to clean and rebuild all the projects after they have been constructed in Eclipse.
 
 ### Using Git commands directly
-This option allows you to have the repository clone and working copy of the code separate from the Eclipse workspace itself. This is the recommended approach has it permits easily using the same working copy with
+This option allows you to have the repository clone and working copy of the code separate from the Eclipse workspace itself. This is the recommended approach as it permits easily using the same working copy with
 shell commands or another IDE.
 
   * Create and cd to a new directory (designated $OPENJML) that will hold the working copies
