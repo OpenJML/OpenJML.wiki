@@ -1,10 +1,10 @@
 # Building OpenJML
 
-The source code for OpenJML is in the `OpenJML/OpenJDKModule` folder in the development installation.
+The source code for OpenJML is in the `OpenJML/OpenJML21` folder in the development installation.
 Set up your build environment (OS requirements. tools, and source code) as described [here](OpenJML-Development-Environment-Setup).
 
 With your system setup correctly:
-* cd to the `OpenJML/OpenJDKModule` folder
+* cd to the `OpenJML/OpenJML21` folder
 * for a first time build, run `bash ./configure`.
     * On Linux WSL, these parameters help: `bash ./configure --build=x86_64-unknown-linux-gnu --host=x86_64-unknown-linux-gnu`
 * After that
@@ -15,4 +15,4 @@ The release is not published; the zip file is `release-temp/openjml.zip`. The pu
 all the expected components are assembled into the release and that the release can run.
    * run `make reconfigure` to rerun the configuration script (rarely needed)
    * run `make dist-clean; bash ./configure` to clean and reconfigure as if a fresh clone were made (also rarely needed)
-* if *$S* is the absolute or relative path to the OpenJDKModule folder, you can instead execute `make -C $S openjml` (and similarly for other targets)
+* if *$S* is the absolute or relative path to the OpenJML21 folder, you can instead execute `make -C $S openjml` (and similarly for other targets)
