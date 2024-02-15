@@ -5,7 +5,7 @@ It is the next generation of the core JML tools, following in the tools develope
 
 The tool is licensed under GPLv2 (the license used by OpenJDK).
 
-The source code is a module in the [github repository for the JML project](https://github.com/OpenJML/OpenJML/).
+The source code is contained in the [github repository for the JML project](https://github.com/OpenJML/OpenJML/).
   * Note that the SVN repository at sourceforge is obsolete, since the development has moved to github.
   * Additional information about JML and past projects and tools can be found at the [JML site](http://www.jmlspecs.org).
 
