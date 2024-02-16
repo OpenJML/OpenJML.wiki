@@ -4,7 +4,8 @@ This page describes how to run the tests for OpenJML.
 
 The tests are contained in the development environment folder `OpenJML/OpenJMLTest`. If *$S* is an absolute or relative path to that folder, the tests can be run as `make -C $S openjml-test`. For convenience, `make -C $S openjml` does an update build of the openjml source.
 
-The tests take about TTT minutes to run.
+The tests take several hours to run. The tests are broken up into sections that can be run simultaneously, to the extend your
+environment can support concurrent heavy-duty computation.
 
 The useful makefile targets for running tests are these:
 * `make -C $S openjml-test` -- runs all the tests, using up to 8 threads
@@ -42,16 +43,20 @@ The rac tests in `OpenJMLTest/test` are those test folders (a) whose name begins
 There are a set of classic JUnit tests. (These used to be run under Eclipse, but are now standalone.) These are contained in the classes
 under `OpenJMLTest/src`; the unit tests themselves are in the java files in `OpenJMLTest/src/org/jmlspecs/openjmltest/testcases`. 
 
-The tests are run by the OpenJMLTest/unittests/runtests` script. All the tests in one .java file, e.g. `escaccessible`, can be run with the command `runtests escaccessible` (multiple class names are allowed on the command-line). An individual test, say `estConstructor` in `escaccessible` can be run as `runtests escaccessible.testConstructor` (just one at a time).
+The tests are run by the OpenJMLTest/unittests/runtests` script. All the tests in one .java file, e.g. `escaccessible`, can be run with the command `runtests escaccessible` (multiple class names are allowed on the command-line). An individual test, say `testConstructor` in `escaccessible` can be run as `runtests escaccessible.testConstructor` (just one at a time).
 
-All of the unit tests can be run with (in `OpenJMLTest`) `make unittests-seq` to run them sequentially (about XX minutes on my Mac) or
-`make unittests-par` to run them with multiple processes (about XX minutes for me).
+All of the unit tests can be run with (in `OpenJMLTest`) `make unittests-seq` to run them sequentially or
+`make unittests-par` to run them with multiple processes.
 
 ## Tests of specifications
 
 TODO 
 
 ## Tests of tutorial files
+
+TODO
+
+## Tests of examples in the documentation
 
 TODO
 
