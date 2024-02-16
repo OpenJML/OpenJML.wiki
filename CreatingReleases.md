@@ -1,20 +1,20 @@
 # Creating a New OpenJML Release
 
-Note that a new release is posted to GitHub when the `master-module` branch of the OpenJML repository is pushed. All development should be integrated 
-on the `development-module` branch. Then the development-module branch should be merged into the master-module branch. And when you are confident in the release, then `git push` the changes in the master-module branch to the repository, which will launch creating a release.
+Note that a new release is posted to GitHub when the `master-21` branch of the OpenJML repository is pushed. All development should be integrated 
+on the `dev-21` branch. Then the dev-21 branch should be merged into the master-21 branch. And when you are confident in the release, then `git push` the changes in the master-21 branch to the repository, which will launch a github workflow to create a release.
 
-   * Switch to the `master-module` branch
+   * Switch to the `master-21` branch
    * Be sure that all changes are merged and committed, that there are no outstanding edited files, that any changes in the repository have been pulled, and that tests are successful.
-   * Be sure that everything is committed and merged to the master-module branch _and pushed_ for the `Specs` repo as well.
+   * Be sure that everything is committed and merged to the master-21 branch _and pushed_ for the `Specs` repo as well.
    * Edit and commit the `OpenJML/version.txt` file, with a new version number
-   * To double-check the release (replace `OpenJMKModule` and `OpenJMLTest` here with the paths to those folders in your working copy):
-      * Run a clean build: `make -C OpenJDKModule reconfigure clean release`
-      * Run quick tests: `make -C OpenJDKModule release-test` (~3 min). If these fail, the automated build will fail as well, so they do need to be fixed before the next step.
+   * To double-check the release (replace `OpenJML21` and `OpenJMLTest` here with the paths to those folders in your working copy):
+      * Run a clean build: `make -C OpenJDL21 reconfigure clean release`
+      * Run quick tests: `make -C OpenJDL21 release-test` (~3 min). If these fail, the automated build will fail as well, so they do need to be fixed before the next step.
       * Run tests: `make -C OpenJMLTest openjml-test`. These include the release-test above (~3 min), tests of the tutorial examples (~7 min) and the two sections of regular unit tests. It is not essential to the automated build that these all pass.
-   * `git push` the master-module branch
+   * `git push` the master-21 branch
    * Soon, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`; after about 30 minutes, it will be populated with zip files for the platforms being built
       * You can check progress and the presence of any errors by looking at the workflow actions: `https://github.com/OpenJML/OpenJML/actions`
-   * Verify that there are releases for all supported OSes -- at least macOS-latest, ubuntu-latest, ubuntu-18.04
+   * Verify that there are releases for all supported OSes -- at least one each of macos and ubuntu
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
    * Add a tag naming the newly made version to the Specs repository
@@ -22,7 +22,7 @@ on the `development-module` branch. Then the development-module branch should be
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
 
-The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, and then creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes. Note that the script is automated by a GitHub action, which is in `.github/workflows/build.yml` at the top of the OpenJML repository.
+The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes. Note that the script is automated by a GitHub action, which is in `.github/workflows/build.yml` at the top of the OpenJML repository.
 
 It is unfortunate that occasionally the GitHub action environment can non-deterministically fail during a build. The response is to choose to 
 re-run all the jobs. So, do not publish a release until you know that it has succeeded for all the platforms being built and that all of
