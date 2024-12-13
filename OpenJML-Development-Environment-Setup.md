@@ -32,6 +32,7 @@ git clone -b master-21 https://github.com/OpenJML/OpenJML.git
 git clone -b master-21 https://github.com/OpenJML/Specs.git
 git clone -b master https://github.com/OpenJML/Solvers.git
 git clone -b master https://github.com/OpenJML/JMLAnnotations.git
+git clone -b master https://github.com/OpenJML/OpenJMLDemo.git
 ```
 If you are going to edit the tutorial or build releases (which copies tutorial material into the release), then also clone
 ```
