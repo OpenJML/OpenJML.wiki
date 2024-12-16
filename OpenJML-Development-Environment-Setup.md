@@ -49,6 +49,7 @@ git clone -b master https://github.com/smtlib/jSMTLIB.git
 * `Specs/specs` contains specification files for the Java libraries
 * `JMLAnnotations` contains the definitions of the Java annotations defined by OpenJML (e.g. `@Pure`)
 * `Solvers` contains the SMT solvers used by OpenJML
+* `OpenJMLDemo` contains some publicly available demonstration files (which are also tested when tests are run)
 * `openjml.github.io` contains the source files for the GitHub pages-hosted user documentation (at [www.openjml.org])
 * `jSMTLIB` contains the source files for the SMT interface used by OpenJML. If you are not modifying the interface, you do not need a clone of this repository.
 
