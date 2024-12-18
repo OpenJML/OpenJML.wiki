@@ -19,7 +19,7 @@ See the [JMLSpecs](http://www.jmlspecs.org) web site for [information on downloa
   * Some informational files are also available from the [JML sourceforge project site](https://sourceforge.net/projects/jmlspecs/files/OpenJML/). 
  
 
-### Other Projects and Experimental Efforts
+### Other Projects and Experimental Efforts -- all obsolete or abandoned
 
   * [JAJML](JAJML) is an experimental implementation of JML based on JastAdd.  
   * [JMLTests](JMLTests) is a subproject devoted to creating a common testing framework that incorporates the test corpus from [JML2] and can be used by the developers of a variety of JML-based tools.  
@@ -37,12 +37,13 @@ The first publicly available JML tool suite, the [Common JML Tools](JML2) or "JM
 
 ## Documentation
 
-  * The OpenJML tool set is documented on [its web site](http://jmlspecs.sourceforge.net) and in a [user guide](http://jmlspecs.sourceforge.net/OpenJMLUserGuide.pdf). 
+  * The OpenJML tool set is documented on [its web site](http://openjml.org) and in a [user guide](http://www.openjml.org/documentation/OpenJMLUserGuide.pdf). 
   * The older [JML2 Tool Suite](JML2) tools are documented using Texinfo and the man file format. A summary of this information is found on the [JML2 documentation webpage](http://jmlspecs.org/documentation.shtml). 
   * _Information for developers who need to update the documentation can be found on the [[JmlDocumentation](JmlDocumentation)] page._
 
 ## Examples
 
+  * OpenJML has a [examples page](http://www.openjml.org/examples) and a [tutorial](http://www.openjml.org/tutorial).
   * The [JML2 Tool Suite](JML2) comes with a [large collection of example JML-annotated programs](http://jmlspecs.org/examples.shtml). 
 
 ## Semantics and Discussion Summaries
