@@ -30,7 +30,9 @@ Not all of the folders in `OpenJML/test` are esc tests. Those omitted are
 You can add a new esc test simply by adding a new folder with the sources in `OpenJMLTest`, and setting the `config` file, `EXIT` variable, and `expected` file as needed. Some tests have non-deterministic output, so there may be more than one `expected` file.
 Additional ones are named `expected1`, `expected2`, etc.
 
-To run one or more individual tests, run `<path to OpenJMLTest>/scripttests/escfiles` listing the names of the test folders as arguments
+To run one or more individual tests, run `<path to OpenJMLTest>/scripttests/escfiles` listing the names of the test folders as arguments.
+
+To obtain a stable (sorted) output, run `<path to OpenJMLTest>/scripttests/escfiles-sort`
 
 ## **File-based rac tests** (These tests have not yet been restored)
 
@@ -54,7 +56,7 @@ TODO
 
 ## Tests of tutorial files
 
-TODO
+The openjml.org site contains a JML/OpenJML tutorial, with many examples. Those examples are tested using `make tutorial-tests` (in `$OPENJML/OpenJML/OpenJMLTest`).
 
 ## Tests of examples in the documentation
 
@@ -62,12 +64,14 @@ TODO
 
 ## Tests of releases
 
-TODO
+If a release has been built using `make release` (in `$OPENJML/OpenJML/OpenJML21`), that just created release can be tested 
+using `make release-test`. This runs only a selection of simple smoke tests that check that all the components of a release are
+present and that they function correctly on simple tasks. This same test is run as part of publishing a release.
 
 
-# Obsolete material
+# Obsolete material - Eclipse-based JUnit tests
 
-### JUnit tests
+### Unit tests
 
 The code for the JUnit tests is contained within the 'tests' source folder of the OpenJML project. You run them by executing the "OpenJML-Test" launch configuration. There are currently more than 2000 tests; they generally take several minutes to an hour to run, depending on the platform. These have all been converted to JUnit4. 
 
@@ -87,6 +91,6 @@ If you do want to make your own launch configuration, it is best to copy the app
 
 The release tests are meant to be a smoke test that the release was successfully built. There is an 'External Tools' launch configuration that does the build, one that just tests, and one that does both. Typically you should run the 'Build and Test OpenJML Release' configuration. 
 
-The build process is an ant program that calls a bash script. The release tests are also a bash script run in the shell. These are intentionally run outside of Eclipse to simulate a user's environment (though that is not completely the case). The release tests run openjml from its jar file on various combinations of options and files, recording the output of the program. The output is then compared to that stored in an 'expected' output file. Thus these tests can be sensitive to minor changes in formatting, file name, presence of options, presence of debug statements, etc. If the output changes legitimately, you need to copy the 'actual' output onto the 'expected' output and commit the new expected output. For example, there is a test that the help message works correctly. The output for this test lists all the command-line options from the program and will change (and the test fail) if the set of options changes. In that case the file /OpenJML/releaseTests/testHelp/actual will be left-behind (don't commit it) and be different from /OpenJML/releaseTests/testHelp/expected. The 'actual' output file is deleted if the test succeeds. If not, you verify that the change is expected and then copy the actual to the expected (the 'Compare with each other' option is nice for this). 
+The build process is an ant program that calls a bash script. The release tests are also a bash script run in the shell. These are intentionally run outside of Eclipse to simulate a user's environment (though that is not completely the case). The release tests run openjml from its jar file on various combinations of options and files, recording the output of the program. The output is then compared to that stored in an 'expected' output file. Thus these tests can be sensitive to minor changes in formatting, file name, presence of options, presence of debug statements, etc. If the output changes legitimately, you need to copy the 'actual' output onto the 'expected' output and commit the new expected output. For example, there is a test that the help message works correctly. The output for this test lists all the command-line options from the program and will change (and the test fail) if the set of options changes. In that case the file /OpenJML21/releaseTests/testHelp/actual will be left-behind (don't commit it) and be different from /OpenJML21/releaseTests/testHelp/expected. The 'actual' output file is deleted if the test succeeds. If not, you verify that the change is expected and then copy the actual to the expected (the 'Compare with each other' option is nice for this). 
 
 After correcting the output of tests (presuming the source code did not change), you run the 'Test OpenJML Release' launch configuration to verify that things are now correct, before doing the SVN commit. 
