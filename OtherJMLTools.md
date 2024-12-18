@@ -11,7 +11,7 @@ See the [JMLSpecs](http://www.jmlspecs.org) web site for [information on downloa
 
 ### OpenJML
 
-[OpenJML](OpenJml) is the next generation of the core JML tools and supports Java 1.7. It is based on [OpenJDK](http://openjdk.java.net/). 
+[OpenJML](OpenJml) is the next generation of the core JML tools and supports Java 1.21 (as of December 2024). It is based on [OpenJDK](http://openjdk.java.net/). 
 
   * The current release is available from [the OpenJML web site](http://jmlspecs.sourceforge.net). 
   * The OpenJML Eclipse plug-in is available from the Eclipse update site: <http://jmlspecs.sourceforge.net/openjml-updatesite>
