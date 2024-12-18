@@ -4,7 +4,7 @@ This page describes how to run the tests for OpenJML.
 
 The tests are contained in the development environment folder `OpenJML/OpenJMLTest`. If *$S* is an absolute or relative path to that folder, the tests can be run as `make -C $S openjml-test`. For convenience, `make -C $S openjml` does an update build of the openjml source.
 
-The tests take several hours to run. The tests are broken up into sections that can be run simultaneously, to the extend your
+The tests take several hours to run. The tests are broken up into sections that can be run simultaneously, to the extent your
 environment can support concurrent heavy-duty computation.
 
 The useful makefile targets for running tests are these:
