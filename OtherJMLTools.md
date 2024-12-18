@@ -1,7 +1,7 @@
 
 ![JML logo](http://www.eecs.ucf.edu/~leavens/JML/images/jml-logo-med.png)
 
-# Other JML tools
+# Other JML projects and tools
 
 The [Java Modeling Language](http://jmlspecs.org/) (JML) is a behavioral interface specification language that can be used to specify the behavior of Java modules (as in design by contract—DBC). It has many tools to do assertion checking, documentation generation, unit testing, static checking, verification, etc. 
 
