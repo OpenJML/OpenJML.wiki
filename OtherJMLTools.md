@@ -57,10 +57,6 @@ The first publicly available JML tool suite, the [Common JML Tools](JML2) or "JM
   * A Beginner's Guide to Specification Writing 
   * Specification Writing MobiusPve? workspace 
 
-## Teaching Materials
-
-JML is used in a variety of courses, from early undergraduate through post-graduate, and in industrial and research tutorials. Several people have also developed screencasts and other online resources on formal methods techniques using JML. We’ve begun collecting these materials and links to other resources on our [Teaching Materials](TeachingMaterials) page. 
-
 ## Credit
 
   * [Those responsible for JML](http://jmlspecs.org/acknowledgements.shtml). 
