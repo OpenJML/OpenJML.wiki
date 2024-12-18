@@ -30,7 +30,7 @@ It is unfortunate that occasionally the GitHub action environment can non-determ
 re-run all the jobs. So, do not publish a release until you know that it has succeeded for all the platforms being built and that all of
 the build artifacts (the .zip files) are uploaded.
 
-# Creating releases of the (obsolete) Eclipse and Java 8 based OpenJML
+# Obsolete: Creating releases of the Eclipse and Java 8 based OpenJML
 
 Releases of OpenJML are hosted in two places
   * The GitHub site contains zip files of each release, downloadable as is customary for GitHub
