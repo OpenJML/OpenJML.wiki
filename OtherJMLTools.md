@@ -21,8 +21,8 @@ See the [JMLSpecs](http://www.jmlspecs.org) web site for [information on downloa
 
 ### Other Projects and Experimental Efforts
 
-  * [JAJML] is an experimental implementation of JML based on JastAdd.  
-  * [JMLTests] is a subproject devoted to creating a common testing framework that incorporates the test corpus from [JML2] and can be used by the developers of a variety of JML-based tools.  
+  * [JAJML](JAJML) is an experimental implementation of JML based on JastAdd.  
+  * [JMLTests](JMLTests) is a subproject devoted to creating a common testing framework that incorporates the test corpus from [JML2] and can be used by the developers of a variety of JML-based tools.  
   * [JmlEclipse] offers experimental support for JML via the Eclipse JDT compiler. [JmlEclipse] offers preliminary support for the [JML Intermediate Representation](JIR) ([JIR]), [Java Contracts (JC)](JavaContracts) and more. It has been largely inspired by the following (now superseded) projects: 
     * [JML4] is a project that investigated a deep embedding of JML tools in the Eclipse JDT. 
     * [JML6] is an incomplete, experimental implementation of JML features using Java annotations and Java Contract (JC). 
