@@ -23,9 +23,9 @@ and in the `config` file in the test folder. The output from the test is expecte
 files in the test folder; the exit code is expected to be 0 or to be given by the `EXIT` variable in the `config` file.
 
 Not all of the folders in `OpenJML/test` are esc tests. Those omitted are
-** any test listed in `OpenJMLTest/scripttests/skips`
-** any test those test folder contains either a `skip` file or a `rac` file\
-** any test folder whose name begins with `rac`
+* any test listed in `OpenJMLTest/scripttests/skips`
+* any test those test folder contains either a `skip` file or a `rac` file\
+* any test folder whose name begins with `rac`
 
 You can add a new esc test simply by adding a new folder with the sources in `OpenJMLTest`, and setting the `config` file, `EXIT` variable, and `expected` file as needed. Some tests have non-deterministic output, so there may be more than one `expected` file.
 Additional ones are named `expected1`, `expected2`, etc.
