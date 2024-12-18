@@ -70,7 +70,8 @@ See [here](OpenJMLTesting)
 You can customize your environment by creating a `openjml.properties` file. This file contains property definitions that
 are then the defaults, overriding any built-in defaults. For example, this mechanism can be used to set default
 command-line options. The `openjml.properties` file can reside in the current working directory or in your home directory or in the OpenJML installation directory.
-  * Create the `openjml.properties` file by copying `$OPENJML/OpenJML/OpenJML/openjml-template.properties` to `openjml.properties`. 
+  * Create the `openjml.properties` file by copying `$OPENJML/OpenJML/OpenJML21/openjml.properties-template` to `openjml.properties`
+  (where `$OPENJML` is the folder into which the development environment was cloned). 
   * Once created, edit it, providing property definitions in the usual property name = property value format, typically without spaces.
 
 
