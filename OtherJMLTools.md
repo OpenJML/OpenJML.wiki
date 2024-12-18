@@ -23,11 +23,11 @@ See the [JMLSpecs](http://www.jmlspecs.org) web site for [information on downloa
 
   * [JAJML](JAJML) is an experimental implementation of JML based on JastAdd.  
   * [JMLTests](JMLTests) is a subproject devoted to creating a common testing framework that incorporates the test corpus from [JML2] and can be used by the developers of a variety of JML-based tools.  
-  * [JmlEclipse] offers experimental support for JML via the Eclipse JDT compiler. [JmlEclipse] offers preliminary support for the [JML Intermediate Representation](JIR) ([JIR]), [Java Contracts (JC)](JavaContracts) and more. It has been largely inspired by the following (now superseded) projects: 
-    * [JML4] is a project that investigated a deep embedding of JML tools in the Eclipse JDT. 
-    * [JML6] is an incomplete, experimental implementation of JML features using Java annotations and Java Contract (JC). 
+  * [JmlEclipse](JMLEclipse) offers experimental support for JML via the Eclipse JDT compiler. [JmlEclipse] offers preliminary support for the [JML Intermediate Representation](JIR) ([JIR]), [Java Contracts (JC)](JavaContracts) and more. It has been largely inspired by the following (now superseded) projects: 
+    * [JML4](JML4) is a project that investigated a deep embedding of JML tools in the Eclipse JDT. 
+    * [JML6](JML6) is an incomplete, experimental implementation of JML features using Java annotations and Java Contract (JC). 
   * [OpenJIR](OpenJir) is an experimental version of [OpenJml] supporting the embedding of JML specifications into class files in the form of [JIR]. 
-  * [SafeJML] is a new variant of JML designed to specify Safety Critical Java (SCJ) programs. 
+  * [SafeJML](SafeJML) is a new variant of JML designed to specify Safety Critical Java (SCJ) programs. 
   * [temporalJML] is an extension of JML that supports specification and checking of temporal properties of programs. 
   * [DevelopmentNotes] on future directions for JML and JML tool support.  
 
@@ -51,7 +51,7 @@ The first publicly available JML tool suite, the [Common JML Tools](JML2) or "JM
 
 ## Specifications
 
-  * [JML2] Javadoc API 
+  * [JML2](JML2) Javadoc API 
   * [OpenJml] Javadoc API 
   * A Beginner's Guide to Specification Writing 
   * Specification Writing MobiusPve? workspace 
