@@ -15,3 +15,17 @@ To incrementally observe the effect on coverage measurements of adding some addi
 
 Alternatively, one can capture a snapshot of a coverage report by copying the folder `OpenJMLTest/cov/html` to a new location, and then
 bringing up the current and the snapshot reports in side-by-side browsers, for comparison.
+
+## Tests for which coverage is implemented
+
+* `unittests/runtests` -- coverage is implemented for the full collection of test suites (`COV= runtests`) and for individual suites (`COV= runtests suite-name`)
+* `scripttests/escfiles` -- coverage is implemented for the full collection of script tests (`COV= scripttests/escfiles-sort`) and for individual files (`COV= scripttests/escfiles dir-name`) (except those that use a `run` script)
+* json tests (`COV= make jsontests`)
+* tutorial tests (`COV= make tutorial-tests)
+* release tests -- to be implemented
+
+## To be implemented
+
+* `unittests/runtests` for individual unit tests within a suite
+* `scripttests/escfiles` for tests that use a `run` script
+* `releaseTests/runtests`
