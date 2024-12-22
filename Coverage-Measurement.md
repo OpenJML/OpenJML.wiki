@@ -23,7 +23,7 @@ bringing up the current and the snapshot reports in side-by-side browsers, for c
 * `unittests/runtests` -- coverage is implemented for the full collection of test suites (`COV= unittests/runtests`) and for individual suites (`COV= unittests/runtests suite-name`)
 * `scripttests/escfiles` -- coverage is implemented for the full collection of script tests (`COV= scripttests/escfiles-sort`) and for individual files (`COV= scripttests/escfiles dir-name`) (except those that use a `run` script)
 * json tests (`COV= make jsontests`)
-* tutorial tests (`COV= make tutorial-tests)
+* tutorial tests (`COV= make tutorial-tests`)
 * release tests -- to be implemented
 
 ## To be implemented
