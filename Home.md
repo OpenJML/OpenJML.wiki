@@ -22,7 +22,7 @@ Pages not on this TOC are likely out of date.
 * [Setting up an OpenJML Development Environment](OpenJML-Development-Environment-Setup)
 * [Building OpenJML](Building-OpenJML)
 * [Testing OpenJML](OpenJmlTesting)
-* [Coverage Measurement](Coverage Measurement)
+* [Coverage Measurement](Coverage-Measurement)
 * [Creating OpenJML releases](CreatingReleases)
 * [Documentation maintenance](OpenJML-Maintenance)
 * [Migrating to a new OpenJDK release](JavaUpdate)
