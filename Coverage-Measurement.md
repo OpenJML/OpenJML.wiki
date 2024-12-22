@@ -8,6 +8,8 @@ There are three steps to measuring code coverage of the OpenJML teset suite, eac
 
 Once `make cov-report` has been run, `make cov-show` can be run to re-open the browser on the coverage report.
 
+Coverage is enabled by defining the environment variable `COV`. Coverage is not enabled by default because rough measurements indicate that test suites can take up 50% or so longer with coverage enabled.
+
 To incrementally observe the effect on coverage measurements of adding some additional tests, do the following:
 * Run `make cov-clean cov-test cov-report` to create a full baseline report.
 * Add new tests and run the test suite containing those tests, with `COV` set.
@@ -18,7 +20,7 @@ bringing up the current and the snapshot reports in side-by-side browsers, for c
 
 ## Tests for which coverage is implemented
 
-* `unittests/runtests` -- coverage is implemented for the full collection of test suites (`COV= runtests`) and for individual suites (`COV= runtests suite-name`)
+* `unittests/runtests` -- coverage is implemented for the full collection of test suites (`COV= unittests/runtests`) and for individual suites (`COV= unittests/runtests suite-name`)
 * `scripttests/escfiles` -- coverage is implemented for the full collection of script tests (`COV= scripttests/escfiles-sort`) and for individual files (`COV= scripttests/escfiles dir-name`) (except those that use a `run` script)
 * json tests (`COV= make jsontests`)
 * tutorial tests (`COV= make tutorial-tests)
