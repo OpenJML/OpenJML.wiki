@@ -22,12 +22,13 @@ to a new location, and then bringing up the current and the snapshot reports in 
 
 * `unittests/runtests` -- coverage is implemented for the full collection of test suites (`COV= unittests/runtests`) and for individual suites (`COV= unittests/runtests suite-name`)
 * `scripttests/escfiles` -- coverage is implemented for the full collection of script tests (`COV= scripttests/escfiles-sort`) and for individual files (`COV= scripttests/escfiles dir-name`) (except those that use a `run` script)
-* json tests (`COV= make jsontests`)
-* tutorial tests (`COV= make tutorial-tests`)
+* json tests (`COV= make jsontests`) -- creates a single coverage data file
+* tutorial tests (`COV= make tutorial-tests`) -- not all working and change to create a data file for each test
 * release tests -- to be implemented
 
 ## To be implemented
 
 * `unittests/runtests` for individual unit tests within a suite
 * `scripttests/escfiles` for tests that use a `run` script
+* `make tutorial-tests` -- some tests fail; one does not complete; need to make individual output data files
 * `releaseTests/runtests`
