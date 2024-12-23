@@ -13,7 +13,7 @@ Coverage is enabled by defining the environment variable `COV`. Coverage is not 
 To incrementally observe the effect on coverage measurements of adding some additional tests, do the following:
 * Run `make cov-clean cov-test cov-report` to create a full baseline report.
 * Add new tests and run the test suite containing those tests, with `COV` set.
-* Rerun `make cov-report` and then open or relaunch the browser (with `make cov-show`) to note any changes.
+* Rerun `make cov-report` and then open or refresh the browser (with `make cov-show`) to note any changes.
 
 To compare old and new reports visually, one can capture a snapshot of a coverage report by copying the folder `OpenJMLTest/cov/html` 
 to a new location, and then bringing up the current and the snapshot reports in side-by-side browsers.
