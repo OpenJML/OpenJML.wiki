@@ -6,7 +6,7 @@ There are three steps to measuring code coverage of the OpenJML teset suite, eac
 * `make cov-test` runs the test suite with code coverage collection enabled. Alternatively, one can run any test with the `COV` environment variable set (even to an empty string). For example `COV= unittests/runtests access` runs the unit tests within the `access` suite, adding the coverage information to the `OpenJMLTest/cov` folder. Multiple individual tests can be run with coverage enabled; each run adds to the coverage data. (Requiring an explicit cleaning of the coverage data enables this incremental collection of coverage data.)
 * `make cov-report` analyzes all collected coverage data, creating an html report.
 
-Once `make cov-report` has been run, `make cov-show` can be run to open the browser on the coverage report.
+Once `make cov-report` has completed, `make cov-show` can be run to open the browser on the coverage report.
 
 Coverage is enabled by defining the environment variable `COV`. Coverage is not enabled by default because rough measurements indicate that test suites can take up 50% or so longer with coverage enabled.
 
