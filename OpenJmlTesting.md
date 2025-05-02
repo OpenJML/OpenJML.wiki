@@ -19,7 +19,7 @@ The following subsections describe the various kinds of tests.
 * Userguide tests - This tests that all the examples in the OpenJML User Guide execute and give the expected output. The source and output files that are tested are included directly in the LaTeX sources of the user guide. (`make -C $T userguide-tests`)
 * Json tests - tests the generation of a JSON representation of Java+JML AST (`make -C $T json-tests`)
 * Tutorial tests - tests all the examples included in the online tutorial (`make -C $T tutorial-tests`)
-* Unit tests - this is the bulk of the testing (`make -C $T unittests-par`). The number of parallel jobs running unit tests can be set like this:  `JOBS=4 make -C $T release-tests`. The current default is 5 parallel jobs.
+* Unit tests - this is the bulk of the testing (`make -C $T unittests-par`). The number of parallel jobs running unit tests can be set like this:  `JOBS=4 make -C $T unittests-par`. The current default is 5 parallel jobs.
 
 # Unit tests
 
