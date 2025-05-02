@@ -46,7 +46,7 @@ git clone -b master https://github.com/smtlib/jSMTLIB.git
 ## Explanation of the repositories
 * `OpenJML/OpenJML21` contains the source code for the Java-21-based version of OpenJML/OpenJDK
 * `OpenJML/OpenJMLTests` contains all of the tests for OpenJML
-* `Specs/specs` contains specification files for the Java libraries
+* `Specs/specs` contains JML specification files for the Java libraries
 * `JMLAnnotations` contains the definitions of the Java annotations defined by OpenJML (e.g. `@Pure`)
 * `Solvers` contains the SMT solvers used by OpenJML
 * `OpenJMLDemo` contains some publicly available demonstration files (which are also tested when tests are run)
