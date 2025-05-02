@@ -29,7 +29,7 @@ The suites are all contained in `$T/src/org/jmlspecs/openjmltest/testsuites`.
 * An individual test case can be run using  `$T/unittests/runtests <suite-name>.<test-name>` (e.g. `unittests/runtests esc1.testAssert`)
 
 Tests come in different styles.  The easiest way to add a new test is to add a file-based esc or rac test.
-* Run-based tests. The source material for these tests are in folders within `$T/tests`. Running a test consists of executing the `run` script within a folder. Examples are the tests in the `runscripts` suite, with specific tests like `$T/tests/prefer1`. `expected` files in the folder contain the expected output from the test.
+* Run-based tests. The source material for these tests are in folders within `$T/tests`. Running a test consists of executing the `run` script within a folder. Examples are the tests in the `runscripts` suite, with specific tests like `$T/tests/prefer1`. These tests do their own checking of outputs and exit codes, emitting a success or failure exit code from the `run` script.
 * File-based tests. The source material for these tests are in folders within `$T/tests`. These are run with standard command-lines (so like the run-based tests but with a common `run` file) and can be either esc or rac tests. Examples are tests in the `escfiles` and `racfiles` suites, with specific tests like `$T/tests/racbigint`. A `config` file in the folder can provide some customization.
 `expected` files in the folder contain the expected output from the test.
 * Source-based tests. These have the source code for a pseudo-compilation unit embedded directly as a string in the unit test code. Examples are tests in suites like `$T/tests/esc1.java`. Expected output is contained as strings in the source code of the test.
