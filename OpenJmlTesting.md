@@ -13,9 +13,9 @@ The useful makefile targets for running tests are these:
 * `make -C $T openjml-clean` -- cleans and rebuilds OpenJML, equivalent to `make -C $S clean; make -C $S openjml`
 * `make -C $T release` -- builds a trial release, equivalent to `make -C $S release`
 
-The following subsections describe the various kinds of tests. The easiest way to add a new test is to add a file-based esc or rac test.
+The following subsections describe the various kinds of tests.
 
-* Release tests - This is a small set of `smoke' tests that are run on a built release (`make -C $T release-tests`)
+* Release tests - This is a small set of smoke tests that are run on a built release (`make -C $T release-tests`)
 * Userguide tests - This tests that all the examples in the OpenJML User Guide execute and give the expected output. The source and output files that are tested are included directly in the LaTeX sources of the user guide. (`make -C $T userguide-tests`)
 * Json tests - tests the generation of a JSON representation of Java+JML AST (`make -C $T json-tests`)
 * Tutorial tests - tests all the examples included in the online tutorial (`make -C $T tutorial-tests`)
@@ -28,7 +28,7 @@ The suites are all contained in `$T/src/org/jmlspecs/openjmltest/testsuites`.
 * An individual suite can be run using `$T/unittests/runtests <suite-name>` (e.g. `unittests/runtests esc1`)
 * An individual test case can be run using  `$T/unittests/runtests <suite-name>.<test-name>` (e.g. `unittests/runtests esc1.testAssert`)
 
-Tests come in different styles
+Tests come in different styles.  The easiest way to add a new test is to add a file-based esc or rac test.
 * Run-based tests. The source material for these tests are in folders within `$T/tests`. Running a test consists of executing the `run` script within a folder. Examples are the tests in the `runscripts` suite, with specific tests like `$T/tests/prefer1`. `expected` files in the folder contain the expected output from the test.
 * File-based tests. The source material for these tests are in folders within `$T/tests`. These are run with standard command-lines (so like the run-based tests but with a common `run` file) and can be either esc or rac tests. Examples are tests in the `escfiles` and `racfiles` suites, with specific tests like `$T/tests/racbigint`. A `config` file in the folder can provide some customization.
 `expected` files in the folder contain the expected output from the test.
