@@ -56,7 +56,7 @@ git clone -b master https://github.com/smtlib/jSMTLIB.git
 The clones must all be in the same folder so that the cloned file trees are siblings, so that various build scripts can find their
 companion files.
 
-To use the current development version of OpenJML, set the OpenJML and Specs projects to the 'dev-21' instead of 'master-21' branch.
+To use the current development version of OpenJML, set the OpenJML and Specs projects to the 'dev-21' branch instead of the 'master-21' branch.
 
 ## Do an initial build
 
