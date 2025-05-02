@@ -1,7 +1,7 @@
 # OpenJML
 
 OpenJML is a suite of tools that operate on Java programs annotated with specifications in the Java Modeling Langauge (JML); the tools include runtime assertion checking and static deductive verification. 
-It is the next generation of the core JML tools, following in the tools developed at ISU.
+It is the next generation of the core JML tools, following the tools developed at ISU (which are now obsolete).
 
 The tool is licensed under GPLv2 (the license used by OpenJDK).
 
