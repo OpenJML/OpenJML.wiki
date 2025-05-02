@@ -4,7 +4,7 @@ Java, and OpenJDK as its official reference implementation, continually evolve.
 OpenJML is built as a revision of OpenJDK, so as OpenJDK evolves, those changes must be merged into OpenJML.
 This page describes the process to do so.
 
-As of this writing, OpenJML is consistent with OpenJDK 17 GA
+As of this writing, OpenJML is consistent with OpenJDK 21 GA
 
 ## Find the OpenJDK source
 
