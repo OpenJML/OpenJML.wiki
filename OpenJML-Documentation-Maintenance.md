@@ -8,7 +8,7 @@ and then committing and pushing the change to the remote repository.
 
 * [The OpenJML User Guide](https://www.openjml.org/documentation/OpenJMLUserGuide.pdf)
 
-* The user information pages at [www.openjml.org]. These are GitHub pages, with source material in the OpenJML/openjml.github.io repository. To edit these pages, clone the repository, edit, commit and push the changes to the remote.
+* The user information pages at [www.openjml.org](https://www.openjml.org). These are GitHub pages, with source material in the `OpenJML/openjml.github.io` repository. To edit these pages, clone the repository, edit, commit and push the changes to the remote.
 
 * The GitHub wiki (at https://github.com/OpenJML/OpenJML/wiki), which this page is part of.
 
