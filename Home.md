@@ -24,7 +24,7 @@ Pages not on this TOC are likely out of date.
 * [Testing OpenJML](OpenJmlTesting)
 * [Coverage Measurement](Coverage-Measurement)
 * [Creating OpenJML releases](CreatingReleases)
-* [Documentation maintenance](OpenJML-Maintenance)
+* [Documentation maintenance](OpenJML-Documentation-Maintenance)
 * [Migrating to a new OpenJDK release](JavaUpdate)
 
 ### Obsolete or less used pages
