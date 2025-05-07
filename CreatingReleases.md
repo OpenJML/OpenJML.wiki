@@ -29,7 +29,7 @@ on the `dev-21` branch. Then the dev-21 branch should be merged into the master-
    * Edit the `version.txt` file to include a `-dev` appended to the release number, to guard against overwriting the published release; commit (but do not push the change)
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
-   * <b>It is crucial to delete a failed previous release from the releases page, because the release process will not create a new release with the same release number (in case you forgot to update the release number)</b>
+   * <b>It is crucial to delete a failed previous release from the releases page, because the release process will not create a new release with the same release number (in case you forgot to update the release number).</b>
 
 The automated release script performs a clean checkout of the OpenJML repo, then builds from scratch on each supported OS, performs a small smoke test of the build, creates a GitHub release, and constructs and uploads the release zip files. The process takes a bit under 30 minutes. Note that the script is automated by a GitHub action, which is in `.github/workflows/build.yml` at the top of the OpenJML repository.
 
