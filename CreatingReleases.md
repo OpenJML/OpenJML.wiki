@@ -12,7 +12,7 @@ on the `dev-21` branch. Then the dev-21 branch should be merged into the master-
       * Using the Overleaf web page GUI, download current pdfs for JML_Reference_Manual.pdf and OpenJMLUserGuide.pdf, to your desktop.
       * cd to OpenJML21 in your git workspace
       * run `make update-docs`
-      * In openjml.github.io/documentation, `git add` the new pdfs, commit and push them
+      * In openjml.github.io/documentation, `git add` the new pdfs and the new userguide-examples.zip, commit and push them
       * In OpenJML21/release-files, also `git add`, and commit the new pdfs
    * Edit and commit the `OpenJML/OpenJML21/version.txt` file, with a new version number
    * To double-check the release (replace `OpenJML21` and `OpenJMLTest` here with the paths to those folders in your working copy):
