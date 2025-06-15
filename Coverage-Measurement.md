@@ -1,7 +1,7 @@
 # Measuring code coverage of the OpenJML test suite
 
 The OpenJML test suite is set up to use the [Jacoco](https://www.eclemma.org/jacoco/) tool to measure code coverage.
-There are three steps to measuring code coverage of the OpenJML teset suite, each of which is a Makefile target in `OpenJMLTest/Makefile`:
+There are three steps to measuring code coverage of the OpenJML test suite, each of which is a Makefile target in `OpenJMLTest/Makefile`:
 * `make cov-clean` deletes any retained code coverage information
 * `make cov-test` runs the test suite with code coverage collection enabled. Alternatively, one can run any test with the `COV` environment variable set (even to an empty string). For example `COV= unittests/runtests access` runs the unit tests within the `access` suite, adding the coverage information to the `OpenJMLTest/cov` folder. Multiple individual tests can be run with coverage enabled; each run adds to the coverage data. (Requiring an explicit cleaning of the coverage data enables this incremental collection of coverage data.)
 * `make cov-report` analyzes all collected coverage data, creating an html report.
