@@ -4,14 +4,14 @@ This page describes how to run the tests for OpenJML. Here
 * *$T* represents an absolute or relative path to the OpenJML/OpenJMLTest folder (which contains all the OpenJML test material)
 * *$S* represents an absolute or relative path to the OpenJML/OpenJML21 folder (which contains all the OpenJML source code)
 
-The tests take several hours to run. The tests are broken up into sections that can be run simultaneously, to the extent your
+The tests take a few hours to run. The tests are broken up into sections that can be run simultaneously, to the extent your
 environment can support concurrent heavy-duty computation.
 
 The useful makefile targets for running tests are these:
-* `make -C $T openjml-test` -- runs all the tests, using up to 8 threads
 * `make -C $T openjml` -- updates the build, equivalent to `make -C $S openjml`
 * `make -C $T openjml-clean` -- cleans and rebuilds OpenJML, equivalent to `make -C $S clean; make -C $S openjml`
 * `make -C $T release` -- builds a trial release, equivalent to `make -C $S release`
+* `make -C $T openjml-test` -- runs all the tests, using multiple threads -- 5 by default
 
 The following subsections describe the various kinds of tests.
 
