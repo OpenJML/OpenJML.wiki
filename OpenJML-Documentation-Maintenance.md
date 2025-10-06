@@ -2,11 +2,11 @@ The public information relevant to OpenJML consists of the following:
 
 ## Documents
 
-* The [JML Reference Manual -- 2nd edition](https://www.overleaf.com/7530139dznhnjjqchpx#/26219911/) is a joint authoring effort on Overleaf (LaTeX).
+* The [JML Reference Manual -- 2nd edition](https://www.overleaf.com/project/5ceee26404c2854a1590029f) is a joint authoring effort on Overleaf (LaTeX).
 Update the pdf of the manual by exporting a pdf from Overleaf and copying to a clone of openjml.github.io, in the documentation folder,
 and then committing and pushing the change to the remote repository.
 
-* [The OpenJML User Guide](https://www.openjml.org/documentation/OpenJMLUserGuide.pdf)
+* [The OpenJML User Guide](https://www.openjml.org/documentation/OpenJMLUserGuide.pdf), also hosted on Overleaf (https://www.overleaf.com/project/620c2512d552cc226f5f4c94).
 
 * The user information pages at [www.openjml.org](https://www.openjml.org). These are GitHub pages, with source material in the `OpenJML/openjml.github.io` repository. To edit these pages, clone the repository, edit, commit and push the changes to the remote.
 
