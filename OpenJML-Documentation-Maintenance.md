@@ -12,7 +12,7 @@ and then committing and pushing the change to the remote repository.
 
 * The GitHub wiki (at https://github.com/OpenJML/OpenJML/wiki), which this page is part of.
 
-* The README.md for each of the repositories within the GitHub.com/OpenJML project.
+* The `README.md` for each of the repositories within the GitHub.com/OpenJML project.
 
 ## Issues
 
