@@ -29,10 +29,13 @@ The suites are all contained in `$T/src/org/jmlspecs/openjmltest/testsuites`.
 * An individual test case can be run using  `$T/unittests/runtests <suite-name>.<test-name>` (e.g. `unittests/runtests esc1.testAssert`)
 
 Tests come in different styles.  The easiest way to add a new test is to add a file-based esc or rac test.
-* Run-based tests. The source material for these tests are in folders within `$T/tests`. Running a test consists of executing the `run` script within a folder. Examples are the tests in the `runscripts` suite, with specific tests like `$T/tests/prefer1`. These tests do their own checking of outputs and exit codes, emitting a success or failure exit code from the `run` script.
-* File-based tests. The source material for these tests are in folders within `$T/tests`. These are run with standard command-lines (so like the run-based tests but with a common `run` file) and can be either esc or rac tests. Examples are tests in the `escfiles` and `racfiles` suites, with specific tests like `$T/tests/racbigint`. A `config` file in the folder can provide some customization.
-`expected` files in the folder contain the expected output from the test.
+* Run-based tests. The source material for these tests are in folders within `$T/test`. Running a test consists of executing the `run` script within a folder. Examples are the tests in the `runscripts` suite, with specific tests like `$T/tests/prefer1`. These tests do their own checking of outputs and exit codes, emitting a success or failure exit code from the `run` script.
+* File-based tests. The source material for these tests are in folders within `$T/test`. These are run with standard command-lines (like the run-based tests but with a common `run` file) and can be either esc or rac tests. Examples are tests in the `escfiles` and `racfiles` suites, with specific tests like `$T/tests/racbigint`. A `config` file in the folder can provide some customization.
+`expected` files in the folder contain the expected output from the test. Given a Java+JML file that exhibits a bug, it is easy to 
+create a unit test for it by putting the source for the bug in a new folder within `$T/test`. That will automatically run a test in
+one of the escfileslist* suites; alternatively, add the test case into a file-test driver suite like escfiles2 or racfiles.
 * Source-based tests. These have the source code for a pseudo-compilation unit embedded directly as a string in the unit test code. Examples are tests in suites like `$T/tests/esc1.java`. Expected output is contained as strings in the source code of the test.
+These tests are a bit harder to create and maintain than file-based tests, but generally run more quickly.
 
 Most tests provide a simple compilation unit to be tested for success or errors (i.e. feature tests), but some are classic unit tests that test specific functionality, such as parsing, scanning or tokenization.
 
