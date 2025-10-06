@@ -42,7 +42,6 @@ and then committing and pushing the change to the remote repository.
 ### sourceforge project site at [https://sourceforge.net/projects/jmlspecs/](https://sourceforge.net/projects/jmlspecs/)
 
 * This is the original site of JML material (jmlspecs) and used to contain OpenJML material as well. But the OpenJML content has been moved to Github and the sourceforge site is deprecated for OpenJML. The JMLspecs material may also move, but has not yet.
-* OpenJML still does post releases here.
 
 ### The sourceforge project website at [http://jmlspecs.sourceforge.net](http://jmlspecs.sourceforge.net)
 
