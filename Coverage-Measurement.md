@@ -18,3 +18,5 @@ To incrementally observe the effect on coverage measurements of adding some addi
 To compare old and new reports visually, one can capture a snapshot of a coverage report by copying the folder `OpenJMLTest/cov/html` 
 to a new location, and then bringing up the current and the snapshot reports in side-by-side browsers.
 
+Note that coverage measurement uses the `RunOpenJML.java` class (in `OpenJMLTest`), which runs `openjml` programatically, so that the
+coverage agent can be inserted.
