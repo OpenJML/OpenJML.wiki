@@ -26,7 +26,7 @@ See [jdk.java.net/archive](https://jdk.java.net/archive)
 
 ## Clone the repositories
 
-Create a new, empty directory and `cd` into it. Then execute
+Create a new, empty directory and `cd` into it (here referred to as `$OPENJML`). Then execute
 ```
 git clone -b master-21 https://github.com/OpenJML/OpenJML.git
 git clone -b master-21 https://github.com/OpenJML/Specs.git
