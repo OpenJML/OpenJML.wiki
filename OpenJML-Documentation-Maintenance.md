@@ -48,3 +48,5 @@ and then committing and pushing the change to the remote repository.
 
 * This is a now obsolete site that once held OpenJML information (now at [www.openjml.org](http://www.openjml.org)).
 * It also was the Eclipse update site for OpenJML, now also obsolete.
+
+### The JML project website (for the language and associated research, not tool-specific) is at [www.jmlspecs.org](https://www.jmlspecs.org)
