@@ -10,9 +10,9 @@ With your system setup correctly:
 * After that
    * run `make openjml` to build OpenJML
    * run `make clean` to clean the build environment
-   * run `make release` to make a trial release locally.  This target does an incremental build and assembles the release .zip file for the host OS.
-   * run `make release-test` to sun simple tests on the local trial release
    * run `make clean-release` to do a full clean and then a release build
+   * run `make release` to make a trial release locally.  This target does an incremental build and assembles the release .zip file for the host OS.
+   * run `make release-test` to run simple tests on the local trial release
 
 The release is not published; the zip file is `release-temp/openjml.zip`. The purpose of this trial release is to be able to test that
 all the expected components are assembled into the release and that the release can run.
