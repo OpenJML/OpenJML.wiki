@@ -24,7 +24,7 @@ on the `dev-21` branch. Then the `dev-21` branch should be merged into the `mast
    * Verify that there are releases for all supported OSes -- at least one each of macos and ubuntu
    * Edit the description of the release
    * Press the `Publish` button to make the draft release public
-   * Add a tag naming the newly made version to the Specs repository
+   * Add a tag naming the newly made version to the Specs repository: e.g. in Specs, `git tag V21-0.99`; `git push origin --tags`
    * Edit the `version.txt` file to include a `-dev` appended to the release number, to guard against overwriting the published release; commit (but do not push the change)
 
 If an error was made in the release preparation, delete the draft or public release, fix the problem and redo the release.
