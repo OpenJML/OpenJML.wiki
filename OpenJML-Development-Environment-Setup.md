@@ -73,5 +73,6 @@ command-line options. The `openjml.properties` file can reside in the current wo
   * Create the `openjml.properties` file by copying `$OPENJML/OpenJML/OpenJML21/openjml.properties-template` to `openjml.properties`
   (where `$OPENJML` is the folder into which the development environment was cloned). 
   * Once created, edit it, providing property definitions in the usual property name = property value format, typically without spaces.
+  * The format and use of properties files is explained in more detail in teh OpenJML User Guide.
 
 
