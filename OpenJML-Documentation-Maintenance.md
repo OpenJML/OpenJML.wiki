@@ -16,7 +16,8 @@ and then committing and pushing the change to the remote repository.
 
 ## Issues
 
-* The bugs/feature requests database is maintained as part of the GitHub site, [here](https://github.com/OpenJML/OpenJML/issues). The issues list contains many old, obsolete issues from JML; OpenJML issues are either marked with the OpenJML label or are recent (2018+).
+* The bugs/feature requests database is maintained as part of the GitHub site, [here](https://github.com/OpenJML/OpenJML/issues). Old or obsolete issues from JML, Eclipse GUI for OpenJML, or from sourceforge have been closed. Nearly all open issues now relate to either OpenJML or Specs (or testing and documentation).
+
 
 ## Websites
 
