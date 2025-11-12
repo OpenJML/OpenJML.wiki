@@ -11,7 +11,7 @@ The useful makefile targets for running tests are these:
 * `make -C $T openjml` -- updates the build, equivalent to `make -C $S openjml`
 * `make -C $T openjml-clean` -- cleans and rebuilds OpenJML, equivalent to `make -C $S clean; make -C $S openjml`
 * `make -C $T release` -- builds a trial release, equivalent to `make -C $S release`
-* `make -C $T openjml-test` -- runs all the tests, using multiple threads -- 5 by default
+* `make -C $T openjml-test` -- runs all the tests, using multiple concurrent jobs -- 5 by default
 
 The following subsections describe the various kinds of tests.
 
