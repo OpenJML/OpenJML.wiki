@@ -63,6 +63,8 @@ Summary of Semantic Discussions [here](SemanticDiscussionIndex)
 * [JIR](JIR)
 * Refactoring: [Intro](RefactorIntroduction) [Tools](RefactoringTools) (and pages mentioned on the Tools page)
 * [Temporal JML](temporalJML)
+* [Generalized quantifiers](GeneralizedQuantifiers)
+
 
 ### Teaching-related material
 
