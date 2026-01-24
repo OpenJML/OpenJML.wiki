@@ -1,6 +1,7 @@
 ---
-title: A NOTE ON THE SEMANTICS OF GENERALIZED QUANTIFIERS
+A NOTE ON THE SEMANTICS OF GENERALIZED QUANTIFIERS
 ---
+(unknown author)
 
 The syntax of quantified expressions in JML [found in section 12.4.24
 of the JML Reference Manual] is:
