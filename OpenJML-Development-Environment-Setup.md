@@ -44,7 +44,7 @@ git clone -b master https://github.com/smtlib/jSMTLIB.git
 ```
 
 ## Explanation of the repositories
-* `OpenJML/OpenJML21` contains the source code for the Java-21-based version of OpenJML/OpenJDK
+* `OpenJML/OpenJMLsrc` contains the source code for the OpenJDK-based version of OpenJML
 * `OpenJML/OpenJMLTests` contains all of the tests for OpenJML
 * `Specs/specs` contains JML specification files for the Java libraries
 * `JMLAnnotations` contains the definitions of the Java annotations defined by OpenJML (e.g. `@Pure`)
@@ -70,7 +70,7 @@ See [here](OpenJMLTesting)
 You can customize your environment by creating a `openjml.properties` file. This file contains property definitions that
 are then the defaults, overriding any built-in defaults. For example, this mechanism can be used to set default
 command-line options. The `openjml.properties` file can reside in the current working directory or in your home directory or in the OpenJML installation directory.
-  * Create the `openjml.properties` file by copying `$OPENJML/OpenJML/OpenJML21/openjml.properties-template` to `openjml.properties`
+  * Create the `openjml.properties` file by copying `$OPENJML/OpenJML/OpenJMLsrc/openjml.properties-template` to `openjml.properties`
   (where `$OPENJML` is the folder into which the development environment was cloned). 
   * Once created, edit it, providing property definitions in the usual property name = property value format, typically without spaces.
   * The format and use of properties files is explained in more detail in the OpenJML User Guide.
