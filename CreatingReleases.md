@@ -1,24 +1,33 @@
 # Creating a New OpenJML Release
 
-Note that a new release is posted to GitHub when the `master-21` branch of the OpenJML repository is pushed (and perhaps when the 
-`dev-21` branch is pushed). You must have administrative permissions on the github repository to perform this action. 
-All development should be integrated 
-on the `dev-21` branch. Then the `dev-21` branch should be merged into the `master-21` branch. And when you are confident in the release, then `git push` the changes in the `master-21` branch to the GitHub repository, which will launch a github workflow to create a release.
+Note that the `master-X` branch holds releases of `openjml` that are compatible with OpenJDK-X, for various values of `X`,
+most notably `21`, and, in the near future, `25`. The `dev-X` branch is the corresponding development branch, where all code 
+development is staged and tested before being merged to master and pushed to the public github. In the instructions below, 
+replace `X` by the version number (e.g., `21`).
 
-   * Switch to the `master-21` branch
+Because the Java library API changes from release to release, the library specs will also change from Java version to Java version.
+Consequently, there are `master-X` branches of the Specs repository corresponding to the supported OpenJDK versions.
+
+Note that a new release is posted to GitHub when the appropriate `master-X` branch of the OpenJML repository is pushed (and perhaps when the 
+`dev-X` branch is pushed). You must have administrative permissions on the github repository to perform this action. 
+All development should be integrated 
+on the `dev-X` branch. Then the `dev-X` branch should be merged into the `master-X` branch. And when you are confident in the release, then `git push` the changes in the `master-X` branch to the GitHub repository, which will launch a github workflow to create a release.
+
+   * Switch to the `master-X` branch
    * Be sure that all changes are merged and committed, that there are no outstanding edited files, that any changes in the repository have been pulled, and that tests are successful.
-   * Be sure that everything is committed and merged to the master-21 branch _and pushed_ for the `Specs` repo as well.
+   * Be sure that everything is committed and merged to the master-X branch _and pushed_ for the `Specs` repo as well.
    * Manually update the .pdf documents:
-      * cd to OpenJML21 in your git workspace
+      * cd to OpenJMLsrc in your git workspace
       * run `make update-docs`
       * run `make push-docs`
-      * In OpenJML21/release-files, also `git add`, and commit the new pdfs
-   * Edit and commit the `OpenJML/OpenJML21/version.txt` file, with a new version number
-   * To double-check the release (replace `OpenJML21` and `OpenJMLTest` here with the paths to those folders in your working copy):
-      * Run a clean build: `make -C OpenJML21 reconfigure clean release`
-      * Run quick tests: `make -C OpenJML21 release-test` (~3 min). If these fail, the automated build will fail as well, so any errors do need to be fixed before the next step.
-      * Run tests: `make -C OpenJMLTest openjml-test`. These include the release-test above (~3 min), tests of the tutorial examples (~7 min) and the regular unit tests (a few hours). It is not essential to the automated build that these all pass.
-   * `git push` the `master-21` branch of the `OpenJML` repo
+      * In OpenJMLsrc/release-files, also `git add`, and commit the new pdfs
+   * Edit and commit the `OpenJML/version.txt` file, with a new version number
+   * To double-check the release (replace `OpenJMLsrc` and `OpenJMLTest` here with the paths to those folders in your working copy):
+      * Run a clean build: `make -C OpenJMLsrc clean-release`
+      * Run quick tests: `make -C OpenJMLsrc release-test` (~3 min). If these fail, the automated build will fail as well, so any errors do need to be fixed before the next step.
+      * Run tests: `make -C OpenJMLTest openjml-test`. These include the release-test above (~3 min), tests of the tutorial examples,
+userguide tests, json output tests, and the regular unit tests (a few hours). It is not essential to the automated build that these all pass.
+   * `git push` the `master-X` branch of the `OpenJML` repo
    * Soon, a draft release will be shown on the releases page: `https://github.com/OpenJML/OpenJML/releases`; after about 30 minutes, it will be populated with zip files for the platforms being built
       * You can check progress and the presence of any errors by looking at the workflow actions: `https://github.com/OpenJML/OpenJML/actions`
    * Verify that there are releases for all supported OSes -- at least one each of macos and ubuntu
