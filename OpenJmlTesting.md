@@ -2,7 +2,7 @@
 
 This page describes how to run the tests for OpenJML. Here
 * *$T* represents an absolute or relative path to the OpenJML/OpenJMLTest folder (which contains all the OpenJML test material)
-* *$S* represents an absolute or relative path to the OpenJML/OpenJML21 folder (which contains all the OpenJML source code)
+* *$S* represents an absolute or relative path to the OpenJML/OpenJMLsrc folder (which contains all the OpenJML source code)
 
 The tests take a few hours to run. The tests are broken up into sections that can be run simultaneously, to the extent your
 environment can support concurrent heavy-duty computation.
