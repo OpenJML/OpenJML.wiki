@@ -27,6 +27,7 @@ If it is called anyway, it prints a message and a stack trace, since a call mean
 * `make cov-clean` deletes all collected coverage data.
 * `make cov-test` runs every part of the test suite with coverage enabled: the JSON tests, the release (smoke) tests, the tutorial examples, the user guide examples, the unit tests (`runpar`) and the LSP tests.
 * `make cov-report` merges all collected data into an HTML report in `cov/html`; `make cov-show` opens it in a browser.
+* `make cov-all` does all of these in turn: `cov-clean`, `cov-test`, `cov-report`, `cov-show`.
 
 Coverage is enabled by setting the environment variable `COV` (to any value, even empty), so any single test can also be run with coverage. For example, `COV= unittests/runtests access` runs the `access` unit test suite and adds its data to `cov/`. Each run adds to the data already collected; `cov-test` does not clear it first, so the results of separate runs accumulate until `make cov-clean`.
 
@@ -104,7 +105,16 @@ Per-test coverage of the unit and LSP tests uses JaCoCo's runtime API to read ou
 
 ## Run times
 
-With coverage, on an Apple M5 Max with runpar's default 8 jobs:
-* `make cov-test` takes about 75 minutes: 33 for the tutorial examples (several of which fail by timing out at 5 minutes each), 33 for the unit tests (including the retries of failed tests), 3.5 for the user guide examples, and about 5 for the JSON, release and LSP tests together.
-* `make cov-report` takes a few seconds.
-* `make cov-test-by-test` takes about 63 minutes, including the analysis. Its unit tests take 22 minutes, since it does not retry failed tests.
+On an Apple M5 Max with runpar's default 8 jobs:
+
+| piece | without coverage | `cov-test` | `cov-test-by-test` |
+| --- | --- | --- | --- |
+| JSON tests | 19 s | 29 s | |
+| release tests | 32 s | 45 s | |
+| tutorial examples | 33 min | 33 min | |
+| user guide examples | 2.7 min | 3.5 min | |
+| unit tests (`runpar`) | 22 min | 22 min, plus 11 min of retries | 22 min |
+| LSP tests | 3.3 min | 3.5 min | |
+| total | 62 min | 74 min | 63 min, including the analysis |
+
+Coverage itself costs little: the unit tests take the same time with it, and the other pieces up to a third longer, which is a minute or two in all. The tutorial's time is mostly examples that wait out a 5-minute timeout. `cov-test` took longer because it retried three unit tests that failed in that run; `cov-test-by-test` does not retry failed tests. `make cov-report` takes a few seconds.
