@@ -91,6 +91,7 @@ Useful options (set them in `COV_ANALYZER_ARGS`, keeping the `--include` pattern
 
 Treat the results as a list to review, not a list of tests to delete:
 * Coverage shows which code a test ran, not what it checked. Two tests that run the same code may still check different results, e.g. two ESC tests whose expected warnings differ.
+* Table-driven code runs the same instructions whatever table entry it uses, so tests that exercise different entries of a table cover the same code and appear redundant even though each checks a different entry.
 * The SMT solver runs outside the JVM, so ESC tests that differ only in what the solver has to prove can look like duplicates.
 * A test that times out may keep running in the background, and its later coverage is then credited to the following tests.
 * The user guide examples have status `UNKNOWN`, and their run times are approximate.
