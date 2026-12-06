@@ -21,7 +21,11 @@ on the `dev-X` branch. Then the `dev-X` branch should be merged into the `master
       * run `make update-docs`
       * run `make push-docs`
       * In OpenJMLsrc/release-files, also `git add`, and commit the new pdfs
-   * Edit and commit the `OpenJML/version.txt` file, with a new version number
+   * Edit and commit the `OpenJML/version.txt` file, with a new version number. The same commit updates the other version strings:
+      * `OpenJMLFeature/feature.xml` and `OpenJMLUI/META-INF/MANIFEST.MF`
+      * the VS Code extension's `package.json` and `package-lock.json` (two fields): in `OpenJMLlsp/vscode-extension` run `npm version <version> --no-git-tag-version`.
+        The release build runs `npm version` too; a lockfile changed by the build means this step was missed.
+      * the expected outputs of `OpenJMLTest/apitests/{exec,fullversion,version}` and `OpenJMLTest/releaseTests/testJmlVersion`
    * To double-check the release (replace `OpenJMLsrc` and `OpenJMLTest` here with the paths to those folders in your working copy):
       * Run a clean build: `make -C OpenJMLsrc clean-release`
       * Run quick tests: `make -C OpenJMLsrc release-test` (~3 min). If these fail, the automated build will fail as well, so any errors do need to be fixed before the next step.
